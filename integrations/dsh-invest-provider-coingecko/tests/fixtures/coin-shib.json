@@ -1,0 +1,22 @@
+{
+  "id": "shiba-inu",
+  "symbol": "shib",
+  "name": "Shiba Inu",
+  "categories": [],
+  "description": {
+    "en": ""
+  },
+  "links": {
+    "homepage": [
+      "not-a-url",
+      ""
+    ],
+    "blockchain_site": []
+  },
+  "genesis_date": null,
+  "market_cap_rank": 15,
+  "market_data": {},
+  "community_data": null,
+  "developer_data": null,
+  "tickers": null
+}

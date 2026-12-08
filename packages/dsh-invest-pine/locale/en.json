@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pine indicator engines",
+    "description": "Pine Script indicator engines (PineTS / Vela) that run Pine indicators on charts; requires dsh-invest; licensed AGPL-3.0-only; optional."
+  }
+}

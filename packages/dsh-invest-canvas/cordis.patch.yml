@@ -1,0 +1,6 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# 本插件是独立 entry:insert 的 id/name 都必须是完整包名。
+# 写短名会让 Desktop 找不到模块,表现和「没装」一样。
+- insert:
+    - id: dsh-invest-canvas
+      name: dsh-invest-canvas

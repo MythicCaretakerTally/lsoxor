@@ -1,0 +1,12 @@
+{
+  "id": "dsh-invest-indicator",
+  "name": {
+    "zh": "指标库",
+    "en": "Indicator libraries"
+  },
+  "description": {
+    "zh": "指标选择器：原生指标、官方源与第三方 Pine 指标库；需要 dsh-invest。",
+    "en": "Indicator picker for native studies, the official library and third-party Pine libraries; requires dsh-invest."
+  },
+  "version": "0.1.0"
+}

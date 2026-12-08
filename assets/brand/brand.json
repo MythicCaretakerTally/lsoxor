@@ -1,0 +1,38 @@
+{
+  "name": {
+    "en": "dsh-invest-workbench",
+    "zh": "大烧货 · 投资工作台",
+    "shortZh": "大烧货投资",
+    "core": "dsh-invest"
+  },
+  "slogan": {
+    "zh": "一句话，让 DeepSeek Harness 创造财富",
+    "zhShort": "让 DeepSeek Harness 创造财富",
+    "en": "One line, DeepSeek Harness scales returns."
+  },
+  "icon": {
+    "source": "apps/dsh-invest-workbench/icon.svg",
+    "master": "assets/brand/icon.svg",
+    "png": {
+      "32": "assets/brand/icon-32.png",
+      "180": "assets/brand/icon-180.png",
+      "192": "assets/brand/icon-192.png",
+      "512": "assets/brand/icon-512.png"
+    },
+    "favicon": "assets/brand/favicon.ico"
+  },
+  "colors": {
+    "brandBlue": "#4D6BFE",
+    "iconStroke": "#1D4ED8",
+    "iconTile": ["#F8FBFF", "#E2EBFF", "#E6E1FF"],
+    "ink": "#0B1220",
+    "bodyInk": "#16233C",
+    "board": ["#FCFEFF", "#F6F9FE", "#EAF1FA"],
+    "boardBorder": "#E2E9F4",
+    "badgeGreen": "#2F6F4F",
+    "badgeAmber": "#F0A441"
+  },
+  "typography": {
+    "fontFamily": "-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', 'Noto Sans SC', sans-serif"
+  }
+}

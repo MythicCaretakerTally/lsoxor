@@ -1,0 +1,10 @@
+# dsh-invest-provider-forex-factory:把 Forex Factory 的财经日历注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册一个
+# dataset(`forex-factory:calendar`):本周的全球经济事件横截面。
+#
+# 不需要 API Key。上游对重复下载回 429,所以本包声明 15 分钟的轮询下限与读缓存,
+# 并在包内对整份响应做 15 分钟 TTL 缓存(见 README 的「限流与缓存」)。
+- insert:
+    - id: dsh-invest-provider-forex-factory
+      name: dsh-invest-provider-forex-factory

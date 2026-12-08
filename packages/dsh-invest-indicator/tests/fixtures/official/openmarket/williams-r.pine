@@ -1,0 +1,10 @@
+// OpenMarket → Pine v6: Williams %R
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · Williams %R", "OM W%R", overlay=false)
+
+len = input.int(14, "Length", minval=1)
+plot(ta.wpr(len), "W%R", color=color.blue, linewidth=2)
+hline(-20, "Overbought", color=color.new(color.red, 60))
+hline(-80, "Oversold", color=color.new(color.green, 60))

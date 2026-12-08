@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session projection",
+    "description": "The read-only projection layer for executor session logs: folds ordered events into inbox, orders/fills/positions, accounts and portfolio, approvals, reconcile and clock, and composes one snapshot carrying asOfSeq; pure functions, no IO, not a plugin."
+  }
+}

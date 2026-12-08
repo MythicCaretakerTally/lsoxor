@@ -1,0 +1,23 @@
+{
+  "id": "dsh-invest-watchlist",
+  "name": {
+    "zh": "自选",
+    "en": "Watchlist"
+  },
+  "description": {
+    "zh": "自选股主表：分组、搜索、排序、详情与行情，数据落在本工作区的 watchlist.json；需要 dsh-invest；可选。",
+    "en": "Watchlist table with groups, search, sorting, details and quotes, stored in this workspace's watchlist.json; requires dsh-invest; optional."
+  },
+  "version": "0.1.0",
+  "contributes": {
+    "tabs": [
+      "dsh-invest-watchlist"
+    ],
+    "windows": [
+      "watchlist:table"
+    ],
+    "commands": [
+      "/watchlist"
+    ]
+  }
+}

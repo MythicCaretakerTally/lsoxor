@@ -1,0 +1,8 @@
+// OpenMarket → Pine v6: Average True Range
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · ATR", "OM ATR", overlay=false)
+
+len = input.int(14, "Length", minval=1)
+plot(ta.atr(len), "ATR", color=color.orange, linewidth=2)

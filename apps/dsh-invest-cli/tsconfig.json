@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "exactOptionalPropertyTypes": false,
+
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "types": ["node"],
+
+    /*
+     * 本包对核心只有**类型**依赖(动作投影等),而核心不发 `.d.ts`(与 pine /
+     * watchlist 同款)。所以类型解析指向核心源码;运行期的 import 会在 esbuild
+     * 打包时被擦除(构建自检盯着它)。`paths` 只影响 typecheck。
+     */
+    "paths": {
+      "dsh-invest": ["../../packages/dsh-invest/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}

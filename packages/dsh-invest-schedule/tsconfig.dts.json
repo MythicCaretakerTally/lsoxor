@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "rewriteRelativeImportExtensions": true,
+    "emitDeclarationOnly": true,
+    "declarationMap": false,
+    "sourceMap": false,
+    "outDir": "lib",
+    "rootDir": "src",
+    "types": ["node"],
+    "paths": {
+      "dsh-invest": ["../dsh-invest/lib/index.d.ts"],
+      "dsh-invest/client/service": ["../dsh-invest/lib/client/service.d.ts"],
+      "dsh-invest-me/entries": ["../dsh-invest-me/lib/entries.d.ts"]
+    }
+  },
+  "include": ["src/index.ts", "src/client/service.ts"]
+}

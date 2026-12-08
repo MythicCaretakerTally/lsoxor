@@ -1,0 +1,16 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-eastmoney:把东方财富的行情与发现页数据接入 dsh-invest。
+#
+# 两面:
+#  · host 半 —— `ctx.invest.provideVenues` 注册场内 ETF 的 manifest(catalog / history /
+#    detail 切面),`ctx.invest.provideDatasets` 注册发现页的榜单 dataset,
+#    `ctx.investHomeCards` 注册这些卡片的宿主元数据;目录与 K 线仍经宿主的
+#    `/dsh-invest/data/eastmoney/*` 取。
+#  · 浏览器半 —— 向首页的 `dsh-invest-home.cards` / `dsh-invest-home.card-details` 席位
+#    按同一组 id 注册本包实现的卡片与详情。
+#
+# 卡片总数由 host 半注册的 provider 清单决定;浏览器半只画其中本包实现了组件的那些。
+# 它不注册行情之外的可写能力;装不上只会让首页少几张真卡,首页本身照常工作。
+- insert:
+    - id: dsh-invest-provider-eastmoney
+      name: dsh-invest-provider-eastmoney

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Binance 行情与交易",
+    "description": "Binance 加密现货与永续行情，以及实盘或测试网账户下单；公开行情无需 API Key，交易需要 Binance API Key；可选。"
+  }
+}

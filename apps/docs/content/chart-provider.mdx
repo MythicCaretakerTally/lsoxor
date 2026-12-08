@@ -1,0 +1,63 @@
+---
+title: 图表接缝
+description: 注册图表 provider 与周期表；行情走宿主路由，不在浏览器直连上游。
+---
+
+<Frame caption="图表顶栏：周期、指标与图表设置。">
+  ![图表顶栏：周期、指标与图表设置。](./_screenshots/14-chart-provider.png)
+</Frame>
+
+## 目标
+
+让自己的源出现在图表的周期表与标的搜索里，并知道哪些图表扩展面是公开的、哪些不开放。
+
+## 要改哪些文件
+
+```text
+src/client/index.ts      浏览器半入口：ctx.inject(['invest']) → ctx.invest.charts.register(...)
+src/client/descriptor.ts  provider id 与周期表（与 host 半共用一份常量）
+package.json              dsh.client：{ platform: "web", inject: ["dsh-invest"] }
+```
+
+没有浏览器半时不需要这一步；只接 host 数据面就够了。
+
+## 契约
+
+```ts
+export function apply(ctx: CtxLike): void {
+  ctx.inject(['invest'], (injected) => {
+    const charts = (injected.get('invest') as { charts?: ChartRegistry } | undefined)?.charts;
+    if (charts === undefined || typeof charts.register !== 'function') return; // 老核心：少一个能力
+    return charts.register({
+      id: 'demo',
+      timeframes: ['1', '5', '15', '30', '60', '240', 'D', 'W', 'M'],
+    });
+  });
+}
+```
+
+`register` 返回 disposer，同 id 重复注册会抛错。`id` 必须与 host 半的 venue id 一致（大小写不敏感），否则 `/sources` 的周期元数据与图表表对不上。
+
+周期用 **Vela 写法**，不是契约层写法：例如 `1` / `5` / `60` / `240` / `D` / `W` / `M`，秒与 tick 用 `10s` / `3t`。host 半的 `history.caps.timeframes` 接受契约 N+单位（`1m` / `1h` / `1d` / `1w` / `1M` / `1y`）与 Vela 写法（`1` / `60` / `D` / `Y`），注册时归一为 N+单位；两边通过 `velaTimeframe()` 翻译。
+
+`create` 可选，返回一个 Vela `DataProvider`。**本仓库的规矩是前端不取数**：数据一律走宿主 `/data/:venue/*`（代理、缓存、湖、计量都在宿主），`create` 只留给真正需要浏览器直连的场景。CCXT 的 Coinbase / Hyperliquid 直连已经退役，只保留周期表。
+
+图表侧另有 `ctx.invest.chart.*` 的接缝：面板、顶栏/右键动作、图标、标的排序、图状态、图表类型、原生指标、渲染层、布局、图例动作/气泡、默认脚本引擎、附件、键盘绑定。id 一律 `<plugin>:<local>`；回调只拿 `ChartApi` / `PanelApi` / `EngineApi`，行情只经 `api.market`。
+
+## 失败与重试
+
+- `ctx.invest.charts` 缺席：记一条 warn 并跳过，不要让整个插件失败。
+- 重复 id：注册抛错；先查是不是 host 半已经注册过同名。
+- `create` 里的上游失败：图表会显示 `暂时没有数据`，由宿主路由与图表页自己退避重试；不要在 provider 里自己轮询。
+- 注册要挂在 `ctx.effect` 或 `inject` 回调的 disposer 上，HMR 后不能重复注册。
+
+## 验证
+
+```bash
+pnpm --filter dsh-invest-provider-demo run build
+curl -s http://127.0.0.1:<port>/dsh-invest/sources | jq '.sources[] | select(.id == "demo") | .venue.timeframes'
+```
+
+预期输出与注册的 `timeframes` 一致（`["1","5",...]`）。打开图表 → 周期菜单，应能看到这几档；没有的档位不要硬写，图表会显示为不可用。
+
+客户端半改动只需要刷新页面；host 半改动必须重启 DSH。

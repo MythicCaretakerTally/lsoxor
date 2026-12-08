@@ -1,0 +1,11 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-worldbank:把 World Bank 的 Pink Sheet 商品月度价注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册一个 dataset:
+# `worldbank:commodities`(商品月度价 / 2010=100 指数,1960 至今)。
+#
+# 免 Key:World Bank 的月度价页面与 xlsx 都是公开文件;本包声明 6 小时的轮询下限
+# (上游每月更新一次,见 README 的「缓存与限流」)。
+- insert:
+    - id: dsh-invest-provider-worldbank
+      name: dsh-invest-provider-worldbank

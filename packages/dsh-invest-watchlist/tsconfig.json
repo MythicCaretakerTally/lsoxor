@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "exactOptionalPropertyTypes": false,
+
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "types": [],
+
+    /*
+     * 本包对核心只有**类型**依赖,而核心不发 `.d.ts`(与 pine 同款)。所以类型
+     * 解析指向核心源码;运行期那两条 import 会在 esbuild 里被 external 掉/擦除。
+     * 只影响 typecheck。
+     */
+    "paths": {
+      "dsh-invest": ["../dsh-invest/src/index.ts"],
+      "dsh-invest/client/service": ["../dsh-invest/src/client/service.ts"],
+      "dsh-invest/client": ["../dsh-invest/src/client/index.ts"],
+      "dsh-invest-asset/client/service": ["../dsh-invest-asset/src/client/service.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.d.ts", "vendor/**/*.d.ts", "vendor/**/*.d.cts"]
+}

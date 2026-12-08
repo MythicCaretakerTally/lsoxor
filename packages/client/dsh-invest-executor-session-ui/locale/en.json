@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session UI",
+    "description": "The right-side workbench for an executor session: five tabs, an account multi-select after the title, three chat modes, and a collapsible order/positions/orders dock with an executor picker."
+  }
+}

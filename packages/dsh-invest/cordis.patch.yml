@@ -1,0 +1,14 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest bundle patch(npm 包名 dsh-invest):在 profile 里插入「dsh-invest」双半插件行。
+#
+# 双半:
+#   · node 半(exports ".")在 host 进程注册 /dsh-invest/* 只读 HTTP 路由
+#     (投资全生命周期阶段表的 JSON),供后续接入真实数据;
+#   · 浏览器半(exports "./client")由 client-modules 从本包 dsh.client 声明加载,
+#     注册官方右侧栏 tab,渲染静态预览界面。
+#
+# `id` 是 profile 内的实例 id(与 src/client/index.ts 注册的席位 id 一致),
+# `name` 必须是完整的 npm 包名;本包未加 scope,所以直接写包名。
+- insert:
+    - id: dsh-invest
+      name: dsh-invest

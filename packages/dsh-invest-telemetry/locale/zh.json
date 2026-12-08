@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "遥测上报",
+    "description": "把 invest 的遥测事件与 provider 请求链路送到 OTLP 端点；没配端点时不发任何请求；可选。"
+  }
+}

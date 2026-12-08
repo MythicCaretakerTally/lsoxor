@@ -1,0 +1,14 @@
+// vendored from mihakralj/pinescript @ c4e91b96 (MIT) — indicators/core/avgprice.pine
+// https://github.com/mihakralj/pinescript/blob/c4e91b962be09733d8fc76caa5191e9e586c5cee/indicators/core/avgprice.pine
+// dsh-invest: pine v6 / overlay / 1 plot(s); verified on 1009 real bars with PineTS 0.13.1
+// The MIT License (MIT)
+// © mihakralj
+//@version=6
+indicator("AVGPRICE: Average Price", overlay=true)
+
+avgprice(float o, float h, float l, float c) =>
+    (o + h + l + c) * 0.25
+
+result = avgprice(open, high, low, close)
+
+plot(result, "AvgPrice", color.new(color.blue, 0), 2)

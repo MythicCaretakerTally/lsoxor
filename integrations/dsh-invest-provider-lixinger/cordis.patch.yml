@@ -1,0 +1,8 @@
+# lixinger:把理杏仁的指数跟踪基金注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半):一份 dataset(`lixinger:tracking-fund`)与一张
+# 凭据卡片(`lixinger`)。指数详情页的「相关 ETF」tab 在 dsh-invest-market 里订阅这份
+# dataset —— 那边只认 dataset id,不认识理杏仁的协议。
+- insert:
+    - id: dsh-invest-provider-lixinger
+      name: dsh-invest-provider-lixinger

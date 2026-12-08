@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器会话 API",
+    "description": "executor session 的读取面：把 header 与事件日志折成 ExecutorSessionView，并投影成 /dsh-invest/executor-sessions 的三条 HTTP 路由与一条按 seq 单调的 SSE 增量流。"
+  }
+}

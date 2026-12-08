@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "revision": 7,
+  "symbol": "BINANCE:BTCUSDT",
+  "instrument": {"venue": "binance", "ticker": "BTCUSDT"},
+  "timeframe": "240",
+  "view": { "from": 0, "to": 0 },
+  "studies": [
+    {
+      "id": "friend-1",
+      "language": "pine",
+      "visible": true,
+      "title": "Friend EMA",
+      "source": "//@version=5\nindicator(\"Friend EMA\", overlay=true)\nplot(ta.ema(close, 20), color=color.blue)",
+      "inputs": {}
+    },
+    {
+      "id": "friend-2",
+      "language": "native",
+      "visible": true,
+      "title": "Volume",
+      "source": "",
+      "nativeType": "volume",
+      "inputs": { "heightPct": 20 }
+    }
+  ],
+  "drawings": [
+    {
+      "id": "friend-line",
+      "type": "trendline",
+      "style": { "color": "#38c0fd" },
+      "points": [
+        { "time": 1700000000000, "price": 41000 },
+        { "time": 1700086400000, "price": 43000 }
+      ],
+      "label": "friend trendline"
+    }
+  ],
+  "reports": [],
+  "name": "friend chart",
+  "origin": { "kind": "cloud", "author": "fabio", "version": "3", "id": "layout-1" }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token Plan",
+    "description": "Token Plan sign-in, model catalog, balance and top-up, and the home account (avatar and sign-in panel) for the invest home page; signed-in models appear in the composer's model picker; requires dsh-invest and an ai.dsh-invest.com account; optional."
+  }
+}

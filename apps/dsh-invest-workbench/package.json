@@ -1,0 +1,132 @@
+{
+  "name": "dsh-invest-workbench",
+  "description": "DSH 投资插件（大烧货投资）：图表、自选、资产、策略执行与二十多个数据源；数据存本地，模型自己选，插件按需安装。 | DSH investment plugin (dsh-invest): charts, watchlist, portfolio, strategy execution and twenty-plus data sources; data stays local, you choose the model, and plugins are optional.",
+  "version": "1.0.3",
+  "icon": "icon.svg",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "author": {
+    "name": "兮尘",
+    "url": "https://github.com/LinXueyuanStdio"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "invest",
+    "bundle",
+    "all-in-one"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LinXueyuanStdio/dsh-invest.git"
+  },
+  "homepage": "https://github.com/LinXueyuanStdio/dsh-invest#readme",
+  "bugs": {
+    "url": "https://github.com/LinXueyuanStdio/dsh-invest/issues"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "check:all": "pnpm run verify",
+    "prepublishOnly": "pnpm run check:all"
+  },
+  "dependencies": {
+    "dsh-invest": "workspace:^",
+    "dsh-invest-ai": "workspace:^",
+    "dsh-invest-asset": "workspace:^",
+    "dsh-invest-executor-context": "workspace:^",
+    "dsh-invest-home": "workspace:^",
+    "dsh-invest-indicator": "workspace:^",
+    "dsh-invest-market": "workspace:^",
+    "dsh-invest-me": "workspace:^",
+    "dsh-invest-pine": "workspace:^",
+    "dsh-invest-provider-alpaca": "workspace:^",
+    "dsh-invest-provider-alternative-me": "workspace:^",
+    "dsh-invest-provider-binance": "workspace:^",
+    "dsh-invest-provider-bis": "workspace:^",
+    "dsh-invest-provider-blockchain-com": "workspace:^",
+    "dsh-invest-provider-cboe": "workspace:^",
+    "dsh-invest-provider-ccxt": "workspace:^",
+    "dsh-invest-provider-cffex": "workspace:^",
+    "dsh-invest-provider-cftc": "workspace:^",
+    "dsh-invest-provider-chinabond": "workspace:^",
+    "dsh-invest-provider-chinamoney": "workspace:^",
+    "dsh-invest-provider-cnindex": "workspace:^",
+    "dsh-invest-provider-cninfo": "workspace:^",
+    "dsh-invest-provider-coindesk": "workspace:^",
+    "dsh-invest-provider-coingecko": "workspace:^",
+    "dsh-invest-provider-czce": "workspace:^",
+    "dsh-invest-provider-defillama": "workspace:^",
+    "dsh-invest-provider-dexscreener": "workspace:^",
+    "dsh-invest-provider-eastmoney": "workspace:^",
+    "dsh-invest-provider-ecb": "workspace:^",
+    "dsh-invest-provider-federal-reserve": "workspace:^",
+    "dsh-invest-provider-finnhub": "workspace:^",
+    "dsh-invest-provider-fmp": "workspace:^",
+    "dsh-invest-provider-forex-factory": "workspace:^",
+    "dsh-invest-provider-fortytwo": "workspace:^",
+    "dsh-invest-provider-futu": "workspace:^",
+    "dsh-invest-provider-gfex": "workspace:^",
+    "dsh-invest-provider-hkex": "workspace:^",
+    "dsh-invest-provider-ine": "workspace:^",
+    "dsh-invest-provider-infoway": "workspace:^",
+    "dsh-invest-provider-kalshi": "workspace:^",
+    "dsh-invest-provider-jpx": "workspace:^",
+    "dsh-invest-provider-krx": "workspace:^",
+    "dsh-invest-provider-klineshare": "workspace:^",
+    "dsh-invest-provider-lixinger": "workspace:^",
+    "dsh-invest-provider-longbridge": "workspace:^",
+    "dsh-invest-provider-nbs": "workspace:^",
+    "dsh-invest-provider-nse": "workspace:^",
+    "dsh-invest-provider-openfigi": "workspace:^",
+    "dsh-invest-provider-pbc": "workspace:^",
+    "dsh-invest-provider-polygon": "workspace:^",
+    "dsh-invest-provider-polymarket": "workspace:^",
+    "dsh-invest-provider-sec": "workspace:^",
+    "dsh-invest-provider-sge": "workspace:^",
+    "dsh-invest-provider-shfe": "workspace:^",
+    "dsh-invest-provider-sina": "workspace:^",
+    "dsh-invest-provider-sse": "workspace:^",
+    "dsh-invest-provider-sws": "workspace:^",
+    "dsh-invest-provider-szse": "workspace:^",
+    "dsh-invest-provider-tdx": "workspace:^",
+    "dsh-invest-provider-tencent-finance": "workspace:^",
+    "dsh-invest-provider-theblock": "workspace:^",
+    "dsh-invest-provider-ths": "workspace:^",
+    "dsh-invest-provider-tickdb": "workspace:^",
+    "dsh-invest-provider-tiingo": "workspace:^",
+    "dsh-invest-provider-tushare": "workspace:^",
+    "dsh-invest-provider-twelvedata": "workspace:^",
+    "dsh-invest-provider-twse": "workspace:^",
+    "dsh-invest-provider-worldbank": "workspace:^",
+    "dsh-invest-provider-yahoo": "workspace:^",
+    "dsh-invest-schedule": "workspace:^",
+    "dsh-invest-telemetry": "workspace:^",
+    "dsh-invest-watchlist": "workspace:^"
+  }
+}

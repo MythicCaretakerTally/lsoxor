@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Market",
+    "description": "Market page: global assets, A-share indices, breadth, turnover, intraday charts, movers, sectors and news; requires dsh-invest and at least one market data source; optional."
+  }
+}

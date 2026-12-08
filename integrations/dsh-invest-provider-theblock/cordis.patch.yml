@@ -1,0 +1,11 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-theblock:把 The Block 的加密资讯 RSS 注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideVenue` 注册一份
+# detail-only manifest:`detail` 切面提供标的详情的 `news`(`theblock:detail`)。
+#
+# 不需要 API Key,也没有配置项:RSS 是公开源。它是一份**全站加密新闻流**,
+# 不是按币种的接口 —— 详见 README 的「它不是什么」。
+- insert:
+    - id: dsh-invest-provider-theblock
+      name: dsh-invest-provider-theblock

@@ -1,0 +1,1580 @@
+{
+  "note": "存量违规；只减不增。修复后跑 pnpm run lint:update-baseline 重写。",
+  "entries": [
+    {
+      "file": "apps/dsh-invest-cli/src/main.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "66486b313c75e936",
+      "line": "import { effectiveActionTimeout, type HostClient } from './client.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-binance/src/host/binance-futures.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f396a30905dcbfde",
+      "line": "const ticker = await tickerPrice(account, symbol);",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-binance/src/host/binance-spot.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "51a46f3e4abbf363",
+      "line": "const ticker = await tickerPrice(account, baseAsset);",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-binance/src/host/detail.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "8b4ff46357c4cb4f",
+      "line": "DetailLive,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-binance/src/host/detail.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f4506af318d50db8",
+      "line": "DetailLivePorts,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-binance/src/host/private-stream.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "9555fb5271d6c232",
+      "line": "ConnectionDriver,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-binance/src/host/private-stream.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "76b7fc5d2f5a6693",
+      "line": "ConnectionInit,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-binance/src/host/stream-driver.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "71d005170f0926b5",
+      "line": "import { INVERSE_MARKET, marketOfSeries, upstreamSymbolOf } from '../shared/market.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-binance/src/shared/manifest.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "86a174e2578bf397",
+      "line": "import { createBinancePrivateStream } from '../host/private-stream.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-ccxt/src/host/executors.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "6ea4c73d4ff85a3b",
+      "line": "CredentialField,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-ccxt/src/host/executors.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "12d93ee63a48eee4",
+      "line": "function requiredNumber(record: Record<string, unknown>, key: string): number {",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-ccxt/src/host/executors.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "e2e444e83c00a126",
+      "line": "import { ccxtExecutorModes, credentialFieldsOf, ccxtFetchOf, executorIdFor } from './exchange.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-ccxt/src/host/stream-pro.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "ae5fb0db055e258e",
+      "line": "let closed = false;",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-ccxt/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "ebb4780414206602",
+      "line": "const log = logOf(ctx, 'dsh-invest-provider-ccxt');",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-ccxt/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "6f66509ddb7c632f",
+      "line": "import { ccxtVenue } from './host/venue.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-ccxt/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "782aa55d2af30dcd",
+      "line": "import { exchangeIdOfVenue, PLUGIN_NAME, SOURCES, type CcxtSource } from './shared/descriptor.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-ccxt/src/shared/manifest.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "39e1a14793d51667",
+      "line": "DetailFacet,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-coingecko/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "758ac68f00eccf21",
+      "line": "import { credentialSourceLabel, LOG_PREFIX, PLUGIN_NAME, VENUE_ID } from './shared/descriptor.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/client/cards/signal-lists.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "49e1cc6119ed3338",
+      "line": "ANOMALY_DATASET,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/client/cards/signal-lists.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "8bd4d112c6d2c403",
+      "line": "IPO_DATASET,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/client/cards/signal-lists.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "a8b0bc0243dbcbee",
+      "line": "MONITOR_DATASET,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/client/index.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "c8eb6bcaf7453115",
+      "line": "DATA_CENTER_CARD,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/client/index.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "ce0b4a037a862acb",
+      "line": "interface LocaleLike {",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/client/index.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f6011245a30bef1c",
+      "line": "LHB_DATASET,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/client/index.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "7526bdb246aaaa72",
+      "line": "LOCKUP_DATASET,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/client/index.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "4b1939c47057c9d4",
+      "line": "MA_DATASET,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/client/index.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "c35f33c375fb2e62",
+      "line": "ST_RISK_DATASET,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/client/intraday-tab.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "6c51952f1db5ed89",
+      "line": "const PAD_X = 2;",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/host/datasets.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "c8eb6bcaf7453115",
+      "line": "DATA_CENTER_CARD,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/host/datasets.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "9d93d47787a3f7ea",
+      "line": "HOTSPOT_GROUPS,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/host/datasets.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "4ab7be674b1525ca",
+      "line": "MOVER_SECTIONS,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/host/lake.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "9f8a46c2f40224c6",
+      "line": "import { KLINE_BASE, KLINE_UT, SOURCE_ID, venueDeclOf } from '../shared/descriptor.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/shared/datasets.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "20436357f59de79f",
+      "line": "import type { IndexQuote, IndexQuotesPayload } from 'dsh-invest-market/scenes';",
+      "count": 2
+    },
+    {
+      "file": "integrations/dsh-invest-provider-eastmoney/src/shared/manifest.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "5113a37ee839a8e3",
+      "line": "import { SOURCE_DESCRIPTION, SOURCE_ID, SOURCE_LABEL, VENUES } from './descriptor.ts';",
+      "count": 3
+    },
+    {
+      "file": "integrations/dsh-invest-provider-finnhub/src/host/datasets/funds.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "bf8c06e56a7f7fd1",
+      "line": "import { DatasetError, dateParam, limitParam, optionalSymbolParam, symbolParam, textParam } from './factory.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-fmp/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "3f66bc74304e5fcf",
+      "line": "import { credentialSourceLabel, LOG_PREFIX, PLUGIN_NAME } from './shared/descriptor.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-infoway/src/host/detail.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "39e1a14793d51667",
+      "line": "DetailFacet,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-infoway/src/host/metals.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "8200352aa276eeda",
+      "line": "import { resolveKey, type KeySourceOptions } from './auth.ts';",
+      "count": 2
+    },
+    {
+      "file": "integrations/dsh-invest-provider-longbridge/src/host/detail.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "70e4ef935bd3a00a",
+      "line": "const CURRENCIES: Readonly<Record<string, string>> = {",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-longbridge/src/host/detail.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "7faddb811a120d40",
+      "line": "import { LongbridgeSymbolError, marketOfSymbol, normalizeLongbridgeSymbol } from './symbol.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-longbridge/src/host/exchange.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f49a3841347529bb",
+      "line": "EXECUTOR_ID,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-longbridge/src/host/executor.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "6d6a1e8bcb2d8b48",
+      "line": "async function snapshotOf(account: TradingAccount, supplied?: Readonly<Record<string, string>>): Promise<AccountSnapshot> {",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-longbridge/src/host/stream.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "08de526202a83a75",
+      "line": "EgressPort,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-longbridge/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "0f34bc61376a3204",
+      "line": "import { EXECUTOR_ID, PLUGIN_NAME, SOURCE_ID } from './shared/descriptor.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-polymarket/src/host/stream.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "ae91ee04ca08c06d",
+      "line": "const warn = options.warn ?? (() => {});",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-sina/src/host/datasets.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "9cda19bfd040e1c7",
+      "line": "function assignmentFields(text: string): string[] {",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-sse/src/host/datasets.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "16222b64c7395dc3",
+      "line": "type DragonTigerRow,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-szse/src/host/catalog.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "cc6a839ced264840",
+      "line": "const base = options.base ?? SITE_BASE;",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-szse/src/host/facets.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "4f137bbe8ab8c661",
+      "line": "function aggregateTimeframeOf(timeframe: string): AggregateTimeframe {",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-szse/src/host/lake.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "708b4f6e067d8233",
+      "line": "const REFERER = 'https://www.sse.com.cn/';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-tencent-finance/src/host/datasets.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "758e24f86e4bd713",
+      "line": "GLOBAL_CARD_ID,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-tencent-finance/src/host/detail.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "ac19ab34ad479b91",
+      "line": "function levelAt(values: readonly unknown[], priceAt: number, volumeAt: number, symbol: string): DepthLevel | undefined {",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-tencent-finance/src/host/detail.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "09976d69307326a4",
+      "line": "import { DAILY_BASE_URL, SOURCE_LABEL } from '../shared/descriptor.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-tencent-finance/src/host/orderbook-stream.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "590fd1ab594577ae",
+      "line": "DepthSnapshot,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-tencent-finance/src/host/orderbook-stream.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "9d3765168c600e5d",
+      "line": "StreamTicker,",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-tushare/src/host/datasets.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "cb4fe9f05e82ccd2",
+      "line": "const statement = enumParam<FinancialStatement>(params, 'statement', FINANCIAL_STATEMENTS, 'income');",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-tushare/src/host/history.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "d75eb34df83a2ec6",
+      "line": "import { createTushareClient, type TushareCall, type TushareClient } from './http.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-tushare/src/host/http.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "33a04623dac80686",
+      "line": "import { API_ORIGIN, TOKEN_REF } from '../shared/descriptor.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-tushare/src/host/provider-config.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "2fefa9f93feedbee",
+      "line": "import { PLUGIN_NAME, POINTS_NOTE, SOURCE_LABEL, TOKEN_REF } from '../shared/descriptor.ts';",
+      "count": 1
+    },
+    {
+      "file": "integrations/dsh-invest-provider-viben/src/host/oauth.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "4bde8f9593d57d07",
+      "line": "const origin = resolved.origin;",
+      "count": 1
+    },
+    {
+      "file": "packages/api/dsh-invest-executor-api/src/api.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "62b4fdf92218056b",
+      "line": "import { projectExecutorSession } from 'dsh-invest-executor-session-projection';",
+      "count": 1
+    },
+    {
+      "file": "packages/api/dsh-invest-executor-api/src/checkpoint.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f259bc68353c390e",
+      "line": "import { turnsOf } from './turn-outline.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/client/dsh-invest-executor-session-ui/src/chat-row-model.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f5566675aba0ff8a",
+      "line": "import { executorOrderCard } from './executor-order-card.tsx';",
+      "count": 1
+    },
+    {
+      "file": "packages/client/dsh-invest-executor-session-ui/src/chat-row-model.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "ed4e4dab6f30ae04",
+      "line": "import type { ChatMode } from './state.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/client/dsh-invest-executor-session-ui/src/ChatView.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "04670b96c0284cd4",
+      "line": "import type { ExecutorChatNode, ExecutorConversationSnapshot, ExecutorNodeStore } from './conversation-core/index.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/client/dsh-invest-executor-session-ui/src/executor-node-renderers.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "c608c51c80afaba9",
+      "line": "import type { ExecutorChatNode } from './conversation-core/index.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/client/dsh-invest-executor-session-ui/src/session-export.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "29d974039c640c51",
+      "line": "function text(value: string | number | undefined): string {",
+      "count": 1
+    },
+    {
+      "file": "packages/client/dsh-invest-executor-ui/src/registry.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "65335bc8c92f5cdf",
+      "line": "import type { ComponentType } from 'react';",
+      "count": 1
+    },
+    {
+      "file": "packages/client/dsh-invest-ui-primitives/src/order-book.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "d790a3718058fb42",
+      "line": "const { side, level, levelText, price, size, total, maxTotal, format, tone, testId } = props;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-canvas/src/client/cards/hooks.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "552886c1a69bbcf7",
+      "line": "function quoteOf(value: unknown): CanvasQuote | undefined {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-canvas/src/shared/canvas.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "e3569ca81c6d0b44",
+      "line": "size: { readonly w: number; readonly h: number },",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-executor-context/src/client/components/actions-tab.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "b1512e20cd23cd6d",
+      "line": "function toneOf(group: ComposeActionGroup): string {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-home/src/client/discover/card-frame.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "4d123eff007a6417",
+      "line": "const t = (key: DictKey): string => dictionaryFor(locale)[key];",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-home/src/client/discover/shell.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "1436ec57a518c404",
+      "line": "function openerOf(root: ParentNode | null, cardId: string): HTMLElement | null {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-home/src/client/discover/shell.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "c43190e190134f29",
+      "line": "function scrollRootOf(node: HTMLElement | null): HTMLElement | null {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-home/src/client/discover/shell.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "4b555f41a3d8b8d8",
+      "line": "useEffect,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-home/src/host/catalog.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "13b1b87d805b8f7a",
+      "line": "const scene = chosen?.resolved?.via === 'scene'",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-home/src/host/catalog.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "18a8b59951bc48f1",
+      "line": "HomeCardRegistration,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-home/src/host/ranking-catalog.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "927a7268e11ab541",
+      "line": "const seedById = new Map(seed.map((one) => [one.id, one]));",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-market/src/client/categories.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "5c95d34ef802217d",
+      "line": "Clock,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-market/src/client/components/etf-detail-hero.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "3852822594b0b0b4",
+      "line": "function trimmed(value: number, digits: number): string {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-market/src/client/components/modules/lhb.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "d3ee95b3955bf84a",
+      "line": "const { row, rank, t, onOpen } = props;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-market/src/client/components/modules/quote-board.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "d3faf5c4848f6924",
+      "line": "import type { OpenInstrumentTarget } from '../../types.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-market/src/client/detail-tabs/fundamentals.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "1af2089fb2afeadd",
+      "line": "const { t, market, ticker, locale } = props;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-market/src/client/lazy-market-surface.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "e6bb2ee9c0c26a52",
+      "line": "import { boundTranslate, type LocaleSource } from './i18n.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-pine/src/client/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "a246f9b3f2bc01f1",
+      "line": "const PREFIX = '[dsh-invest-pine]';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-schedule/src/host/routes.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "2a14a234001f7d60",
+      "line": "import type { CreateScheduleInput, ScheduleFilter, ScheduleRuleInput, UpdateSchedulePatch } from '../shared/schedule.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-schedule/src/host/service.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "bea4cbc4f12905db",
+      "line": "dueAt: (now) => {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-schedule/src/index.ts",
+      "rule": "typescript(no-misused-promises)",
+      "hash": "030194277af91eb7",
+      "line": "void created.dispose().finally(() => opened.close().catch((error: unknown) => {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-watchlist/src/client/components/watchlist-surface.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "876d99dc8b0085a8",
+      "line": "const detailLocale: 'zh' | 'en' = locale === 'en' ? 'en' : 'zh';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-watchlist/src/client/components/watchlist-surface.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "a60d63d2adbd12e1",
+      "line": "function PlusGlyph(): ReactElement {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-watchlist/src/client/grid-render.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "6bde8a6644017d9e",
+      "line": "type DrawArgs,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-watchlist/src/client/grid.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "a3fa5fad1ee10a60",
+      "line": "const [name = '', code = '', , status = ''] = String(this.value ?? '').split('\\u0000');",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-watchlist/src/client/grid.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "e8bc367dc7ddf35a",
+      "line": "type QuoteStatus,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest-watchlist/src/client/lazy-watchlist-surface.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "e6bb2ee9c0c26a52",
+      "line": "import { boundTranslate, type LocaleSource } from './i18n.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/channel/client.ts",
+      "rule": "typescript(no-explicit-any)",
+      "hash": "f96fe1a649327b3d",
+      "line": "addEventListener(type: 'open' | 'message' | 'close' | 'error', listener: (event: any) => void): void;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/chart/extensions.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "073a845de0b864ca",
+      "line": "ChevronLeft,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/chart/extensions.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "15c8510c0c0f1482",
+      "line": "Square,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/chart/extensions.ts",
+      "rule": "typescript(no-misused-promises)",
+      "hash": "ec727e59086151b9",
+      "line": "const add = button(copy('添加到图表', 'Add to chart'), async () => {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/chart/market-stream.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "5ec0f75a7bfd4c1c",
+      "line": "import type { OHLCV } from '@luxalgo/vela';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/chart/order-chart.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "0aec657726b2ccd1",
+      "line": "import type { OrderChartSubject } from 'dsh-invest-executor-session-ui';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/chart/vela-controller.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "96730d8d10a551af",
+      "line": "const COMPACT_WIDTH = 640;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/chart/vela-controller.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "85ffe8a10d9f0966",
+      "line": "import { bareTickerOf } from './venue-market.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/chart/vela-controller.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "491f08c2379537d4",
+      "line": "import { chartContributionRegistry } from './contributions/registry.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/chart/vela-controller.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "c5246c9711c96f86",
+      "line": "let contributionMarks: ReturnType<typeof createMarksApi> | undefined;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/chart-page.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "295e88ac4fc87587",
+      "line": "configureVelaReplay,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/chart-page.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "99fbbec72da4a634",
+      "line": "const intradaySubject: IntradaySubject = {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/chart-page.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "fe4e584ab491e217",
+      "line": "import { ChevronDown, LayoutGrid } from 'lucide-react';",
+      "count": 2
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/chart-page.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "1bff448bc271cbad",
+      "line": "import { clientChartProviderOf } from '../chart/provider-registry.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/chart-page.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "622c196da47433db",
+      "line": "import { venueClockOf, venueStreamChannelsOf, venueTimeframesOf } from '../chart/venue-timeframes.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/chart-page.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f6617ef6f9d79eff",
+      "line": "import type { StreamChannel } from '../../shared/invest/stream.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/instrument-detail-chart.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f7d758683753f9ac",
+      "line": "const [intradayMeta, setIntradayMeta] = useState<{",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/instrument-detail-chart.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "622c196da47433db",
+      "line": "import { venueClockOf, venueStreamChannelsOf, venueTimeframesOf } from '../chart/venue-timeframes.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/instrument-detail-chart.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "a88fc4d5f56acff1",
+      "line": "import type { ContractSpec, MarketFamily } from '../../shared/invest/identity.ts';",
+      "count": 2
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/instrument-detail-chart.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f6617ef6f9d79eff",
+      "line": "import type { StreamChannel } from '../../shared/invest/stream.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/settings-card.tsx",
+      "rule": "typescript(no-floating-promises)",
+      "hash": "dc547eb3da53ca50",
+      "line": "onChange={(next) => { settings.set('colorScheme', next); }}",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/settings-card.tsx",
+      "rule": "typescript(no-floating-promises)",
+      "hash": "5ea16a08c17eb25f",
+      "line": "onChange={(next) => { settings.set('experienceImprovement', next); }}",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/settings-card.tsx",
+      "rule": "typescript(no-floating-promises)",
+      "hash": "88f1bda0ac545bd1",
+      "line": "onChange={(next) => { settings.set('externalLinkOpening', next); }}",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/settings-card.tsx",
+      "rule": "typescript(no-floating-promises)",
+      "hash": "4d2bef50ad1dbafd",
+      "line": "onChange={(next) => { settings.set('panelSwitch', next); }}",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/settings-card.tsx",
+      "rule": "typescript(no-floating-promises)",
+      "hash": "f3c4549e97cced01",
+      "line": "onChange={(next) => { settings.set('pinToSidebar', next); }}",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/simulator-data-page.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "0be3ae19f99549c0",
+      "line": "function requestOfIntent(view: IntentView): CreateDownloadInput {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/simulator-page.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "17c7106955a1d6de",
+      "line": "function marketKeyOf(row: InstallationView): string {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/strategy-list.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "1f9a4052ff6630b2",
+      "line": "t, strategies, onOpenStrategy, onOpenExecutorSession, onRunStrategy, onNewStrategy, onManage, summaries, locale, onRefresh,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/components/symbol-search-panel.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "a752a9f0dd3f5d5d",
+      "line": "const SOURCE_CACHE_TTL_MS = 10 * 60_000;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/detail-section-body.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "9359f2f287c406a1",
+      "line": "formatAmount,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/detail-section-body.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "590a27fac39091d3",
+      "line": "formatDateTime,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/detail-section-body.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "80007a9d0408ef66",
+      "line": "formatPercent,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/detail-section-body.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "c3067ce28b9a1682",
+      "line": "formatPrice,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/detail-section-body.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "cc5460cacf37630b",
+      "line": "formatVolume,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "be248d7691d62d88",
+      "line": "import { ALL_DICT_EN, ALL_DICT_ZH, DICT_EN, DICT_ZH, type Translate } from './i18n.ts';",
+      "count": 3
+    },
+    {
+      "file": "packages/dsh-invest/src/client/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "b764dff2765eb723",
+      "line": "import type { LocaleId } from '../shared/locale.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/index.ts",
+      "rule": "typescript(no-explicit-any)",
+      "hash": "f96fe1a649327b3d",
+      "line": "addEventListener(type: 'open' | 'message' | 'close' | 'error', listener: (event: any) => void): void;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/instrument/controller.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "11e7c64b41356699",
+      "line": "type QuoteHint,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/instrument/instance.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "209c3db167d786df",
+      "line": "type InstrumentDetailSnapshot,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/invest/pages.ts",
+      "rule": "typescript(no-explicit-any)",
+      "hash": "78914ea9664a57c7",
+      "line": "const registry = createRegistry<PageRegistration<any> & { readonly id: string }>('页面', warn);",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/invest/types.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "e234234ce87cded6",
+      "line": "import type { ProviderConfigPanel, ProviderConfigPanelRegistry } from '../../shared/provider-config.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/mux/client.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "89f4d31d23181998",
+      "line": "import type { MuxTransport, MuxTransportHandlers, MuxTransportState } from './transport.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/mux/lane.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "e5171e2239d94d3b",
+      "line": "import { parseClientFrame as parseChannelFrame, parseHostFrame as parseChannelHostFrame } from '../../shared/frames.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/mux/lane.ts",
+      "rule": "typescript(no-explicit-any)",
+      "hash": "28745a29987ead9b",
+      "line": "addEventListener(type: LaneEvent, listener: (event: any) => void): void {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/mux/lane.ts",
+      "rule": "typescript(no-explicit-any)",
+      "hash": "e306fdbbca63ba75",
+      "line": "private readonly listeners = new Map<LaneEvent, Set<(event: any) => void>>();",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/mux/needs.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "3e36aef542dbfcfd",
+      "line": "function fallbackWireOf(need: Need, options: NeedOptions = {}): WireNeed | undefined {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/mux/port.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f0ce7569ae265cf0",
+      "line": "const offConnection = client.onStatus(() => { notify(); });",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/mux/transport.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "2c5bd9cd0dd69480",
+      "line": "import { carrierSocketImpl } from '../ws-carrier.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/mux/transport.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f5f853cb50e0a294",
+      "line": "import { wsUrlOf } from '../ws-url.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/mux/transport.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "df58698560f83a08",
+      "line": "MUX_PATH,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/mux/transport.ts",
+      "rule": "typescript(no-explicit-any)",
+      "hash": "f96fe1a649327b3d",
+      "line": "addEventListener(type: 'open' | 'message' | 'close' | 'error', listener: (event: any) => void): void;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/pages/page-stack-view.tsx",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "8740770a3e8e31ca",
+      "line": "const EMPTY_STACK: readonly never[] = [];",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/shell.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "7dd84bc58c4c691f",
+      "line": "type ClientChannel,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/shell.ts",
+      "rule": "typescript(no-explicit-any)",
+      "hash": "833a52b9bb8a8c76",
+      "line": "addEventListener(type: 'open' | 'message' | 'close' | 'error', listener: (event: any) => void): void {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/stream-types.ts",
+      "rule": "typescript(no-explicit-any)",
+      "hash": "f96fe1a649327b3d",
+      "line": "addEventListener(type: 'open' | 'message' | 'close' | 'error', listener: (event: any) => void): void;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/symbol-catalog.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "7e62f992fc47914b",
+      "line": "function sourceOf(value: unknown): SymbolSourceInfo | undefined {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/trading-api.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "bf901c8078417aa5",
+      "line": "function sessionOf(body: Record<string, unknown>): ExecutorSession {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/trading-api.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "fa81ceb4cdf96d93",
+      "line": "import type { BacktestBar, BacktestCostEstimate, BacktestEngineInfo, BacktestExecutorSessionInput, BacktestExecutorSessionResult } from '../shared/backtest/engines.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/trading-format.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "349853da669c4281",
+      "line": "import type { Translate } from './i18n.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/ws-carrier.ts",
+      "rule": "typescript(no-explicit-any)",
+      "hash": "833a52b9bb8a8c76",
+      "line": "addEventListener(type: 'open' | 'message' | 'close' | 'error', listener: (event: any) => void): void {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/client/ws-carrier.ts",
+      "rule": "typescript(no-explicit-any)",
+      "hash": "f96fe1a649327b3d",
+      "line": "addEventListener(type: 'open' | 'message' | 'close' | 'error', listener: (event: any) => void): void;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/catalog/schedule.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "5aa07988b6a3e8b5",
+      "line": "ScheduleStatus,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/catalog/store.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "20428fe70d4bad34",
+      "line": "const STAGING_TTL_MS = 60 * 60 * 1_000;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/catalog/store.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "afbb445263dd30a9",
+      "line": "function rowOf(raw: Row, stale: boolean): CatalogHitRow {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/detail/actions.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "5cdfcbfe2d70610d",
+      "line": "type CodedFailure = 'bad-args' | 'data-unavailable';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/detail/merged.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "0d7e88d36b46dc2a",
+      "line": "type DetailQuery,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/feed/proxy.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "227ca42fef5c14bc",
+      "line": "import type { FetchImpl, FetchJsonInit } from './index.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/feed/venues.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "2bb79b8490db4100",
+      "line": "function rowsOf(payload: unknown): unknown[][] {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/invest/bars-reports.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "63c3c35f3bda2405",
+      "line": "import { barPlaneKeyOf, barsSceneOf, type BarSelection } from './bars-selection.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/invest/feed-facade.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "a5b87c232f30dcc6",
+      "line": "type FeedQuery,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/invest/router.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "73d8c6b0f2e38009",
+      "line": "VenueQuery,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/actions.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "d89e2f230a511d30",
+      "line": "import { codedError, type ActionRunContext, type InvestAction } from '../../shared/actions.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/actions.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "fc809d784330e5ec",
+      "line": "import { describeError } from '../../shared/errors.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/actions.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "b1664db6c4973531",
+      "line": "import type { IntentView } from './projections.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/attempts.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "256464300722a74c",
+      "line": "function eventProblem(raw: unknown): string | undefined {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/attempts.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "522d9c0641f86237",
+      "line": "function normalizeEvent(event: AttemptEvent): AttemptEvent {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/dedupe.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "4a58afa030d38f27",
+      "line": "import type { Intent, Selector, Target } from './intents.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "45f6c673e1bd6f43",
+      "line": "type Intent,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/routes.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "170003f54915839d",
+      "line": "const attemptsPerMinute = own.filter((event) =>",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/routes.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "7a5c888744dddabd",
+      "line": "import { marketTypeMatches } from './market-type.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/schedule.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "36985577690a0c25",
+      "line": "ScheduleChild,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/scheduler.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "7b79d0fdbdf0a8c7",
+      "line": "import { appendAttempt, blockedWindows, groupAttemptsBySeries, readAttempts, type AttemptEvent } from './attempts.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/scheduler.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "76433384d3daad03",
+      "line": "import { completionOf, readCompletions, setCompletion, type CompletionsFile } from './completions.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/lake/series.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "b2da6ca0ffcd4212",
+      "line": "let seriesId: string;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/mux/kinds/private.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "1ddee743b206354b",
+      "line": "import type { KindId, KindInfo } from '../../../shared/mux/wire.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/mux/server.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "b0a93859e7860f39",
+      "line": "type HostEvent,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/observability/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "47b9d3f0a5d12a0b",
+      "line": "import { PLUGIN_VERSION } from '../../shared/about.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/schedule/registry.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "1312088fae610e1a",
+      "line": "ScheduleDetail,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/schedule/service.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "3d0fbf0b25b85f1b",
+      "line": "const notFound = (id: string): ScheduleOutcome => ({ ok: false, code: 'not-found', error: `schedule ${id} was not found` });",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/schedule/time-source.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "c333b9d647c2b210",
+      "line": "function messageOf(error: unknown): string {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/sources/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "aa97d4b55a36cb82",
+      "line": "import type { StreamFacet, VenueManifest } from '../../shared/invest/manifest.ts';",
+      "count": 2
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/actions.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "6c200a9a01264c7c",
+      "line": "import { executorSessionViewOf } from './reveal.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/exchanges.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "34e05bf506a7b0ad",
+      "line": "type ExchangeCapabilitySettings,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/executor-session-host.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "d035b058481a3894",
+      "line": "import { buildExecutorSessionHeader } from './executor-session-header.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/executor-session-service.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "5ddff8c42806ab1a",
+      "line": "function foldAgents(events: readonly ExecutorEvent[]): readonly string[] {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/routes.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "719dd834ac7e0eb1",
+      "line": "import { normalizeRiskLimits, parseAccount, parseAllocation, parseExecutionInput, parseStrategy, type Allocation, type TradingAccount } from '../../shared/trading/index.ts';",
+      "count": 2
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "890b5045b565fe82",
+      "line": "async function cancelProtectivesWhenFlat(",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "150ed462d8d55dcd",
+      "line": "async function hydratePaperConditionals(executorSession: ExecutorSession): Promise<void> {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "cce6562bf254cea3",
+      "line": "async function refreshResult(executorSession: ExecutorSession, account: TradingAccount): Promise<void> {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "c8d378c019fec6c4",
+      "line": "async function syncRecord(executorSession: ExecutorSession, record: OrderRecord): Promise<{ view: OpenOrderView; queried: boolean }> {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "3d3b0b21dcacd8d4",
+      "line": "async function triggerPaperConditionals(input: PriceObservation): Promise<void> {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "7e1101691bf336de",
+      "line": "const triggers = createTriggerEngine();",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "5b642a8f0cb75bf7",
+      "line": "function paperConditionalCancel(executorSessionId: string, clientOrderId: string): boolean {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "5595270cf11832de",
+      "line": "function paperConditionalResting(intent: OrderIntent, account: TradingAccount): RestingOrder | undefined {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "b664d35a333feca8",
+      "line": "function paperExecutorOf(account: TradingAccount | undefined): TradingExecutor | undefined {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "f33ed559681622b1",
+      "line": "function replace(executorSession: ExecutorSession, status: ExecutorSession['status'], extra: Partial<ExecutorSession> = {}): ExecutorSession {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "0d61f89da6b82364",
+      "line": "function reserveSlug(strategyId: string, slug: string): () => void {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "593874e2df9e6839",
+      "line": "function riskConfigOf(executorSession: ExecutorSession): RiskRuleConfig {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "ccb3eb91ddd30944",
+      "line": "function venueOrderViewOf(raw: unknown): OpenOrderView | undefined {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "a3ea1d216952c303",
+      "line": "import { createAdmissionGate, type WakeupSink } from './admission.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "ca5f7bd96cb98226",
+      "line": "import { randomUUID } from 'node:crypto';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "12f13444412298a8",
+      "line": "parseExecutorSession,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "175cdf879be3b48c",
+      "line": "slugOf,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/runtime.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "a4202769da1940fe",
+      "line": "type ExecutorSessionExecution,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/trading/triggers.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "99055be10dca1241",
+      "line": "const now = options.now ?? (() => Date.now());",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/watchlist/service.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "e2c6dbe558132db1",
+      "line": "isWatchlistContributionId,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/host/watchlist/service.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "77619f976f8595d1",
+      "line": "type WatchlistQuoteSource,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "6ec2388652491089",
+      "line": "const created = runtime;",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "67bd44d2b0108472",
+      "line": "import { BUILTIN_PROVIDERS } from './shared/settings.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "1b6a72982da04e6f",
+      "line": "import { createExchangeRegistry, type ExchangeAdapter, type InvestExchanges } from './host/trading/exchange-registry.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "3b3e409d13232b16",
+      "line": "import { createExecutorSessionApi, ExecutorApiError, type ExecutorHistoryPage, type ExecutorHistoryRequest, type ExecutorSessionApi, type ExecutorSessionLinkView, type ExecutorSessionSummaryView } fro",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "2dcb07024cc76a9c",
+      "line": "import { createWebSocketAgent, parseProxyUrl } from './host/feed/proxy.ts';",
+      "count": 2
+    },
+    {
+      "file": "packages/dsh-invest/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "afd0082ad140bc52",
+      "line": "import { WebSocket as WsWebSocket, WebSocketServer } from 'ws';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/index.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "70b0737bd31300ce",
+      "line": "type ActionCall, type ActionTarget, type ClaimableAdmission, type ComposeExecutor,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/index.ts",
+      "rule": "typescript(no-misused-promises)",
+      "hash": "293efca091bbd579",
+      "line": "handler: trackHttpActions(createInvestHandler(prefs, () => store.status, {",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/shared/invest/manifest.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "590fd1ab594577ae",
+      "line": "DepthSnapshot,",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/shared/invest/manifest.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "24d0145fe0e8aa4d",
+      "line": "import type { InstrumentRef } from './identity.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/dsh-invest/src/shared/venue-session.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "7825b19034f74a7f",
+      "line": "const DAY_MS = 86_400_000;",
+      "count": 1
+    },
+    {
+      "file": "packages/session/dsh-invest-executor-session-persistence-jsonl/src/jsonl.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "03a7895e31b4fe30",
+      "line": "import type { ExecutorSessionWarning, WarningSink } from './types.ts';",
+      "count": 1
+    },
+    {
+      "file": "packages/session/dsh-invest-executor-session-persistence-jsonl/src/lock.ts",
+      "rule": "eslint(no-unused-vars)",
+      "hash": "00d0bbbf8ff5a387",
+      "line": "} catch (error) {",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-pbc:把人民银行的社会融资规模增量注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册一个 dataset:
+# `pbc:social-financing`。
+#
+# 不需要 API Key:上游是官网「统计数据」栏目按月发布的 Excel 附件。
+- insert:
+    - id: dsh-invest-provider-pbc
+      name: dsh-invest-provider-pbc

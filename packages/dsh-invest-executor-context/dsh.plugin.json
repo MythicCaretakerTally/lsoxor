@@ -1,0 +1,17 @@
+{
+  "id": "dsh-invest-executor-context",
+  "name": {
+    "zh": "上下文",
+    "en": "Context"
+  },
+  "description": {
+    "zh": "执行会话的「上下文」页签：Compose 动作、invest_action 目录与本会话调用痕迹；需要 dsh-invest；可选。",
+    "en": "Context tab in executor sessions: Compose actions, the invest_action catalog and this session's call traces; requires dsh-invest; optional."
+  },
+  "version": "0.1.0",
+  "contributes": {
+    "tabs": [
+      "executor-context:actions"
+    ]
+  }
+}

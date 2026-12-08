@@ -1,0 +1,103 @@
+{
+  "name": "dsh-invest-provider-tushare",
+  "description": "沪、深、北 A 股目录与日、周、月 K 线，以及估值、财务三表、资金流、两融、涨停/跌停/炸板、龙虎榜、股东户数与增减持、分红、解禁、大宗、停复牌、交易日历与筹码等数据表；需要 TuShare Token 和 2000 积分（打板与筹码要 5000）；可选。 | Shanghai, Shenzhen and Beijing A-share catalogs and daily, weekly and monthly candles, plus data tables for valuation, the three financial statements, money flow, margin trading, limit-up/limit-down/broken boards, the daily top list and its seats, holder counts and trades, dividends, lock-up releases, block trades, suspensions, the trading calendar and chip cost; requires a TuShare token and 2000 credits (5000 for the limit and chip tables); optional.",
+  "version": "0.7.5",
+  "type": "module",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "dsh-invest"
+      ]
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md",
+    "CHANGELOG.md",
+    "THIRD-PARTY-NOTICES.md",
+    "LICENSE"
+  ],
+  "author": {
+    "name": "兮尘",
+    "url": "https://github.com/LinXueyuanStdio"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "invest",
+    "provider",
+    "tushare",
+    "a-shares",
+    "china-stocks",
+    "fundamentals"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LinXueyuanStdio/dsh-invest.git"
+  },
+  "homepage": "https://github.com/LinXueyuanStdio/dsh-invest#readme",
+  "bugs": {
+    "url": "https://github.com/LinXueyuanStdio/dsh-invest/issues"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.tests.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "node --check lib/index.js && node --check lib/client.js",
+    "verify:pack": "node scripts/verify-pack.mjs",
+    "check:all": "pnpm run build && pnpm run typecheck && pnpm run check && pnpm run verify:pack && pnpm run test",
+    "prepublishOnly": "pnpm run check:all"
+  },
+  "peerDependencies": {
+    "dsh-invest": "workspace:^",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "dsh-invest": "workspace:*",
+    "dsh-invest-executor-paper": "workspace:*",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "dsh-invest-executor-ui": "workspace:*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "icon": "icon.svg",
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  }
+}

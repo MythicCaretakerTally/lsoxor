@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# 构建产物:由 `pnpm run build` 生成,发布时由 package.json 的 files 清单带上。
+# 与核心 / watchlist 的 lib/ 同理,不进版本库(否则会出现「产物比源码新」的提交)。
+bin/

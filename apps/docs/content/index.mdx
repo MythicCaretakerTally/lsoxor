@@ -1,0 +1,61 @@
+---
+title: 快速开始
+description: 安装 dsh-invest-workbench，重启 DSH，打开投资 tab，看到首页与第一张图。
+---
+
+<Frame caption="装好 workbench 后，投资 tab 的默认落点是首页。">
+  ![投资首页](./_screenshots/01-quickstart.png)
+</Frame>
+
+## 安装
+
+在能访问 DSH profile 的终端里执行：
+
+```bash
+dsh plugin --profile web add dsh-invest-workbench
+```
+
+`dsh-invest-workbench` 是组合包，会把内核、首页、行情、自选、资产、Pine 指标引擎和内置数据源一起装上。只想装一部分时，改成安装核心包 `dsh-invest` 加需要的 `dsh-invest-provider-*`。
+
+桌面端不能用命令行改 `desktop` profile。打开应用内的 **插件** 页 → **添加插件**，填 `dsh-invest-workbench` 或包目录的绝对路径，安装后点 **立即启用**。
+
+## 重启并打开
+
+host 半是 Node 模块，装完必须重启 DSH，再刷新页面。
+
+右侧栏出现 `投资` tab。默认还会在左侧栏注册一个常驻入口；不想要时在设置里关掉 `pinToSidebar`。左侧栏被用户取消固定后，核心不会强行加回来。
+
+首次打开会落在首页。第一次使用会先问一小份问卷（市场、目标、经验、周期、风险），画像只在本机；之后 agent 按画像配自选、图表和首页。
+
+## 看到第一张图
+
+点导航里的 `图表`。新工作区没有图表文档时，图表页按 `BINANCE:BTCUSDT` 打开；没有安装 Binance provider 时，会换成当前已启用的一个源。
+
+用图表顶部的标的搜索换成自己的标的，写法是 `VENUE:TICKER`：
+
+```text
+BINANCE:BTCUSDT
+TENCENT:600519
+TENCENT:510300
+```
+
+图能画出来就说明这条链是通的。读不到时画面中间会显示 `暂时没有数据` 或 `找不到 {symbol}`，重试与可换的源都在卡片里。
+
+## 确认装上了什么
+
+```bash
+dsh --profile web --dump-config | grep -E '^\s*- id: dsh-invest'
+```
+
+输出里应看到 `dsh-invest` 与各 provider 的行。只有 `dsh-invest` 一行说明组合包没装全，或者组件被单独关掉了；回到插件页 workbench 的「包含的组件」逐个打开。
+
+## 下一步
+
+1. 认识首页、行情、资产、策略与「我的」：[工作台](./workspace)
+2. 配行情源与凭据：[数据源](./data-sources)
+3. 看指标、画线与回放：[图表](./charts)
+4. 管理分组与动态选股：[自选](./watchlist)
+5. 建策略、跑 paper 会话并下单：[交易](./trading)
+6. 让价格和公告叫醒你：[自动化](./automation)
+
+遇到问题先看 [常见问题](./faq)。

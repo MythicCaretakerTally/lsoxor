@@ -1,0 +1,55 @@
+{
+  "name": "dsh-invest-cli",
+  "description": "dsh-invest 命令行:连上正在运行的宿主(没有就自己起一个),把投资动作注册表投影成命令。 | dsh-invest CLI: attach to a running host (or spawn one) and expose its action registry as commands.",
+  "version": "0.6.5",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "dsh-invest": "./bin/dsh-invest.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "author": {
+    "name": "兮尘",
+    "url": "https://github.com/LinXueyuanStdio"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "invest",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LinXueyuanStdio/dsh-invest.git"
+  },
+  "homepage": "https://github.com/LinXueyuanStdio/dsh-invest#readme",
+  "bugs": {
+    "url": "https://github.com/LinXueyuanStdio/dsh-invest/issues"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.tests.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "node --check bin/dsh-invest.js",
+    "check:all": "pnpm run build && pnpm run typecheck && pnpm run check && pnpm run test",
+    "prepublishOnly": "pnpm run check:all"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "dsh-invest": "workspace:*",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

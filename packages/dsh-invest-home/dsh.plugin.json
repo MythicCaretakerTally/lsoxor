@@ -1,0 +1,13 @@
+{
+  "id": "dsh-invest-home",
+  "name": {
+    "zh": "首页",
+    "en": "Home"
+  },
+  "description": {
+    "zh": "投资首页：头像、搜索与消息一行，下面是可被下游插件注入的 tablist；需要 dsh-invest；可选。",
+    "en": "Invest home page: an account/search/messages row above a tab strip that downstream plugins can inject into; requires dsh-invest; optional."
+  },
+  "version": "0.1.0",
+  "contributes": {}
+}

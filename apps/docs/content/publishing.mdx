@@ -1,0 +1,70 @@
+---
+title: 发布
+description: 双通道 latest / next、依赖边规则与 order → pack → verify-installed → publish。
+---
+
+<Frame caption="插件页：更新通道与检查更新。">
+  ![插件页：更新通道与检查更新。](./_screenshots/17-publishing.png)
+</Frame>
+
+## 目标
+
+把一个 provider 发到 npm，并让 workbench 能装到它。顺序由 `release.mjs` 从安装边算出来。
+
+## 要改哪些文件
+
+```text
+package.json               version、publishConfig.access、dsh.releaseChannels
+cordis.patch.yml           insert 一行；id/name 都是包名
+scripts/verify-pack.mjs    打包内容自检（按仓库现有 provider 写）
+```
+
+`releaseChannels` 缺省是两条都发；只发预发布的包写 `["next"]`。依赖边是唯一的隔离边界：一个包的发布通道必须是它全部依赖通道的子集。
+
+## 契约
+
+通道名就是 npm dist-tag，不另起「正式版 / 预览版」：
+
+| 通道 | 含义 | 规则 |
+| --- | --- | --- |
+| `latest` | 正式版，`npm install` 的默认落点 | 只收非预发布版本；HEAD 的 tag 必须是 `v<核心版本>` 且在 `main` 上 |
+| `next` | 候选版，滚动线 | 版本必须高于 `latest`；已发布但不在 `next` 上的成员跳过 |
+
+同一个版本同一时刻只占一个 tag；**晋升**是唯一例外，且必须在一条命令里完成。
+
+四步链：
+
+```bash
+node scripts/release.mjs order --channel latest
+node scripts/release.mjs pack --channel latest
+node scripts/release.mjs verify-installed --channel latest
+node scripts/release.mjs publish --channel latest
+```
+
+`pack` 写到 `dist/npm/<channel>/`，带 `publish-order.txt` 与 `channel.json`。`publish` 调 `npm publish <tarball>`，不复打一次包，所以发出去的就是验过的那份字节。
+
+## 失败与重试
+
+- **依赖顺序**：`dsh-invest-workbench` 依赖除 cli 外的全部组件，必须最后发。先发它，用户 `pnpm add` 会在 registry 侧失败，和我们自己的代码无关。
+- **重跑安全**：registry 上已有同版本且 sha512 一致就跳过；不一致则失败 —— 说明改了东西没升版本号。
+- **发到一半断了**：重跑会从断点继续。
+- **`latest` 的 tag 不对**：不要临时给已发布版本补 tag；换通道走 `promote`。
+- **依赖仍在 `next`**：先晋升依赖，再晋升使用者；`promote --only` 只搬一个包，被点名却不在 `next` 上会拒绝。
+- **CI**：手动跑 `release.yml`，第一次把 `dry_run` 打开；`latest` 同样要求 tag 与 `package.json` 一致。
+
+## 验证
+
+```bash
+node scripts/release.mjs order --channel latest
+```
+
+预期打印一条按安装顺序排列的包名列表：provider 在 `dsh-invest-workbench` 之前；出现环、`workspace:` 协议写错、private 包被依赖都会在这里失败。
+
+```bash
+node scripts/release.mjs pack --channel latest
+node scripts/release.mjs verify-installed --channel latest
+```
+
+预期 `dist/npm/latest/` 里有每个包的 tarball；`verify-installed` 把该通道装进一次性消费者，并断言没有把别的通道的包拉进来。
+
+发布前记得在仓库根跑一次 `pnpm run check:all`；这一步不在 `release.mjs` 里替你跑。

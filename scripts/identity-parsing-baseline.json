@@ -1,0 +1,14 @@
+[
+  {
+    "file": "packages/dsh-invest-watchlist/src/client/tradingview.ts",
+    "line": 179,
+    "text": "const colon = symbol.indexOf(':');",
+    "reason": "TradingView 导出是用户粘贴的文本，前缀语法由导入方解释"
+  },
+  {
+    "file": "packages/dsh-invest/src/shared/invest/catalog.ts",
+    "line": 446,
+    "text": "const prefix = code.lastIndexOf(':');",
+    "reason": "provider 自己的交易对语法（ccxt 结算段）"
+  }
+]

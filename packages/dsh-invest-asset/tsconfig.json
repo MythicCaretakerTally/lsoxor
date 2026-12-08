@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "exactOptionalPropertyTypes": false,
+
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    /*
+     * node 类型不是为了本包的代码(本包 src 不用任何 node 全局):核心的类型解析
+     * 指向核心源码(见下方 paths),而核心 host 半的 `host/feed/**` 与
+     * `host/trading/credentials.ts` 会用 node 内建,它们随本包的类型入口
+     * `dsh-invest/client/service` 一起进同一个程序。没有 node 类型这批文件就是
+     * TS2591。与 `dsh-invest-market` 同一处境、同一解法。
+     */
+    "types": ["node"],
+
+    /*
+     * 本包对核心只有**类型**依赖;运行期那两条 import 会在 esbuild 里被
+     * external 掉/擦除。paths 让 typecheck 解析核心源码而不是已构建的
+     * `lib/*.d.ts`,因此 typecheck 本身不要求「核心先构建」。
+     */
+    "paths": {
+      "dsh-invest": ["../dsh-invest/src/index.ts"],
+      "dsh-invest/client/service": ["../dsh-invest/src/client/service.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.d.ts"]
+}

@@ -1,0 +1,183 @@
+{
+  "name": "dsh-invest",
+  "description": "DSH 插件:在官方右侧栏提供「dsh-invest」投资全生命周期工作台(发现·研究·交易) | DSH plugin: an investment life-cycle workbench in the official right sidebar.",
+  "icon": "icon.svg",
+  "version": "0.12.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/client/index.d.ts",
+      "import": "./lib/client.js",
+      "default": "./lib/client.js"
+    },
+    "./client/service": {
+      "types": "./lib/client/service.d.ts",
+      "import": "./lib/client.js",
+      "default": "./lib/client.js"
+    },
+    "./identity": {
+      "types": "./lib/identity.d.ts",
+      "import": "./lib/identity.js",
+      "default": "./lib/identity.js"
+    },
+    "./testing": {
+      "types": "./lib/testing.d.ts",
+      "import": "./lib/testing.js",
+      "default": "./lib/testing.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "author": {
+    "name": "兮尘",
+    "url": "https://github.com/LinXueyuanStdio"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "invest",
+    "investment",
+    "portfolio",
+    "sidebar"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "lib/identity.js",
+    "lib/testing.js",
+    "lib/**/*.d.ts",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "icon.svg",
+    "docs/DETAIL.md",
+    "docs/DETAIL.zh.md",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "THIRD-PARTY-NOTICES.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LinXueyuanStdio/dsh-invest.git"
+  },
+  "homepage": "https://github.com/LinXueyuanStdio/dsh-invest#readme",
+  "bugs": {
+    "url": "https://github.com/LinXueyuanStdio/dsh-invest/issues"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/build-types.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.tests.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "verify": "node scripts/verify.mjs",
+    "verify:plugin": "node scripts/verify-plugin.mjs",
+    "check": "node --check lib/index.js && node --check lib/client.js",
+    "dev:watch": "node scripts/watch.mjs",
+    "dev:web": "node scripts/web.mjs",
+    "dev:register": "node scripts/register.mjs",
+    "check:all": "pnpm run build && pnpm run typecheck && pnpm run check && pnpm run verify && pnpm run verify:plugin && pnpm run test",
+    "prepublishOnly": "pnpm run check:all",
+    "build:types": "node scripts/build-types.mjs",
+    "migrate:chart-instrument": "node scripts/migrate-chart-instrument.mjs"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-client-ui-dockkit": ">=0.2.2-rc.1",
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.2-rc.1",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.2.2-rc.1",
+    "@deepseek-ai/schemastery": "^3.18.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-client-ui-dockkit": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-primitives": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-client-ui-dockkit": "0.2.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-primitives": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-slots": "0.2.0-rc.2",
+    "@deepseek-ai/schemastery": "^3.20.0",
+    "@luxalgo/vela": "^0.11.2",
+    "@luxalgo/vela-ui": "^0.4.7",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "dsh-invest-executor": "workspace:*",
+    "dsh-invest-executor-action-ui": "workspace:*",
+    "dsh-invest-executor-api": "workspace:*",
+    "dsh-invest-executor-bridge": "workspace:*",
+    "dsh-invest-executor-clock": "workspace:*",
+    "dsh-invest-executor-loop": "workspace:*",
+    "dsh-invest-executor-session": "workspace:*",
+    "dsh-invest-executor-session-format": "workspace:*",
+    "dsh-invest-executor-session-persistence": "workspace:*",
+    "dsh-invest-executor-session-persistence-jsonl": "workspace:*",
+    "dsh-invest-executor-session-persistence-sqlite": "workspace:*",
+    "dsh-invest-executor-session-projection": "workspace:*",
+    "dsh-invest-executor-session-title": "workspace:*",
+    "dsh-invest-executor-session-ui": "workspace:*",
+    "dsh-invest-executor-ticket": "workspace:*",
+    "dsh-invest-ui-primitives": "workspace:*",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.2.0",
+    "node-sql-parser": "^5.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@codemirror/lang-javascript": "^6.2.5",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.43.14",
+    "@deepseek-ai/dsh-util-time": "0.2.2-rc.3",
+    "codemirror": "^6.0.2",
+    "hyparquet": "1.35.1",
+    "hyparquet-writer": "0.17.0",
+    "lucide": "^1.91.0",
+    "lucide-react": "^1.88.0",
+    "motion": "^12.43.0",
+    "ws": "^8.22.0",
+    "zod": "4.6.6"
+  }
+}

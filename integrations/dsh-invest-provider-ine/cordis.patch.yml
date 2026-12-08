@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-ine:把上期能源的横截面数据注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册三个 dataset:
+# `ine:futures-daily` / `ine:option-daily` / `ine:position-rank`。
+#
+# 不需要 API Key:上游是官网「数据」栏目按日发布的 JSON 文件(与上期所同一套格式)。
+# 文件里混着上期所的品种,本包按品种白名单保留上期能源那一半。
+- insert:
+    - id: dsh-invest-provider-ine
+      name: dsh-invest-provider-ine

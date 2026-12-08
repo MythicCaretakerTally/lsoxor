@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Binance market & trading",
+    "description": "Binance crypto spot and perpetual quotes, plus trading from a live or testnet account; public market data needs no API key, trading requires a Binance API key; optional."
+  }
+}

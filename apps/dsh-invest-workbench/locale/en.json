@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSH Invest Workbench",
+    "description": "An investment plugin for DSH built for individual traders: charts, watchlist, portfolio, strategy execution and twenty-plus data sources; data stays local, you choose the model, and plugins are optional.",
+    "detail": "docs/DETAIL.md"
+  }
+}

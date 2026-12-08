@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-defillama:把 DeFiLlama 的 TVL 与稳定币注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册三个 dataset:
+#   defillama:chains / defillama:chain-tvl / defillama:stablecoins
+#
+# 不需要 API Key:DeFiLlama 的两个公开站点都免 key。免 key 意味着共享匿名配额,
+# 所以三个 dataset 的轮询下限与缓存 TTL 都是 5 分钟(见 README 的「限流」)。
+- insert:
+    - id: dsh-invest-provider-defillama
+      name: dsh-invest-provider-defillama

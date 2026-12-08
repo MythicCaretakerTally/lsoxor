@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session action UI",
+    "description": "The read-only presentation layer for executor sessions: it renders InboxView / ApprovalView / ReconcileView as action cards, one merged approval thread, and a reconcile thread, and hands decisions back through callbacks."
+  }
+}

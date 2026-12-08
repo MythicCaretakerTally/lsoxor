@@ -1,0 +1,14 @@
+// OpenMarket → Pine v6: MACD
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · MACD", "OM MACD", overlay=false)
+
+fast = input.int(12, "Fast", minval=1)
+slow = input.int(26, "Slow", minval=1)
+signal = input.int(9, "Signal", minval=1)
+[macdLine, signalLine, hist] = ta.macd(close, fast, slow, signal)
+plot(macdLine, "MACD", color=color.blue, linewidth=1)
+plot(signalLine, "Signal", color=color.orange, linewidth=1)
+plot(hist, "Histogram", style=plot.style_columns, color=hist >= 0 ? color.new(color.green, 40) : color.new(color.red, 40))
+hline(0, "Zero", color=color.new(color.gray, 40))

@@ -1,0 +1,15 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-polymarket:把 Polymarket 预测市场注册进核心的微内核。
+#
+# 本包向 `ctx.invest.provideVenues` 注册一份 manifest,数据切面:
+#  · catalog  —— 按 24h 成交量排序的活跃市场(事件 → 市场 → outcome)
+#  · history  —— outcome 的 0–1 概率 K 线(1h / 4h / 1d / 1w / 1M)
+#  · snapshot —— 自选用的最新概率与 24h 涨跌
+#  · detail   —— 简况:问题、结算时间、成交量、规则说明
+#  · execution —— 本地 paper + 原生 CLOB live
+#
+# live 下单要钱包签名(L1 私钥 + L2 API 凭据)与链上 allowance;这些凭据只从
+# ProviderCredentials 读,不写进 manifest。
+- insert:
+    - id: dsh-invest-provider-polymarket
+      name: dsh-invest-provider-polymarket

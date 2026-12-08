@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Blockchain.com 链上数据",
+    "description": "Bitcoin 链上统计与序列，含价格、哈希率、交易数、难度与内存池；无需 API Key，免费；可选。"
+  }
+}

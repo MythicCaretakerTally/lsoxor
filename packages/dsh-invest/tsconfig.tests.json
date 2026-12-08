@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    // 用例 import node:assert / vitest;应用代码保持 types: []。
+    "types": ["node"],
+    // 跨包测试和本包使用同一份源码契约，避免 EpochMs 的品牌分裂。
+    "paths": {
+      "dsh-invest": ["./src/index.ts"],
+      "dsh-invest/identity": ["./src/identity.ts"],
+      "dsh-invest-shared": ["../dsh-invest-shared/src/index.ts"]
+    }
+  },
+  "include": [
+    "tests/**/*.ts",
+    "tests/**/*.tsx",
+    "vitest.config.ts"
+  ]
+}

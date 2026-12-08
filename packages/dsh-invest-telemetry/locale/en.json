@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Telemetry",
+    "description": "Sends invest telemetry events and provider request traces to an OTLP endpoint; makes no requests when no endpoint is configured; optional."
+  }
+}

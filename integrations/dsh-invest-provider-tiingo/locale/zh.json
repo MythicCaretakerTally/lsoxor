@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tiingo 美股",
+    "description": "Tiingo 的美股目录与分钟至日线 K 线；需要 Tiingo API Key，免费档限 500 标的/月，行情不复权；可选。"
+  }
+}

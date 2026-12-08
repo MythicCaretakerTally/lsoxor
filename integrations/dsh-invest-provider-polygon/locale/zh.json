@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Polygon 美股",
+    "description": "Polygon 的美股目录与分钟至日线 K 线；需要 Polygon API Key，免费档限 5 次/分、2 年历史，行情不复权；可选。"
+  }
+}

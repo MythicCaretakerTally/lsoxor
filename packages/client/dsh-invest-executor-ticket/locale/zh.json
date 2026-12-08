@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器会话下单票",
+    "description": "执行会话里四品种（永续 / 现货 / 港股 / A 股）的下单票：从 action variant 派生模型、校验草稿、造出锁定 executor/account 的 action call，并渲染五档盘口与止盈止损。"
+  }
+}

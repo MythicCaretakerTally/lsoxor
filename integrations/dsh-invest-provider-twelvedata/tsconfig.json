@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "exactOptionalPropertyTypes": false,
+
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "types": [],
+
+    /*
+     * 核心包的清单只导出 lib/**，而 lib 里的 .d.ts 是构建产物。
+     * 把类型解析指到核心源码入口 —— 类型与源码同步，且不要求先构建核心。
+     *
+     * 只影响 typecheck：对 `dsh-invest` 的 import 一律是 `import type`，
+     * 在产物里被擦除。identity 与 testing 是两个允许值导入的入口。
+     */
+    "paths": {
+      "dsh-invest": ["../../packages/dsh-invest/src/index.ts"],
+      "dsh-invest/identity": ["../../packages/dsh-invest/src/identity.ts"],
+      "dsh-invest/testing": ["../../packages/dsh-invest/src/testing.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

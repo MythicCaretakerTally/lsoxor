@@ -1,0 +1,215 @@
+{
+  "format": "dsh-invest-indicators",
+  "formatVersion": 1,
+  "slug": "tradingview-indicators",
+  "version": "1.0.0",
+  "revision": 1,
+  "title": {
+    "zh": "TradingView 经典指标",
+    "en": "TradingView classics"
+  },
+  "description": {
+    "zh": "TradingView 公开公式的独立 Pine 实现",
+    "en": "Independent Pine implementations of published TradingView formulas"
+  },
+  "homepage": "https://www.tradingview.com/scripts/",
+  "author": "TradingView community",
+  "license": "community scripts; independent Pine implementations",
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "indicators": [
+    {
+      "key": "chandelier-exit",
+      "title": {
+        "zh": "吊灯止损",
+        "en": "Chandelier Exit"
+      },
+      "description": {
+        "zh": "吊灯止损",
+        "en": "Chandelier Exit"
+      },
+      "family": "volatility",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "chandelier",
+          "title": {
+            "zh": "Chandelier",
+            "en": "Chandelier"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./chandelier-exit.pine",
+        "sha256": "8469a4bc04d73dec9f5bb6f12c2acb18f1fea5d514bd1182605811054da53f91"
+      }
+    },
+    {
+      "key": "elder-impulse",
+      "title": {
+        "zh": "埃尔德冲动系统",
+        "en": "Elder Impulse System"
+      },
+      "description": {
+        "zh": "埃尔德冲动系统",
+        "en": "Elder Impulse System"
+      },
+      "family": "momentum",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "ema-13",
+          "title": {
+            "zh": "EMA 13",
+            "en": "EMA 13"
+          }
+        },
+        {
+          "id": "bgcolor-0",
+          "title": {
+            "zh": "bgcolor#0",
+            "en": "bgcolor#0"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./elder-impulse.pine",
+        "sha256": "ff39f56880aa4bd26c2f907161a9bbb44e847e7db42282b74dbc9dca88ea1340"
+      }
+    },
+    {
+      "key": "mcginley-dynamic",
+      "title": {
+        "zh": "麦金利动态均线",
+        "en": "McGinley Dynamic"
+      },
+      "description": {
+        "zh": "麦金利动态均线",
+        "en": "McGinley Dynamic"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "mcginley",
+          "title": {
+            "zh": "McGinley",
+            "en": "McGinley"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./mcginley-dynamic.pine",
+        "sha256": "91124a210afd290923d939268c07963631f92c83e8474c687a11cb764d166fc9"
+      }
+    },
+    {
+      "key": "ut-bot",
+      "title": {
+        "zh": "ATR 移动止损",
+        "en": "UT Bot"
+      },
+      "description": {
+        "zh": "ATR 移动止损",
+        "en": "UT Bot"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "ut-stop",
+          "title": {
+            "zh": "UT Stop",
+            "en": "UT Stop"
+          }
+        },
+        {
+          "id": "buy",
+          "title": {
+            "zh": "Buy",
+            "en": "Buy"
+          }
+        },
+        {
+          "id": "sell",
+          "title": {
+            "zh": "Sell",
+            "en": "Sell"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./ut-bot.pine",
+        "sha256": "0271e55e3f8e524e2a2724a89e98c5ff453a616439002875810a9962b33a9809"
+      }
+    },
+    {
+      "key": "wavetrend",
+      "title": {
+        "zh": "波浪趋势振荡器",
+        "en": "WaveTrend"
+      },
+      "description": {
+        "zh": "波浪趋势振荡器",
+        "en": "WaveTrend"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "wt1",
+          "title": {
+            "zh": "WT1",
+            "en": "WT1"
+          }
+        },
+        {
+          "id": "wt2",
+          "title": {
+            "zh": "WT2",
+            "en": "WT2"
+          }
+        },
+        {
+          "id": "overbought",
+          "title": {
+            "zh": "Overbought",
+            "en": "Overbought"
+          }
+        },
+        {
+          "id": "oversold",
+          "title": {
+            "zh": "Oversold",
+            "en": "Oversold"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./wavetrend.pine",
+        "sha256": "e3b96eb9dfabc99bd880d4d6e84b7520e2d5e875d82d7c7ff6cb31202e09a4d0"
+      }
+    }
+  ]
+}

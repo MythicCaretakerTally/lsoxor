@@ -1,0 +1,128 @@
+---
+title: 动作清单
+description: invest_action 的动作名、执行侧、类别与幂等性。
+---
+
+{/* 由 scripts/gen-reference.mjs 生成，不要手改 */}
+
+<Frame caption="策略页：执行会话与动作入口。">
+  ![策略页：执行会话与动作入口。](./_screenshots/20-actions.png)
+</Frame>
+
+`invest_action` 能调用的动作，按动作名排序。`执行侧` 为 `host` 的动作在宿主执行；`client` 的动作需要画着本会话的页面。`类别` 缺省时宿主动作按 `headless`、客户端动作按 `render` 归类。
+
+| 动作 | 执行侧 | 类别 | 幂等 | 说明 |
+| --- | --- | --- | --- | --- |
+| `account.create` | host | display | mutable | 创建交易账户 |
+| `account.list` | host | headless | pure | 列出交易账户 |
+| `account.positions` | host | headless | pure | 一个账户的持仓(分页;默认 20 条) |
+| `account.remove` | host | display | mutable | 移除一个交易账户（连它的密钥） |
+| `account.status` | host | display | pure | 读一个交易账户 |
+| `account.summary` | host | headless | pure | 一个账户的余额与权益摘要 |
+| `account.test` | host | display | pure | 测一个账户的连接 |
+| `account.update` | host | display | mutable | 改一个交易账户 |
+| `allocation.list` | host | display | pure | 读归因表 |
+| `allocation.replace` | host | display | mutable | 整表替换归因 |
+| `backtest.engines` | host | headless | pure | 列出已注册的回测引擎（含它们覆盖的数据源） |
+| `backtest.estimate` | host | headless | pure | 估算一组数据源的回测成本（费用/滑点） |
+| `backtest.run` | host | headless | mutable | 在工作区文件上跑一次回测（指标脚本按信号线模拟，带 strategy() 的脚本按其券商账本结算），写出 result.json 并把报告追加进指定图的 chart.json（缺省是当前图） |
+| `catalog.alternatives` | host | headless | pure | 查同一个标的在其它 venue 的等价代码（换源、跨源对照时用） |
+| `catalog.event` | host | headless | pure | 读同一事件（或同一问句）的其它 outcome；预测市场画 Yes/No 时用 |
+| `catalog.instrument` | host | headless | pure | 读一个标的的目录行（名称 / 品种 / 状态 / 价格字段 + asOf / stale） |
+| `catalog.refresh` | host | headless | mutable | 显式刷新一个目录 slot（venue + 可选市场/品种；force 忽略冷却） |
+| `catalog.screen` | host | headless | pure | 对当前目录快照跑一条只读 SQL（筛选/排序/取前 N；表只有 screen_instrument） |
+| `catalog.search` | host | headless | pure | 跨源搜索标的目录（名称/代码/事件；可按 venue / 品种 / 市场过滤，keyset 翻页） |
+| `catalog.slots` | host | headless | pure | 列出目录 slot 的覆盖与状态（行数 / active / stale / 最近错误 / 下次刷新），回答「哪个市场有标的」 |
+| `chart.add_drawing` | host | display | mutable | 加一条画线并保存(后台可执行;用户打开图表页即可看到) |
+| `chart.apply_script` | host | display | mutable | 把脚本指标加到图上并保存(后台可执行;用户打开图表页即可看到) |
+| `chart.backtest.list` | host | headless | pure | 列出图上的回测报告、本会话后台任务与存储索引里的全部运行 |
+| `chart.backtest.result` | host | headless | pure | 读一次回测的指标、成交与净值采样；用于比较策略迭代结果 |
+| `chart.backtest.run` | host | display | mutable | 在图上按策略源码（或已应用的策略指标）跑一次回测，返回指标；可等待或转后台，完成后把摘要投回发起会话 |
+| `chart.backtest.status` | host | headless | pure | 查询后台回测任务或某次运行的状态 |
+| `chart.bars` | host | headless | — | 读最近 N 根 K 线(默认 30 根;offset 往更早翻页) |
+| `chart.close_intraday` | host | display | mutable | 从分时回到进入前的画法与周期(后台可执行;用户打开图表页即可看到) |
+| `chart.get_state` | host | headless | — | 读图表状态摘要(标的/周期/revision/文档路径);要细节用 include 或 detail:"full" |
+| `chart.list` | host | headless | pure | 列出这个工作区的所有图(含当前图与开着的标签) |
+| `chart.open_intraday` | host | display | mutable | 切到分时(1 分钟 + dsh-intraday 画法)并保存(后台可执行;用户打开图表页即可看到) |
+| `chart.remove_drawing` | host | display | mutable | 删一条画线(后台可执行;用户打开图表页即可看到) |
+| `chart.run_script` | host | headless | pure | 在当前图上运行脚本并返回投影(用宿主行情与指标引擎) |
+| `chart.screenshot` | client | render | pure | 截取当前图表(PNG,供 agent 查看) |
+| `chart.set_symbol` | host | display | mutable | 切换标的并保存(后台可执行;用户打开图表页即可看到) |
+| `chart.set_timeframe` | host | display | mutable | 切换周期并保存(后台可执行;用户打开图表页即可看到) |
+| `chart.update_drawing` | host | display | mutable | 改一条画线的锚点/标注/颜色(后台可执行;用户打开图表页即可看到) |
+| `detail.chart.get_state` | client | render | pure | 读详情页当前图表的 VelaWorkspace 状态(指标/画线/图表设置/可视窗口) |
+| `detail.chart.screenshot` | client | render | pure | 截取详情页当前 K 线(PNG,供 agent 查看) |
+| `detail.chart.set_symbol` | client | render | mutable | 切换详情页的标的;详情页/自选跟随选中 |
+| `detail.chart.set_timeframe` | client | render | mutable | 切换详情页当前 K 线的周期;状态会写回详情图表数据库 |
+| `detail.close` | client | render | mutable | 关闭标的详情浮层（实例常驻，不销毁） |
+| `detail.open` | client | render | mutable | 打开标的详情（全局浮层）；无参时恢复最后一只标的 |
+| `detail.providers` | host | headless | pure | 列出详情数据源;给 venue+ticker 时按 accepts 过滤并按优先级排序(回答「为什么没有资讯/简况/盘口」) |
+| `detail.read` | host | headless | — | 读一个标的的详情(资讯 / 公告 / 简况 / 盘口);简况先给段落目录,传 sectionIds 读正文 |
+| `detail.set_tab` | client | render | mutable | 切换当前/聚焦详情实例的活动 tab |
+| `detail.state` | client | render | pure | 读当前/聚焦详情实例的快照与图表状态 |
+| `download.compact` | host | display | mutable | 压实 tail/合并 part（一轮） |
+| `download.create` | host | display | mutable | 创建静态/最新/订阅下载（requestId 幂等） |
+| `download.delete` | host | display | mutable | 删下载 Intent（保留已下载文件） |
+| `download.extend` | host | display | mutable | 延长静态下载，或改 latest/follow 的 kinds/tfs |
+| `download.list` | host | headless | pure | 列出下载 Intent(默认摘要行、游标分页;detail:"full" 才展开 target/selector) |
+| `download.markets` | host | headless | pure | 列出可下载的市场、能力、标的数与健康 |
+| `download.pause` | host | display | mutable | pause 一条下载 Intent |
+| `download.progress` | host | headless | pure | 单条下载的进度估算（按序列水位，不解析覆盖段） |
+| `download.reindex` | host | display | mutable | 补覆盖索引（有界批次） |
+| `download.resume` | host | display | mutable | resume 一条下载 Intent |
+| `download.retry` | host | display | mutable | retry 一条下载 Intent |
+| `download.series` | host | display | pure | 单条下载的序列行（覆盖段分页） |
+| `download.status` | host | headless | pure | 单条下载的状态、序列覆盖分页与最近一次失败 |
+| `download.storage` | host | display | pure | 行情湖存储占用、按市场与压实候选 |
+| `download.symbols` | host | display | pure | 搜索/翻页一个市场的标的 |
+| `download.wait` | host | headless | pure | 短轮询直到 Intent 达到目标状态（超时返回 reached:false） |
+| `executor.actions` | host | headless | pure | 列出执行会话里的 action（默认摘要） |
+| `executor.create` | host | display | mutable | 创建一个新的执行会话 |
+| `executor.events` | host | headless | pure | 读执行会话的原始事件（已脱敏） |
+| `executor.inbox` | host | headless | pure | 列出执行会话的 action 回执(默认 pending,tail 20) |
+| `executor.link` | host | display | mutable | 把执行会话链接到 agent session |
+| `executor.list` | host | headless | pure | 列出已注册执行器:默认只给摘要,建账户要的凭据字段用 id 或 detail:"full" |
+| `executor.market` | host | headless | pure | 读一个标的的现价与合约规格（只读） |
+| `executor.paths` | host | headless | pure | 读执行会话的落盘路径（sqlite/锁） |
+| `executor.reconcile` | host | display | pure | 与 venue 对账一个执行会话 |
+| `executor.sessions` | host | headless | pure | 列出新的执行会话 |
+| `executor.snapshot` | host | headless | pure | 读执行会话视图（默认精简） |
+| `executor.stop` | host | display | mutable | 停止一个执行会话 |
+| `executor.submit` | host | display | mutable | 提交一个执行会话 action |
+| `executor.subscribe` | host | headless | mutable | 订阅执行会话数据 |
+| `executor.unlink` | host | display | mutable | 解除执行会话的 agent link |
+| `executor.unsubscribe` | host | headless | mutable | 退订执行会话数据 |
+| `finnhub.download_filing` | host | headless | pure | 下载 Finnhub 全球公告原文到工作区 |
+| `live.detach` | host | headless | mutable | 释放实盘执行会话的写锁（让另一个 DSH 实例接管） |
+| `network.egress_ip` | host | headless | pure | 探测宿主出口 IP（填交易所白名单用） |
+| `portfolio.list` | host | headless | pure | 列出组合切片(摘要;持仓明细用 portfolio.status) |
+| `portfolio.status` | host | display | pure | 读一个组合切片 |
+| `profile.get` | host | headless | pure | 读取用户初步投资画像（首次引导问卷的产物） |
+| `profile.set` | host | headless | mutable | 写入用户初步投资画像（整份替换；未回答的字段缺席，不填默认值） |
+| `provider.configure` | host | headless | mutable | 写一个 provider 的配置（含 API Key） |
+| `provider.list` | host | headless | pure | 列出 provider 配置(默认只给 id/label/是否已配置;字段与值用 id 或 detail:"full") |
+| `quote.read` | host | headless | — | 批量读行情:最新价、前收、涨跌幅与成交;后台可用,不需要打开面板 |
+| `reconcile.list` | host | display | pure | 列出对账解决策略 |
+| `research.download_pdf` | host | headless | pure | 下载东财研报 PDF 到工作区 |
+| `risk.list` | host | headless | pure | 列出已注册风控规则 |
+| `settings.get` | host | headless | pure | 读当前工作区的设置（数据源/代理） |
+| `settings.set` | host | headless | mutable | 写设置（整份规整后落盘） |
+| `source.configure` | host | headless | mutable | 启用/停用一个数据源 |
+| `source.list` | host | headless | pure | 列出可选的数据源(分页;默认 20 条 + 总数,用 query/marketType 收窄) |
+| `strategy.attach` | host | display | mutable | 把策略挂到一个会话（默认调用方会话） |
+| `strategy.create` | host | display | mutable | 创建策略 |
+| `strategy.detach` | host | display | mutable | 把策略从会话上摘下来 |
+| `strategy.document.get` | host | display | pure | 读 strategy.md 的路径与大小;正文直接读文件 |
+| `strategy.document.set` | host | display | mutable | 写 strategy.md（交易的决策依据） |
+| `strategy.files` | host | display | pure | 列策略目录里的文件 |
+| `strategy.list` | host | headless | pure | 列出策略:默认只给摘要;完整配置用 strategy.status |
+| `strategy.nav` | host | headless | pure | 策略切片的净值序列(默认降采样到 30 点;detail:"full" 到 1000) |
+| `strategy.remove` | host | display | mutable | 删一个还没有执行会话的策略 |
+| `strategy.signal.get` | host | display | pure | 读策略的 Pine 信号脚本 |
+| `strategy.signal.remove` | host | display | mutable | 删策略的 Pine 信号脚本 |
+| `strategy.signal.set` | host | display | mutable | 写策略模板的 Pine 信号脚本（只影响新建执行会话） |
+| `strategy.status` | host | display | pure | 读一个策略 |
+| `strategy.update` | host | display | mutable | 改一个策略的元数据 |
+| `update.check` | host | headless | pure | 检查投资插件（提供首页的 bundle）是否有新版本 |
+
+失败码是封闭集合，见 `packages/dsh-invest/src/shared/actions.ts` 的 `ActionErrorCode`。

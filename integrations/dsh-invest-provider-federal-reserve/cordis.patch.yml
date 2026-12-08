@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-federal-reserve:把美联储的 H.15 与纽约联储的 SOFR/EFFR 注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册两个 dataset:
+# `fed:h15`(美国国债收益率曲线)与 `fed:sofr`(SOFR / EFFR 日频利率)。
+#
+# 两个源都免 Key:美联储的 datadownload 与纽约联储的市场利率 API 都是公开端点,
+# 各自声明 1 小时的轮询下限(见 README 的「限流」)。
+- insert:
+    - id: dsh-invest-provider-federal-reserve
+      name: dsh-invest-provider-federal-reserve

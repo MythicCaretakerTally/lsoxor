@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "rewriteRelativeImportExtensions": true,
+    "emitDeclarationOnly": true,
+    "declarationMap": false,
+    "sourceMap": false,
+    "outDir": "lib",
+    "rootDir": "src",
+    "types": ["node"],
+
+    /*
+     * 声明面必须**对着核心已发布的类型**编译,而不是核心源码:调用方装到的是
+     * `dsh-invest` 的 `lib/**\/*.d.ts`。本入口目前不 import 核心,这条映射只是
+     * 与首页同一条纪律(改了也会在下游装包时炸)。
+     */
+    "paths": {
+      "dsh-invest": ["../dsh-invest/lib/index.d.ts"],
+      "dsh-invest/client/service": ["../dsh-invest/lib/client/service.d.ts"]
+    }
+  },
+  "include": ["src/client/service.ts"]
+}

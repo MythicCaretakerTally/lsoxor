@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session order ticket",
+    "description": "The order ticket for the four executor variants (perp / spot / HK / A-share): derives a model from an action variant, validates the draft, builds an executor-and-account-pinned action call, and renders the five-level order book with TP/SL."
+  }
+}

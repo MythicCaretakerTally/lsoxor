@@ -1,0 +1,10 @@
+# dsh-invest-provider-ccxt:用 CCXT 把多个加密交易所注册成 dsh-invest 的数据源。
+#
+# 本包只有 host 半:它向 `ctx.invest.provideVenues` 注册 curated 与运行时发现的
+# 长尾 manifest(每个 manifest 带 catalog/history/lake/detail,发现到真实元数据
+# 后再补 execution 切面)。取数与标的枚举走 `Venue.bars` / `Venue.symbols` 这条
+# SDK 接缝(核心给唯一出站面,ccxt 只做协议翻译)。
+# `ccxt` 是可选 peer:没装时插件照常加载,首次取数会得到一条可读的失败说明。
+- insert:
+    - id: dsh-invest-provider-ccxt
+      name: dsh-invest-provider-ccxt

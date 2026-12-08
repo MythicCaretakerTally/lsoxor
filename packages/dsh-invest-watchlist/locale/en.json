@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Watchlist",
+    "description": "Watchlist table with groups, search, sorting, details and quotes, stored in this workspace's watchlist.json; requires dsh-invest; optional."
+  }
+}

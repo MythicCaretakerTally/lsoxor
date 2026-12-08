@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session bridge",
+    "description": "The only external adapter between agent tools / human UI and a ComposeExecutor: lists the compose action aggregate, submits target-bearing actions, and reads a frozen snapshot of the owner-aggregated inbox."
+  }
+}

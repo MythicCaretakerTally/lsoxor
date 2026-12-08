@@ -1,0 +1,151 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+/**
+ * 英文界面字典。声明为 `satisfies Record<DictKey, string>`:漏一条或多一条都是编译错误。
+ *
+ * @module dsh-invest-canvas/client/i18nEn
+ */
+
+import type { DictKey } from './i18nZh.ts';
+
+export const DICT_EN = {
+  'nav.title': 'Canvas',
+  'nav.description': 'Lay out what you watch, how you place it, and when to be reminded — as one map of your own thinking.',
+
+  'canvas.untitled': 'Untitled canvas',
+  'canvas.new': 'New canvas',
+  'canvas.namePlaceholder': 'Canvas name',
+  'canvas.rename': 'Rename',
+  'canvas.renameTitle': 'Rename canvas',
+  'canvas.delete': 'Delete canvas',
+  'canvas.deleteTitle': 'Delete canvas',
+  'canvas.deleteBody': 'Delete "{name}"?',
+  'canvas.empty': 'No canvas yet',
+  'canvas.emptyHint': 'Create one and drag cards onto it.',
+  'canvas.create': 'Create',
+  'canvas.switcher': 'Canvases',
+  'canvas.more': 'More',
+
+  'status.saved': 'Saved',
+  'status.saving': 'Saving…',
+  'status.dirty': 'Unsaved',
+  'status.failed': 'Save failed',
+  'status.conflict': 'The canvas changed elsewhere and was reloaded',
+
+  'board.label': 'Canvas',
+  'board.loading': 'Loading the canvas…',
+  'board.empty': 'The canvas is empty',
+  'board.emptyHint': 'Start with "Add card".',
+  'board.readOnly': 'Read-only',
+  'board.readOnlyHint': 'Edit on desktop.',
+  'board.workspaceMissing': 'No workspace, so the canvas cannot be saved',
+  'board.workspaceMissingHint': 'Open a session first.',
+  'board.loadFailed': 'Could not load the canvas',
+  'board.retry': 'Retry',
+
+  'toolbar.addCard': 'Add card',
+  'toolbar.addCardTitle': 'Add a card',
+  'toolbar.snap': 'Snap',
+  'toolbar.zoomIn': 'Zoom in',
+  'toolbar.zoomOut': 'Zoom out',
+  'toolbar.fit': 'Fit canvas',
+  'toolbar.zoomValue': '{value}%',
+
+  'card.typeMissing': 'Unknown card type',
+  'card.typeMissingHint': 'Missing: {type}',
+  'card.agentMissing': 'Missing renderer',
+  'card.agentMissingHint': 'Missing: {renderer}',
+  'card.delete': 'Delete card',
+  'card.front': 'Bring to front',
+  'card.settings': 'Card settings',
+  'card.enabled': 'Enabled',
+  'card.disabled': 'Disabled',
+  'card.connect': 'Drag a link from this card',
+  'card.subscription': 'Subscription',
+  'card.noSubscription': 'No subscription',
+  'card.titlePlaceholder': 'Card title',
+  'card.invalidConfig': 'Config is not valid JSON',
+
+  'subscription.title': 'Data subscription',
+  'subscription.dataset': 'Dataset id',
+  'subscription.scene': 'Scene (optional)',
+  'subscription.params': 'Dataset params (JSON)',
+  'subscription.sceneParams': 'Scene params (JSON)',
+  'subscription.invalidJson': 'Params must be a JSON object',
+  'subscription.clear': 'Clear subscription',
+  'subscription.apply': 'Apply',
+  'subscription.datasetPlaceholder': 'e.g. sina:global',
+  'subscription.scenePlaceholder': 'e.g. market:global',
+
+  'addCard.title': 'Add card',
+  'addCard.empty': 'No card types available',
+  'addCard.emptyHint': 'Install a plugin that registers card types.',
+  'addCard.cancel': 'Cancel',
+  'addCard.add': 'Add',
+
+  'type.quote': 'Market data',
+  'type.quote.desc': 'A dataset snapshot (rankings, indices, fund flow…).',
+  'type.watchlist': 'Watchlist',
+  'type.watchlist.desc': 'Latest prices and changes for a set of instruments.',
+  'type.kline': 'Chart',
+  'type.kline.desc': 'A symbol entry point that opens the existing chart.',
+  'type.session': 'Strategy / session',
+  'type.session.desc': 'An action card pointing at a strategy or executor session.',
+  'type.note': 'Note',
+  'type.note.desc': 'Write down your reasoning.',
+  'type.agent': 'Custom card',
+  'type.agent.desc': 'Rendered by a downstream plugin.',
+
+  'dataset.empty': 'This card has no subscription',
+  'dataset.loading': 'Loading…',
+  'dataset.error': 'Could not load data',
+  'dataset.stale': 'Stale data',
+  'dataset.unavailable': 'Subscription unavailable',
+  'dataset.noRows': 'No data',
+
+  'watchlist.empty': 'No instruments yet',
+  'watchlist.edit': 'Edit instruments',
+  'watchlist.apply': 'Apply',
+  'watchlist.placeholder': 'Instrument ids, comma separated',
+  'watchlist.open': 'Open watchlist',
+  'watchlist.error': 'Could not load quotes',
+  'watchlist.unavailable': 'Quotes are unavailable',
+
+  'kline.symbol': 'Symbol',
+  'kline.timeframe': 'Timeframe',
+  'kline.setup': 'Set the symbol and timeframe in card settings',
+  'kline.open': 'Open chart',
+  'kline.price': 'Last',
+  'kline.change': 'Change',
+
+  'session.kind.strategy': 'Strategy',
+  'session.kind.session': 'Executor session',
+  'session.open': 'Open session',
+  'session.empty': 'No strategy or session bound yet',
+
+  'note.placeholder': 'Write something…',
+
+  'agent.renderer': 'Renderer id',
+  'agent.rendererPlaceholder': 'A downstream renderer id',
+
+  'readonly.title': 'This card only',
+  'readonly.close': 'Close',
+  'readonly.hint': 'Edit on desktop.',
+
+  'edge.labelPlaceholder': 'Link label',
+  'edge.delete': 'Remove link',
+  'edge.connectHint': 'Drop on another card to link',
+
+  'action.retry': 'Retry',
+  'action.cancel': 'Cancel',
+  'action.delete': 'Delete',
+  'action.close': 'Close',
+  'action.apply': 'Apply',
+
+  'error.network': 'Network request failed',
+  'error.bad-args': 'Invalid arguments',
+  'error.stale-revision': 'The canvas changed elsewhere',
+  'error.storage-unavailable': 'Canvas storage is unavailable',
+  'error.corrupt': 'The canvas file cannot be read',
+  'error.not-found': 'No such canvas',
+  'error.unknown': 'Unknown error',
+} satisfies Record<DictKey, string>;

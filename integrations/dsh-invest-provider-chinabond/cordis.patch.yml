@@ -1,0 +1,10 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-chinabond:把中央结算公司（中债）的收益率曲线注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册一个 dataset:
+# `chinabond:yield-curve` —— 国债 / 商业银行 AAA / 中短期票据 AAA 的 3月–30年 到期收益率。
+#
+# 不需要 API Key:上游是官网「历史数据」页的公开查询结果(HTML 表格)。
+- insert:
+    - id: dsh-invest-provider-chinabond
+      name: dsh-invest-provider-chinabond

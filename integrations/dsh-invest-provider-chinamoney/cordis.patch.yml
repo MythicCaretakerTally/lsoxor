@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-chinamoney:把中国货币网的回购定盘利率注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册一个 dataset:
+# `chinamoney:repo-fixing`。
+#
+# 不需要 API Key:上游是官网数据栏目按日发布的静态 CSV(UTF-8)。
+- insert:
+    - id: dsh-invest-provider-chinamoney
+      name: dsh-invest-provider-chinamoney

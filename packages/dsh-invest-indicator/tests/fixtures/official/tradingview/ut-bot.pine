@@ -1,0 +1,30 @@
+// TradingView → Pine v6: UT Bot
+// 参考: QuantNomad, https://www.tradingview.com/scripts/?query=UT%20Bot%20Alerts
+// 独立实现, 不复制原脚本
+//@version=6
+indicator("UT Bot", "UT", overlay=true)
+
+keyValue = input.float(3.0, "Key Value", minval=0.1, step=0.1)
+atrPeriod = input.int(10, "ATR Period", minval=1)
+src = close
+xATR = ta.atr(atrPeriod)
+nLoss = keyValue * xATR
+var float stop = na
+var int dir = 1
+if na(stop[1])
+    stop := src
+else if src > stop[1] and src[1] > stop[1]
+    stop := math.max(stop[1], src - nLoss)
+else if src < stop[1] and src[1] < stop[1]
+    stop := math.min(stop[1], src + nLoss)
+else if src > stop[1]
+    stop := src - nLoss
+else
+    stop := src + nLoss
+if src > stop and src[1] <= stop[1]
+    dir := 1
+else if src < stop and src[1] >= stop[1]
+    dir := -1
+plot(stop, "UT Stop", color=dir == 1 ? color.green : color.red, linewidth=2)
+plotshape(dir == 1 and dir[1] == -1, "Buy", shape.triangleup, location.belowbar, color.green, size=size.small)
+plotshape(dir == -1 and dir[1] == 1, "Sell", shape.triangledown, location.abovebar, color.red, size=size.small)

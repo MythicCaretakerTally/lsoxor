@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-ai: Token Plan。
+#
+# host 半:本机账户代理(`/dsh-invest-ai/*`)、宿主凭据域里的会话、LLM provider
+# 与 invest_action;浏览器半:「我的」里的一行与一个详情页。
+#
+# 装不上只会少这一行与这个 provider;其它投资页面照常工作。
+- insert:
+    - id: dsh-invest-ai
+      name: dsh-invest-ai

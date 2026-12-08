@@ -1,0 +1,76 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# pnpm workspace 清单 —— **唯一事实源**。
+#
+# 根 package.json 里不再有 `workspaces` 字段:pnpm 不认它(只会打一行警告,
+# 然后仍然按本文件走)。两处各写一份必然漂移,所以只留这一份。
+packages:
+  - 'packages/*'
+  # 分层包组：core/、session/、client/、api/。
+  - 'packages/*/*'
+  # 应用插件:外部数据源 / 交易所接入。它们只依赖核心的服务面,
+  # 不随核心发布,所以与 packages/ 分开放 —— 目录名就是「这是接入,不是内核」。
+  - 'integrations/*'
+  # 应用:组合包 dsh-invest-workbench 与命令行 dsh-invest-cli。
+  # workbench 没有运行期代码、也没有构建步骤;cli 的 `bin/` 是构建产物。
+  # 两者都用 `workspace:` 指向仓库内的包,必须和那些包在同一次解析里。
+  - 'apps/*'
+
+# pnpm 默认**不执行**依赖的安装脚本(供应链保护:装一个包不等于允许它跑代码)。
+# esbuild 的 `postinstall` 走 `install.js`,在平台二进制(它自己的
+# optionalDependencies,如 @esbuild/darwin-arm64)已经就位时只做一次校验。
+# 允许它跑,是为了让"这个平台装错了/少了二进制"在 `pnpm install` 阶段就红,
+# 而不是等到构建时才报一个指不到病根的错。
+allowBuilds:
+  bufferutil: false
+  ccxt: false
+  esbuild: true
+
+# 上游还没放开版本范围的漏洞修复：按精确版本改指到已修复版。
+# tar 只落在 docs 构建链，已由 `pnpm --filter dsh-invest-docs build` 验证。
+overrides:
+  ws@8.21.0: 8.23.1
+  ws@8.22.0: 8.23.1
+  path-to-regexp@6.1.0: 6.3.0
+  postcss-selector-parser@6.0.10: 6.1.5
+  tar@7.5.24: 8.0.2
+  cross-spawn@7.0.6: 7.1.2
+  css-what@7.0.0: 8.1.0
+  css-what@6.2.2: 8.1.0
+  minimatch@5.1.9: 11.0.10
+  minimatch@9.0.9: 11.0.10
+  minimatch@11.0.9: 11.0.10
+
+# pnpm 11 的 `minimumReleaseAge` 默认 24 小时:发布不足一天的版本**不会被解析**,
+# 已经写进 lockfile 的也会让 `--frozen-lockfile` 直接红。
+#
+# 这里**不设 `minimumReleaseAgeExclude`**。rollup(vitest → vite → rollup)是测试期的
+# 传递依赖,不需要抢新;冷静期的代价只是晚几天拿到补丁。而按作用域整族豁免
+# (`@rollup/*`)会把这一族**未来所有版本**一起免检 —— 等于永久关掉它的上链保护。
+# 参照 `references/deepseek-harness/pnpm-workspace.yaml` @ `dsh-v0.2.1-alpha.4`
+# (86a4022):`:57` 起的豁免表全是逐版本审过的 `name@version`,没有按族的条目;
+# 它对 `pnpm@11.28.5` 的理由写得很直白(`:103-105`):
+#   "The package manager is a workspace devDependency, so its own exact pin
+#    must be exempt from the release-age window that guards other packages."
+#
+# 2026-10-15 的 CI(run 38773306374)在 install 就红在 `rollup@4.64.7`(发布仅 8 小时)。
+# 根因不是"rollup 该被豁免",而是**本机 pnpm 没在做冷静期校验**:DSH 的 runtime shim
+# 给每次 pnpm 加了 `--config.minimumReleaseAge=0`(CLI 优先级高过本项目配置,覆盖不掉),
+# 所以本机解析会取最新版、lockfile 校验也放行,只有干净的 CI runner 按默认策略判。
+#
+# 因此:**动过 pnpm-lock.yaml 之后,判据是 CI 那次 install,本机绿不算数。**
+
+# ---------------------------------------------------------------------------
+# 两条等第二个子插件落地才会生效的约定,写在这里免得被忘掉:
+#
+# 1. **包间依赖一律用 `workspace:` 协议**(`"dsh-invest": "workspace:*"` 写进
+#    子插件的 peerDependencies + devDependencies)。写普通 semver 会让 pnpm 去
+#    registry 上找 `dsh-invest` —— 找到的是**已发布的旧版核心**,于是同一个进程
+#    里跑起两份核心(两份注册表、两套状态)。症状是"插件注册成功了,界面上什么
+#    都没有"(见 docs/architecture/02-repo.md §3 铁律 1)。
+#
+# 2. pnpm 默认是 **isolated linker**:`node_modules` 里只有**本包声明过**的依赖,
+#    没有 npm 那种全量 hoist。副作用是好事 —— "本地能跑、用户机器上找不到模块"
+#    这类问题在开发机上就会先炸(而不是等到 verify:plugin 的依赖声明检查)。
+#    所以:**不要在某个包里 import 一个它没写进 package.json 的模块**,哪怕根目录
+#    恰好有。需要共享的开发依赖就写进那个包自己的 devDependencies。
+# ---------------------------------------------------------------------------

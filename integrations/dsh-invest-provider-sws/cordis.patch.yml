@@ -1,0 +1,9 @@
+# dsh-invest-provider-sws:把申万行业分类变迁史注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册一个 dataset:
+# `sws:industry-history`。
+#
+# 不需要 API Key:上游是研究所官网「指数与分类」栏目发布的静态 Excel 附件。
+- insert:
+    - id: dsh-invest-provider-sws
+      name: dsh-invest-provider-sws

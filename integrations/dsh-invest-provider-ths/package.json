@@ -1,0 +1,79 @@
+{
+  "name": "dsh-invest-provider-ths",
+  "description": "A 股人气热榜、北向分钟与涨停揭秘；无需 API Key，免费；可选。 | A-share popularity rankings, northbound minute data and limit-up breakdowns; no API key needed, free; optional.",
+  "version": "0.8.5",
+  "type": "module",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md",
+    "CHANGELOG.md",
+    "THIRD-PARTY-NOTICES.md",
+    "LICENSE"
+  ],
+  "author": {
+    "name": "兮尘",
+    "url": "https://github.com/LinXueyuanStdio"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "invest",
+    "provider",
+    "ths",
+    "10jqka",
+    "hot-list",
+    "a-share"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LinXueyuanStdio/dsh-invest.git"
+  },
+  "homepage": "https://github.com/LinXueyuanStdio/dsh-invest#readme",
+  "bugs": {
+    "url": "https://github.com/LinXueyuanStdio/dsh-invest/issues"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.tests.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "node --check lib/index.js",
+    "verify:pack": "node scripts/verify-pack.mjs",
+    "check:all": "pnpm run build && pnpm run typecheck && pnpm run check && pnpm run verify:pack && pnpm run test",
+    "prepublishOnly": "pnpm run check:all"
+  },
+  "peerDependencies": {
+    "dsh-invest": "workspace:^"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "dsh-invest": "workspace:*",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "icon": "icon.svg"
+}

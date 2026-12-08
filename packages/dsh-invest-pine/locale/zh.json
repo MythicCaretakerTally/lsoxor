@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pine 指标引擎",
+    "description": "Pine Script 指标引擎（PineTS / Vela），在图表里运行 Pine 指标；需要 dsh-invest，许可为 AGPL-3.0-only；可选。"
+  }
+}

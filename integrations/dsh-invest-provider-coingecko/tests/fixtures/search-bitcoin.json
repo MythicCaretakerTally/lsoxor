@@ -1,0 +1,26 @@
+{
+  "coins": [
+    {
+      "id": "bitcoin",
+      "name": "Bitcoin",
+      "api_symbol": "btc",
+      "symbol": "btc",
+      "market_cap_rank": 1,
+      "thumb": "https://assets.coingecko.com/coins/images/1/thumb/bitcoin.png",
+      "large": "https://assets.coingecko.com/coins/images/1/large/bitcoin.png"
+    },
+    {
+      "id": "bitcoin-cash",
+      "name": "Bitcoin Cash",
+      "api_symbol": "bch",
+      "symbol": "bch",
+      "market_cap_rank": 20,
+      "thumb": "https://assets.coingecko.com/coins/images/780/thumb/bitcoin-cash.png",
+      "large": "https://assets.coingecko.com/coins/images/780/large/bitcoin-cash.png"
+    }
+  ],
+  "exchanges": [],
+  "icos": [],
+  "categories": [],
+  "nfts": []
+}

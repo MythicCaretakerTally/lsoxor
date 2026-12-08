@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Polygon US",
+    "description": "Polygon US symbol directories and intraday-to-daily candles; requires a Polygon API key, the free tier is limited to 5 requests per minute and 2 years of history, and prices are unadjusted; optional."
+  }
+}

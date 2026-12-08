@@ -1,0 +1,19 @@
+{
+  "name": "dsh-invest-docs",
+  "private": true,
+  "license": "MIT",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "blume dev",
+    "build": "blume build",
+    "validate": "blume validate",
+    "audit": "blume audit",
+    "gen:reference": "node scripts/gen-reference.mjs",
+    "check:reference": "node scripts/gen-reference.mjs && git diff --exit-code -- content/venues.mdx content/provider-manifest-fields.mdx content/actions.mdx content/http-routes.mdx content/config.mdx",
+    "check:screenshots": "node scripts/check-screenshots.mjs"
+  },
+  "dependencies": {
+    "blume": "2.3.0"
+  }
+}

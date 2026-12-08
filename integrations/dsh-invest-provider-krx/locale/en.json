@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Korea Exchange",
+    "description": "Korea Exchange listed companies and daily candles; the directory needs no key, daily bars go through the public data portal (DATA_GO_KR_KEY required); optional."
+  }
+}

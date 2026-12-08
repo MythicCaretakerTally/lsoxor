@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "rewriteRelativeImportExtensions": true,
+    "emitDeclarationOnly": true,
+    "declarationMap": false,
+    "sourceMap": false,
+    "outDir": "lib",
+    "rootDir": "src",
+    "types": ["node"],
+
+    /*
+     * 声明面必须**对着核心已发布的类型**编译,而不是核心源码:调用方装到的是
+     * `dsh-invest` 的 `lib/**\/*.d.ts`。运行期那条 import 依旧被擦除。
+     */
+    "paths": {
+      "dsh-invest": ["../dsh-invest/lib/index.d.ts"],
+      "dsh-invest/client/service": ["../dsh-invest/lib/client/service.d.ts"],
+      "dsh-invest/client": ["../dsh-invest/lib/client/index.d.ts"]
+    }
+  },
+  "include": ["src/index.ts", "src/client/service.ts"]
+}

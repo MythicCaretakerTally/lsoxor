@@ -1,0 +1,13 @@
+// OpenMarket → Pine v6: Average Directional Index
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · ADX", "OM ADX", overlay=false)
+
+len = input.int(14, "DI Length", minval=1)
+smooth = input.int(14, "ADX Smoothing", minval=1)
+[diPlus, diMinus, adx] = ta.dmi(len, smooth)
+plot(adx, "ADX", color=color.yellow, linewidth=2)
+plot(diPlus, "+DI", color=color.green, linewidth=1)
+plot(diMinus, "-DI", color=color.red, linewidth=1)
+hline(25, "Trend", color=color.new(color.gray, 50))

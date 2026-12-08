@@ -1,0 +1,17 @@
+{
+  "coins": [
+    {
+      "id": "shiba-inu",
+      "name": "Shiba Inu",
+      "api_symbol": "shib",
+      "symbol": "shib",
+      "market_cap_rank": 15,
+      "thumb": "https://assets.coingecko.com/coins/images/11939/thumb/shiba.png",
+      "large": "https://assets.coingecko.com/coins/images/11939/large/shiba.png"
+    }
+  ],
+  "exchanges": [],
+  "icos": [],
+  "categories": [],
+  "nfts": []
+}

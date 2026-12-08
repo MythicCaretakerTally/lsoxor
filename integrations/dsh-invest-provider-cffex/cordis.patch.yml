@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-cffex:把中金所的横截面数据注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册三个 dataset:
+# `cffex:futures-daily` / `cffex:option-daily` / `cffex:position-rank`。
+#
+# 不需要 API Key:上游是官网「数据」栏目按日发布的静态 CSV(GBK)。
+- insert:
+    - id: dsh-invest-provider-cffex
+      name: dsh-invest-provider-cffex

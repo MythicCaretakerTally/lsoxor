@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器内核",
+    "description": "执行会话的组合根：聚合各 Executor 的 action 目录与 per-owner inbox，按 target 路由提交，并让每次执行只经 pumpOne 与一条 append sink。"
+  }
+}

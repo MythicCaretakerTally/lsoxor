@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Twelve Data US",
+    "description": "Twelve Data US symbol directories and intraday-to-daily candles; requires a Twelve Data API key, the free tier is limited to 8 requests per minute, and prices are unadjusted; optional."
+  }
+}

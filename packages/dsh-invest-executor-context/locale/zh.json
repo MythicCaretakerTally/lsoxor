@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "上下文",
+    "description": "执行会话的「上下文」页签：Compose 动作、invest_action 目录与本会话调用痕迹；需要 dsh-invest；可选。"
+  }
+}

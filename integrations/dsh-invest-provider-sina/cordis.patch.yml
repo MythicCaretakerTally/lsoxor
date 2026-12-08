@@ -1,0 +1,12 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-sina:把新浪财经的全球行情快照注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册一个
+# dataset(`sina:global`):发现页/行情卡读的 7 个全球资产快照。
+#
+# 不需要 API Key,也没有配置项。它**只**取 `hq.sinajs.cn` 的数值字段:
+# 该端点按 GBK 返回,而宿主的出站口按 UTF-8 解码 —— 中文名必然乱码,所以标签由
+# 界面自己写(参考插件也是这么做的),本包不依赖上游的中文名。
+- insert:
+    - id: dsh-invest-provider-sina
+      name: dsh-invest-provider-sina

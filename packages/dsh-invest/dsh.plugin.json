@@ -1,0 +1,13 @@
+{
+  "id": "dsh-invest",
+  "name": {
+    "zh": "投资",
+    "en": "Invest"
+  },
+  "description": {
+    "zh": "投资工作台的内核：投资页、图表库、窗口管理与数据源服务面；需要 DSH，通常随 dsh-invest-workbench 一起安装；必装。",
+    "en": "The core of the invest workbench: the invest page, chart library, window manager and data-source service surface; requires DSH and usually comes with dsh-invest-workbench; required."
+  },
+  "version": "0.1.0",
+  "contributes": {}
+}

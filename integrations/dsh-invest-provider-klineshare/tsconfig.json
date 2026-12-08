@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "exactOptionalPropertyTypes": false,
+
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "types": ["node"],
+
+    /*
+     * 类型来自已安装的 `dsh-invest` 包（它的 exports 指向 lib/*.d.ts），
+     * 不需要核心源码 checkout。identity / testing 的类型也走同一个包解析。
+     *
+     * 只影响 typecheck：对 `dsh-invest` 的 import 一律是 `import type`，
+     * 在产物里被擦除。identity 与 testing 是两个允许值导入的入口。
+     */
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

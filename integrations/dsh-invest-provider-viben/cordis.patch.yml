@@ -1,0 +1,13 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-viben:把 Viben 社区接进 dsh-invest 首页。
+#
+# 两面:
+#  · host 半 —— 只读 / 浏览器 OAuth 代理(`/dsh-invest-viben/*`),
+#    bearer 会话与 feed/hot 响应缓存在 `$DSH_HOME/invest/cache/viben.sqlite`;
+#  · 浏览器半 —— 向首页注入两个 tab(关注 / 推荐);发现、热榜与卡片由首页内建。
+#    首页账号由 dsh-invest-ai 提供。
+#
+# 它不注册行情 venue;装不上只会让首页少两个 tab,首页本身照常工作。
+- insert:
+    - id: dsh-invest-provider-viben
+      name: dsh-invest-provider-viben

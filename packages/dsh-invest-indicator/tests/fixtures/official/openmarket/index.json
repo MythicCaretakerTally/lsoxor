@@ -1,0 +1,1127 @@
+{
+  "format": "dsh-invest-indicators",
+  "formatVersion": 1,
+  "slug": "openmarket-indicators",
+  "version": "1.0.0",
+  "revision": 1,
+  "title": {
+    "zh": "OpenMarket 指标库",
+    "en": "OpenMarket indicators"
+  },
+  "description": {
+    "zh": "OpenMarket 公开指标说明的独立 Pine 实现",
+    "en": "Independent Pine ports of OpenMarket published indicator descriptions"
+  },
+  "homepage": "https://openmarket.xyz/learn/indicators",
+  "author": "OpenMarket",
+  "license": "wrun source not public; independent Pine ports",
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "indicators": [
+    {
+      "key": "adl",
+      "title": {
+        "zh": "累积 / 派发线",
+        "en": "OpenMarket · ADL"
+      },
+      "description": {
+        "zh": "累积 / 派发线",
+        "en": "OpenMarket · ADL"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "adl",
+          "title": {
+            "zh": "ADL",
+            "en": "ADL"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./adl.pine",
+        "sha256": "61415809fbc18a53bc8010f9584e2d87ae67c08c77d802c03a256e290263f3a5"
+      }
+    },
+    {
+      "key": "adx",
+      "title": {
+        "zh": "平均趋向指数",
+        "en": "OpenMarket · ADX"
+      },
+      "description": {
+        "zh": "平均趋向指数",
+        "en": "OpenMarket · ADX"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "adx",
+          "title": {
+            "zh": "ADX",
+            "en": "ADX"
+          }
+        },
+        {
+          "id": "di",
+          "title": {
+            "zh": "+DI",
+            "en": "+DI"
+          }
+        },
+        {
+          "id": "di-2",
+          "title": {
+            "zh": "-DI",
+            "en": "-DI"
+          }
+        },
+        {
+          "id": "trend",
+          "title": {
+            "zh": "Trend",
+            "en": "Trend"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./adx.pine",
+        "sha256": "2b6bbb45601fc488fd452c216551fbf565d64f77101e3935d213f6b597c57d78"
+      }
+    },
+    {
+      "key": "aroon",
+      "title": {
+        "zh": "阿隆指标",
+        "en": "OpenMarket · Aroon"
+      },
+      "description": {
+        "zh": "阿隆指标",
+        "en": "OpenMarket · Aroon"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "aroon-up",
+          "title": {
+            "zh": "Aroon Up",
+            "en": "Aroon Up"
+          }
+        },
+        {
+          "id": "aroon-down",
+          "title": {
+            "zh": "Aroon Down",
+            "en": "Aroon Down"
+          }
+        },
+        {
+          "id": "strong",
+          "title": {
+            "zh": "Strong",
+            "en": "Strong"
+          }
+        },
+        {
+          "id": "weak",
+          "title": {
+            "zh": "Weak",
+            "en": "Weak"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./aroon.pine",
+        "sha256": "ee608962cb64e1c055cb5e0663c0ee28c1e61eca671c5aa40f9558857ff2243c"
+      }
+    },
+    {
+      "key": "atr",
+      "title": {
+        "zh": "平均真实波幅",
+        "en": "OpenMarket · ATR"
+      },
+      "description": {
+        "zh": "平均真实波幅",
+        "en": "OpenMarket · ATR"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "atr",
+          "title": {
+            "zh": "ATR",
+            "en": "ATR"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./atr.pine",
+        "sha256": "d5560672268656e4e3b731d39aea4dc123414dd0fa7e1f2121a3993b4cd209cf"
+      }
+    },
+    {
+      "key": "bollinger-bands",
+      "title": {
+        "zh": "布林带",
+        "en": "OpenMarket · Bollinger Bands"
+      },
+      "description": {
+        "zh": "布林带",
+        "en": "OpenMarket · Bollinger Bands"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "basis",
+          "title": {
+            "zh": "Basis",
+            "en": "Basis"
+          }
+        },
+        {
+          "id": "fill",
+          "title": {
+            "zh": "Fill",
+            "en": "Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./bollinger-bands.pine",
+        "sha256": "6e50dc4f71591c9edc02dd08587c856c3bdc734704a269b2f7957a4f22e8fad6"
+      }
+    },
+    {
+      "key": "cci",
+      "title": {
+        "zh": "顺势指标",
+        "en": "OpenMarket · CCI"
+      },
+      "description": {
+        "zh": "顺势指标",
+        "en": "OpenMarket · CCI"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "cci",
+          "title": {
+            "zh": "CCI",
+            "en": "CCI"
+          }
+        },
+        {
+          "id": "overbought",
+          "title": {
+            "zh": "Overbought",
+            "en": "Overbought"
+          }
+        },
+        {
+          "id": "oversold",
+          "title": {
+            "zh": "Oversold",
+            "en": "Oversold"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./cci.pine",
+        "sha256": "07ab8497574b4f7642997ff433a20181177dabdb154ffe837ecbd1f9aa478a3b"
+      }
+    },
+    {
+      "key": "cmf",
+      "title": {
+        "zh": "蔡金资金流",
+        "en": "OpenMarket · Chaikin Money Flow"
+      },
+      "description": {
+        "zh": "蔡金资金流",
+        "en": "OpenMarket · Chaikin Money Flow"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "cmf",
+          "title": {
+            "zh": "CMF",
+            "en": "CMF"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./cmf.pine",
+        "sha256": "3a8f6ae76cbf589bcb14a2104155eceff9da84c28f814df20a1875c4c8dc682b"
+      }
+    },
+    {
+      "key": "donchian",
+      "title": {
+        "zh": "唐奇安通道",
+        "en": "OpenMarket · Donchian"
+      },
+      "description": {
+        "zh": "唐奇安通道",
+        "en": "OpenMarket · Donchian"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "basis",
+          "title": {
+            "zh": "Basis",
+            "en": "Basis"
+          }
+        },
+        {
+          "id": "fill",
+          "title": {
+            "zh": "Fill",
+            "en": "Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./donchian.pine",
+        "sha256": "6096d854789dbd2332e086ab9587b192dac7cc7e177054ac7d26810e6b9fe356"
+      }
+    },
+    {
+      "key": "ema",
+      "title": {
+        "zh": "指数均线",
+        "en": "OpenMarket · EMA"
+      },
+      "description": {
+        "zh": "指数均线",
+        "en": "OpenMarket · EMA"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "ema",
+          "title": {
+            "zh": "EMA",
+            "en": "EMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./ema.pine",
+        "sha256": "5b38a11ae9af4449c6ef639b3940f29c16929661cfafddcc04d76c03deac6184"
+      }
+    },
+    {
+      "key": "hma",
+      "title": {
+        "zh": "赫尔均线",
+        "en": "OpenMarket · HMA"
+      },
+      "description": {
+        "zh": "赫尔均线",
+        "en": "OpenMarket · HMA"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "hma",
+          "title": {
+            "zh": "HMA",
+            "en": "HMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./hma.pine",
+        "sha256": "b4634ff57fe0ad6a077b3de588ae19598dea3e0846a9969d7b569ee6abecd27a"
+      }
+    },
+    {
+      "key": "ichimoku",
+      "title": {
+        "zh": "一目均衡表",
+        "en": "OpenMarket · Ichimoku"
+      },
+      "description": {
+        "zh": "一目均衡表",
+        "en": "OpenMarket · Ichimoku"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "tenkan",
+          "title": {
+            "zh": "Tenkan",
+            "en": "Tenkan"
+          }
+        },
+        {
+          "id": "kijun",
+          "title": {
+            "zh": "Kijun",
+            "en": "Kijun"
+          }
+        },
+        {
+          "id": "senkou-a",
+          "title": {
+            "zh": "Senkou A",
+            "en": "Senkou A"
+          }
+        },
+        {
+          "id": "senkou-b",
+          "title": {
+            "zh": "Senkou B",
+            "en": "Senkou B"
+          }
+        },
+        {
+          "id": "chikou",
+          "title": {
+            "zh": "Chikou",
+            "en": "Chikou"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./ichimoku.pine",
+        "sha256": "ed856696276597cda2bb79a8c16b9d4b17b49cef056bb343834f3214f09ed4e1"
+      }
+    },
+    {
+      "key": "keltner",
+      "title": {
+        "zh": "肯特纳通道",
+        "en": "OpenMarket · Keltner"
+      },
+      "description": {
+        "zh": "肯特纳通道",
+        "en": "OpenMarket · Keltner"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "basis",
+          "title": {
+            "zh": "Basis",
+            "en": "Basis"
+          }
+        },
+        {
+          "id": "fill",
+          "title": {
+            "zh": "Fill",
+            "en": "Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./keltner.pine",
+        "sha256": "d416bd693c4eef51093bcca86487b68f4d97c42188eedc82b9090e1193fa8458"
+      }
+    },
+    {
+      "key": "ma-ribbon",
+      "title": {
+        "zh": "均线带",
+        "en": "OpenMarket · MA Ribbon"
+      },
+      "description": {
+        "zh": "均线带",
+        "en": "OpenMarket · MA Ribbon"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "sma-1",
+          "title": {
+            "zh": "SMA 1",
+            "en": "SMA 1"
+          }
+        },
+        {
+          "id": "sma-2",
+          "title": {
+            "zh": "SMA 2",
+            "en": "SMA 2"
+          }
+        },
+        {
+          "id": "sma-3",
+          "title": {
+            "zh": "SMA 3",
+            "en": "SMA 3"
+          }
+        },
+        {
+          "id": "sma-4",
+          "title": {
+            "zh": "SMA 4",
+            "en": "SMA 4"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./ma-ribbon.pine",
+        "sha256": "6a4b19351167a9be73ea160a5cd9f2954f5dad54ea46ad7dbc66df77046bf732"
+      }
+    },
+    {
+      "key": "macd",
+      "title": {
+        "zh": "指数平滑异同移动平均",
+        "en": "OpenMarket · MACD"
+      },
+      "description": {
+        "zh": "指数平滑异同移动平均",
+        "en": "OpenMarket · MACD"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "macd",
+          "title": {
+            "zh": "MACD",
+            "en": "MACD"
+          }
+        },
+        {
+          "id": "signal",
+          "title": {
+            "zh": "Signal",
+            "en": "Signal"
+          }
+        },
+        {
+          "id": "histogram",
+          "title": {
+            "zh": "Histogram",
+            "en": "Histogram"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./macd.pine",
+        "sha256": "f3416010497ecd9cc7cdcc2ff4813641b412d02d225206bdef295431ee557845"
+      }
+    },
+    {
+      "key": "mfi",
+      "title": {
+        "zh": "资金流量指标",
+        "en": "OpenMarket · MFI"
+      },
+      "description": {
+        "zh": "资金流量指标",
+        "en": "OpenMarket · MFI"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "mfi",
+          "title": {
+            "zh": "MFI",
+            "en": "MFI"
+          }
+        },
+        {
+          "id": "overbought",
+          "title": {
+            "zh": "Overbought",
+            "en": "Overbought"
+          }
+        },
+        {
+          "id": "oversold",
+          "title": {
+            "zh": "Oversold",
+            "en": "Oversold"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./mfi.pine",
+        "sha256": "c976926f5bc30507bb400ea8c800b07aa52ca36e75fa8bf80b18cacf5720151e"
+      }
+    },
+    {
+      "key": "momentum",
+      "title": {
+        "zh": "动量",
+        "en": "OpenMarket · Momentum"
+      },
+      "description": {
+        "zh": "动量",
+        "en": "OpenMarket · Momentum"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "momentum",
+          "title": {
+            "zh": "Momentum",
+            "en": "Momentum"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum.pine",
+        "sha256": "ceddcdbcb8bc0d734196f639eaff6d6bc14b1bf3a3f7c51a81f91e5cb22eea03"
+      }
+    },
+    {
+      "key": "obv",
+      "title": {
+        "zh": "能量潮",
+        "en": "OpenMarket · OBV"
+      },
+      "description": {
+        "zh": "能量潮",
+        "en": "OpenMarket · OBV"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "obv",
+          "title": {
+            "zh": "OBV",
+            "en": "OBV"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./obv.pine",
+        "sha256": "c57465e56180e7b9619fe028967596af4d1cc7ae0e0a18f54c1cbd1bd1c54f38"
+      }
+    },
+    {
+      "key": "psar",
+      "title": {
+        "zh": "抛物线 SAR",
+        "en": "OpenMarket · Parabolic SAR"
+      },
+      "description": {
+        "zh": "抛物线 SAR",
+        "en": "OpenMarket · Parabolic SAR"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "psar",
+          "title": {
+            "zh": "PSAR",
+            "en": "PSAR"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./psar.pine",
+        "sha256": "62e3aaa80455f1ae368b85ec4af9f3a1dddb8bcdb43d428fd781811e0a070a08"
+      }
+    },
+    {
+      "key": "roc",
+      "title": {
+        "zh": "变动率",
+        "en": "OpenMarket · ROC"
+      },
+      "description": {
+        "zh": "变动率",
+        "en": "OpenMarket · ROC"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "roc",
+          "title": {
+            "zh": "ROC",
+            "en": "ROC"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./roc.pine",
+        "sha256": "1d69df55b26706d3a8b2eec51043235c62e4f8243c4e51b87734f9baccc321e6"
+      }
+    },
+    {
+      "key": "rsi",
+      "title": {
+        "zh": "相对强弱指标",
+        "en": "OpenMarket · RSI"
+      },
+      "description": {
+        "zh": "相对强弱指标",
+        "en": "OpenMarket · RSI"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "rsi",
+          "title": {
+            "zh": "RSI",
+            "en": "RSI"
+          }
+        },
+        {
+          "id": "overbought",
+          "title": {
+            "zh": "Overbought",
+            "en": "Overbought"
+          }
+        },
+        {
+          "id": "oversold",
+          "title": {
+            "zh": "Oversold",
+            "en": "Oversold"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./rsi.pine",
+        "sha256": "8ea5bdb131b81015e0e4e66abd7beadd109807bd16d4366ff21f2c39173c015f"
+      }
+    },
+    {
+      "key": "sma",
+      "title": {
+        "zh": "简单均线",
+        "en": "OpenMarket · SMA"
+      },
+      "description": {
+        "zh": "简单均线",
+        "en": "OpenMarket · SMA"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "sma",
+          "title": {
+            "zh": "SMA",
+            "en": "SMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./sma.pine",
+        "sha256": "fb0185316abac17bac0691d4893742f6ca94519540e0d79aa2ff144b8a5a761e"
+      }
+    },
+    {
+      "key": "stoch-rsi",
+      "title": {
+        "zh": "随机 RSI",
+        "en": "OpenMarket · Stoch RSI"
+      },
+      "description": {
+        "zh": "随机 RSI",
+        "en": "OpenMarket · Stoch RSI"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "k",
+          "title": {
+            "zh": "K",
+            "en": "K"
+          }
+        },
+        {
+          "id": "d",
+          "title": {
+            "zh": "D",
+            "en": "D"
+          }
+        },
+        {
+          "id": "overbought",
+          "title": {
+            "zh": "Overbought",
+            "en": "Overbought"
+          }
+        },
+        {
+          "id": "oversold",
+          "title": {
+            "zh": "Oversold",
+            "en": "Oversold"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./stoch-rsi.pine",
+        "sha256": "30b003d742126af40fc7305e27646855444ae4feb252f54b781d91ff266ceef3"
+      }
+    },
+    {
+      "key": "stochastic",
+      "title": {
+        "zh": "随机指标",
+        "en": "OpenMarket · Stochastic"
+      },
+      "description": {
+        "zh": "随机指标",
+        "en": "OpenMarket · Stochastic"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "k",
+          "title": {
+            "zh": "K",
+            "en": "K"
+          }
+        },
+        {
+          "id": "d",
+          "title": {
+            "zh": "D",
+            "en": "D"
+          }
+        },
+        {
+          "id": "overbought",
+          "title": {
+            "zh": "Overbought",
+            "en": "Overbought"
+          }
+        },
+        {
+          "id": "oversold",
+          "title": {
+            "zh": "Oversold",
+            "en": "Oversold"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./stochastic.pine",
+        "sha256": "1b1015d4e5d0501b95103a4a879d918aa84ba3e86bd0e3b161645790889b641c"
+      }
+    },
+    {
+      "key": "supertrend",
+      "title": {
+        "zh": "超级趋势",
+        "en": "OpenMarket · Supertrend"
+      },
+      "description": {
+        "zh": "超级趋势",
+        "en": "OpenMarket · Supertrend"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "supertrend",
+          "title": {
+            "zh": "Supertrend",
+            "en": "Supertrend"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./supertrend.pine",
+        "sha256": "163844d5768c0aea4a2ef90ca4292ae94e348d342410f998ceb1c088cd5430ac"
+      }
+    },
+    {
+      "key": "volume",
+      "title": {
+        "zh": "成交量柱",
+        "en": "OpenMarket · Volume"
+      },
+      "description": {
+        "zh": "成交量柱",
+        "en": "OpenMarket · Volume"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "volume",
+          "title": {
+            "zh": "Volume",
+            "en": "Volume"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume.pine",
+        "sha256": "6cd2f9e5db576c0480c731f237237fcbe649a0d2d513493d59a81338ecbc3058"
+      }
+    },
+    {
+      "key": "vwma",
+      "title": {
+        "zh": "成交量加权均线",
+        "en": "OpenMarket · VWMA"
+      },
+      "description": {
+        "zh": "成交量加权均线",
+        "en": "OpenMarket · VWMA"
+      },
+      "family": "volume",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "vwma",
+          "title": {
+            "zh": "VWMA",
+            "en": "VWMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./vwma.pine",
+        "sha256": "65c97317fa354aab1ef5fa6f0edb7827cd73115384a68b78bda2b552ecd53cd5"
+      }
+    },
+    {
+      "key": "williams-r",
+      "title": {
+        "zh": "威廉 %R",
+        "en": "OpenMarket · Williams %R"
+      },
+      "description": {
+        "zh": "威廉 %R",
+        "en": "OpenMarket · Williams %R"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "w-r",
+          "title": {
+            "zh": "W%R",
+            "en": "W%R"
+          }
+        },
+        {
+          "id": "overbought",
+          "title": {
+            "zh": "Overbought",
+            "en": "Overbought"
+          }
+        },
+        {
+          "id": "oversold",
+          "title": {
+            "zh": "Oversold",
+            "en": "Oversold"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./williams-r.pine",
+        "sha256": "e70b3bed78cb97703c1a3c0aec334d2ed20278bcc82338515a59b369ada47884"
+      }
+    },
+    {
+      "key": "wma",
+      "title": {
+        "zh": "加权均线",
+        "en": "OpenMarket · WMA"
+      },
+      "description": {
+        "zh": "加权均线",
+        "en": "OpenMarket · WMA"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "wma",
+          "title": {
+            "zh": "WMA",
+            "en": "WMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./wma.pine",
+        "sha256": "8b28981820ce68d868b45a02a3ea74bdf5a2a3bb2c4624968eafb431801e1553"
+      }
+    }
+  ]
+}

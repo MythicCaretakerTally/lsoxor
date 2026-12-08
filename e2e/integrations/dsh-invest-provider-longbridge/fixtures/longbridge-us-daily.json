@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "symbol": "LONGBRIDGE:AAPL.US",
+  "instrument": {"venue": "longbridge", "ticker": "AAPL.US"},
+  "timeframe": "D",
+  "view": { "from": 0, "to": 0 },
+  "studies": [],
+  "drawings": [],
+  "reports": [],
+  "name": "longbridge us daily",
+  "origin": { "kind": "user", "author": "e2e", "version": "1", "id": "longbridge-us" }
+}

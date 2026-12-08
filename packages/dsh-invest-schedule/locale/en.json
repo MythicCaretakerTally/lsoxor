@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Scheduled tasks",
+    "description": "Invest-side event alerts, scheduled tasks and closed-bar price alerts; requires dsh-invest; optional."
+  }
+}

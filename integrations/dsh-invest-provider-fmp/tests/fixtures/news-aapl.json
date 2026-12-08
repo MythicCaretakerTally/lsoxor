@@ -1,0 +1,22 @@
+[
+  {
+    "symbol": "AAPL",
+    "publishedDate": "2026-11-05 09:30:00",
+    "publisher": "Reuters",
+    "title": "Apple suppliers point to a stronger holiday quarter",
+    "image": "https://images.financialmodelingprep.com/news/apple-holiday-quarter.jpg",
+    "site": "reuters.com",
+    "text": "Supply-chain checks suggest iPhone build plans were raised for the December quarter.",
+    "url": "https://www.reuters.com/technology/apple-suppliers-holiday-quarter/"
+  },
+  {
+    "symbol": "AAPL",
+    "publishedDate": "2026-11-04 21:05:12",
+    "publisher": "TechCrunch",
+    "title": "What to expect from Apple's next services event",
+    "image": "https://images.financialmodelingprep.com/news/apple-services-event.jpg",
+    "site": "techcrunch.com",
+    "text": "Apple is expected to detail new subscription bundles at its services event.",
+    "url": "https://techcrunch.com/2026/11/04/apple-services-event/"
+  }
+]

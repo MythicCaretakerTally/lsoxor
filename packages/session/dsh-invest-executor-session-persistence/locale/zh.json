@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器会话持久化接缝",
+    "description": "executor session 的持久化接口、封闭错误码、内存实现与跨后端契约套件，不绑定落盘后端。"
+  }
+}

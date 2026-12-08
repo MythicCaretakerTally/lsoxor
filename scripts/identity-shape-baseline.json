@@ -1,0 +1,114 @@
+[
+  {
+    "file": "packages/core/dsh-invest-executor-paper/src/ashare.ts",
+    "line": 51,
+    "text": "if (code.startsWith('513') || code.startsWith('511') || code.startsWith('518')) return true;",
+    "rule": "code-segment",
+    "reason": "上交所场内基金号段表：513 跨境 / 511 债券货币 / 518 黄金决定 T+0，交易所规则没有结构化字段"
+  },
+  {
+    "file": "packages/core/dsh-invest-executor-paper/src/ashare.ts",
+    "line": 52,
+    "text": "if (!code.startsWith('159')) return false;",
+    "rule": "code-segment",
+    "reason": "深交所 159 段是场内基金；T+0 还要结合基金名称，号段只做第一层分流"
+  },
+  {
+    "file": "packages/dsh-invest/src/client/symbol-catalog.ts",
+    "line": 336,
+    "text": "return text.trim().toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^(?:SH|SZ|BJ)(?=\\d{6}$)/, '');",
+    "rule": "segment-regex",
+    "reason": "排行榜裸代码的比较键；目录解析前没有结构化替代，低危"
+  },
+  {
+    "file": "packages/dsh-invest/src/index.ts",
+    "line": 3961,
+    "text": "const bare = ticker.replace(/^(?:sh|sz|bj)/i, '').replace(/\\.(?:sh|sz|bj)$/i, '');",
+    "rule": "segment-regex",
+    "reason": "paper 报价的候选代码：执行器给来的 ticker 可能带交易所前缀，quote 切面要 6 位裸码"
+  },
+  {
+    "file": "packages/dsh-invest-market/src/client/components/etf-detail-hero.tsx",
+    "line": 39,
+    "text": "return code.startsWith('5') ? 'sh' : code.startsWith('1') ? 'sz' : undefined;",
+    "rule": "code-segment",
+    "reason": "场内 ETF 号段表，与 etfInstrumentOf 同一判据"
+  },
+  {
+    "file": "packages/dsh-invest-market/src/client/instrument-link.ts",
+    "line": 127,
+    "text": "const ticker = code.startsWith('5') ? `sh${code}` : `sz${code}`;",
+    "rule": "code-segment",
+    "reason": "A 股号段表：目录 listings 落地前没有结构化替代"
+  },
+  {
+    "file": "packages/dsh-invest-market/src/client/instrument-link.ts",
+    "line": 185,
+    "text": "return code.startsWith('6') ? `sh${code}` : `sz${code}`;",
+    "rule": "code-segment",
+    "reason": "A 股号段表：目录 listings 落地前没有结构化替代"
+  },
+  {
+    "file": "packages/dsh-invest-market/src/client/instrument-link.ts",
+    "line": 216,
+    "text": "const A_SHARE_CODE = /^(?:sh|sz|bj)?\\d{6}$/i;",
+    "rule": "segment-regex",
+    "reason": "A 股号段表：目录 listings 落地前没有结构化替代"
+  },
+  {
+    "file": "packages/dsh-invest-market/src/client/instrument-link.ts",
+    "line": 281,
+    "text": "const bare = /^(?:sh|sz|bj)?(\\d{6})$/i.exec(ticker)?.[1];",
+    "rule": "segment-regex",
+    "reason": "A 股号段表：目录 listings 落地前没有结构化替代"
+  },
+  {
+    "file": "packages/dsh-invest-market/src/client/instrument-link.ts",
+    "line": 306,
+    "text": "const bare = /^(?:sh|sz|bj)?(\\d{6})$/i.exec(ticker)?.[1];",
+    "rule": "segment-regex",
+    "reason": "A 股号段表：目录 listings 落地前没有结构化替代"
+  },
+  {
+    "file": "packages/dsh-invest-market/src/client/instrument-link.ts",
+    "line": 359,
+    "text": "if (code.startsWith('11')) {",
+    "rule": "code-segment",
+    "reason": "A 股号段表：目录 listings 落地前没有结构化替代"
+  },
+  {
+    "file": "packages/dsh-invest-market/src/client/instrument-link.ts",
+    "line": 362,
+    "text": "if (code.startsWith('12')) {",
+    "rule": "code-segment",
+    "reason": "A 股号段表：目录 listings 落地前没有结构化替代"
+  },
+  {
+    "file": "packages/dsh-invest-watchlist/src/client/instrument-tags.ts",
+    "line": 96,
+    "text": "if (text.startsWith('92')) return { exchange: 'bj', code: text };",
+    "rule": "code-segment",
+    "reason": "自选第一列第二行的 A 股板块标签：目录行只有 assetClass/type，板块号段没有结构化字段；只用于展示，不参与路由与存储身份"
+  },
+  {
+    "file": "integrations/dsh-invest-provider-eastmoney/src/client/rankings.ts",
+    "line": 107,
+    "text": "const exchange = ticker.startsWith('399') ? 'sz' : 'sh';",
+    "rule": "code-segment",
+    "reason": "客户端榜单拼东财 venue id；需目录 listings"
+  },
+  {
+    "file": "integrations/dsh-invest-provider-sina/src/client/rankings.ts",
+    "line": 70,
+    "text": "if (code.startsWith('11')) {",
+    "rule": "code-segment",
+    "reason": "客户端榜单拼东财 venue id；需目录 listings"
+  },
+  {
+    "file": "integrations/dsh-invest-provider-sina/src/client/rankings.ts",
+    "line": 74,
+    "text": "if (code.startsWith('12')) {",
+    "rule": "code-segment",
+    "reason": "客户端榜单拼东财 venue id；需目录 listings"
+  }
+]

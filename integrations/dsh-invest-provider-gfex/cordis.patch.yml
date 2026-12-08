@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-gfex:把广州期货交易所的横截面数据注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册两个 dataset:
+# `gfex:futures-daily` / `gfex:option-daily`。
+#
+# 不需要 API Key:上游是官网「数据」栏目的日行情接口,公开、无鉴权。
+- insert:
+    - id: dsh-invest-provider-gfex
+      name: dsh-invest-provider-gfex

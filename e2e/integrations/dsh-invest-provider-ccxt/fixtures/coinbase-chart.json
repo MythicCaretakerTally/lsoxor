@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "revision": 7,
+  "symbol": "COINBASE:BTC/USD",
+  "instrument": {"venue": "coinbase", "ticker": "BTC/USD"},
+  "timeframe": "240",
+  "view": {
+    "from": 0,
+    "to": 0
+  },
+  "studies": [],
+  "drawings": [],
+  "reports": [],
+  "name": "ccxt coinbase chart",
+  "origin": {
+    "kind": "user",
+    "author": "e2e",
+    "version": "1",
+    "id": "ccxt-coinbase"
+  }
+}

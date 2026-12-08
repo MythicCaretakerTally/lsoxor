@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor clock",
+    "description": "One in-memory clock per executor session: turns every / five-field cron / rrule schedules plus bar and manual requests into ordered ticks, keeps a single pending tick while busy, and catches up at most once after a restart."
+  }
+}

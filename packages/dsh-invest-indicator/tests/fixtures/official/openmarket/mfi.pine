@@ -1,0 +1,10 @@
+// OpenMarket → Pine v6: Money Flow Index
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · MFI", "OM MFI", overlay=false)
+
+len = input.int(14, "Length", minval=1)
+plot(ta.mfi(hlc3, len), "MFI", color=color.purple, linewidth=2)
+hline(80, "Overbought", color=color.new(color.red, 60))
+hline(20, "Oversold", color=color.new(color.green, 60))

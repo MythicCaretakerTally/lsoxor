@@ -1,0 +1,19 @@
+// OpenMarket → Pine v6: Ichimoku Cloud
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · Ichimoku", "OM ICHI", overlay=true)
+
+conv = input.int(9, "Conversion", minval=1)
+base = input.int(26, "Base", minval=1)
+spanB = input.int(52, "Span B", minval=1)
+disp = input.int(26, "Displacement", minval=1)
+tenkan = (ta.highest(high, conv) + ta.lowest(low, conv)) / 2
+kijun = (ta.highest(high, base) + ta.lowest(low, base)) / 2
+senkouA = (tenkan + kijun) / 2
+senkouB = (ta.highest(high, spanB) + ta.lowest(low, spanB)) / 2
+plot(tenkan, "Tenkan", color=color.new(color.blue, 0))
+plot(kijun, "Kijun", color=color.new(color.red, 0))
+plot(senkouA, "Senkou A", color=color.new(color.green, 40), offset=disp)
+plot(senkouB, "Senkou B", color=color.new(color.orange, 40), offset=disp)
+plot(close, "Chikou", color=color.new(color.gray, 40), offset=-disp)

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "FMP US equities",
+    "description": "US daily bars, symbol directory, profiles, news, ETF holdings, index constituents and movers; requires an FMP API key; optional."
+  }
+}

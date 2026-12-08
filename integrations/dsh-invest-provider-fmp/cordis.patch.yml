@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-fmp:把 Financial Modeling Prep 的美股行情注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideVenues` 注册一份
+# manifest:catalog(美股 EOD 标的目录)、history(日线 / 周月聚合)、lake
+# (日线历史采集)与 detail(简况 / 资讯)都是它的切面。
+#
+# 需要 API Key:manifest 声明 `requiresApiKey`,宿主按工作区解析交易所连接凭据并
+# 传给 `history.fetch` 的 `q.credentials`;读不到时 provider 再回退配置明文
+# `apiKey` / 凭据域 / 启动环境的 `apiKeyEnv`(默认 FMP_API_KEY)。缺 Key 时图表与
+# 自选都会得到一条可重试的失败说明,不会静默空白。
+- insert:
+    - id: dsh-invest-provider-fmp
+      name: dsh-invest-provider-fmp

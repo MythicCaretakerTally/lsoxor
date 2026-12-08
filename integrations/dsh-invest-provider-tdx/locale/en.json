@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TDX whole-market quotes",
+    "description": "TDX official end-of-day package: whole-market daily quotes for Shanghai, Shenzhen and Beijing (OHLC, volume, turnover); no API key needed, free; optional."
+  }
+}

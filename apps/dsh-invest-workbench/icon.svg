@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="dsh-invest-workbench">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fbff"/>
+      <stop offset="0.55" stop-color="#e2ebff"/>
+      <stop offset="1" stop-color="#e6e1ff"/>
+    </linearGradient>
+  </defs>
+  <!-- 直接复用 lucide 的 TrendingUp:与左栏入口同形,放在亮色底上。 -->
+  <rect width="128" height="128" rx="28" fill="url(#tile)"/>
+  <rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="2"/>
+  <g transform="translate(6.4 6.4) scale(4.8)" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
+    <polyline points="16 7 22 7 22 13"/>
+  </g>
+</svg>

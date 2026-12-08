@@ -1,0 +1,254 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-workbench:把核心与各数据源装成一份开箱即用的组合。
+#
+# 这个包没有运行期代码 —— 它全部的内容就是这份 patch 加一份 `dependencies` 清单。
+# 每一行都指向**另一个包**,组件靠依赖边传递:
+#
+#   · `dependencies` 让 pnpm 在装 workbench 时把全部组件包一并装上;
+#   · DSH 的 profile 解析会把「被选中 bundle 的依赖闭包」交给 Loader
+#     (app-boot 的 collectProfileScopePackages → dependencyClosure),
+#     所以这些行名在装了 workbench 的机器上都能解析,不需要用户再逐个装;
+#   · 插件页把这些行显示成 workbench 的组件(BundleRowInfo = "one row a
+#     bundle's patch declares"),每行一个开关 —— 这就是"provider 是它的组件"
+#     的落点。开关只写 profile 的 cordis.patch.yml,不进本包(见 README)。
+#
+# 行 id 一律等于包名,不另起名。已经单独装过核心或某个 provider 的用户不会被
+# 双重挂载:Loader 的 entry tree 按 id 建表(group.ts 的 oldMap/newMap),
+# 同 id 后写的赢 —— 两层的行内容在这里是同一个包,谁赢都一样。
+#
+# ⚠️ 新增/删除一行时必须同步 package.json 的 dependencies,反之亦然:
+# `scripts/verify.mjs` 拿两边的集合做双向比对,并把「磁盘上有、这里没有」的
+# provider 判成失败(开箱装漏一个源,用户看到的是"装了但没有这个市场")。
+
+- insert:
+    # 内核:路由、数据服务面、窗口管理器、图表与工作台外壳。
+    - id: dsh-invest
+      name: dsh-invest
+
+    # ── 首页 / 行情 / 自选 / 指标引擎:首页、行情页、右栏自选主表、Pine ───────
+    - id: dsh-invest-home
+      name: dsh-invest-home
+    - id: dsh-invest-me
+      name: dsh-invest-me
+    - id: dsh-invest-ai
+      name: dsh-invest-ai
+    # 云 trace:核心只落本地,provider 的请求链路由这个独立插件送 OTLP。
+    - id: dsh-invest-telemetry
+      name: dsh-invest-telemetry
+    # 自动化任务:宿主存储上的定时处理器;入口在「我的」条目。
+    - id: dsh-invest-schedule
+      name: dsh-invest-schedule
+    - id: dsh-invest-watchlist
+      name: dsh-invest-watchlist
+    - id: dsh-invest-asset
+      name: dsh-invest-asset
+    - id: dsh-invest-market
+      name: dsh-invest-market
+    - id: dsh-invest-pine
+      name: dsh-invest-pine
+    - id: dsh-invest-indicator
+      name: dsh-invest-indicator
+    # 执行会话的「交易动态」页签:只注册一个页签,不改核心。
+    - id: dsh-invest-executor-context
+      name: dsh-invest-executor-context
+
+    # ── A 股 / 场内 ETF:交易所官方与公开行情 ────────────────────────────────
+    - id: dsh-invest-provider-tencent-finance
+      name: dsh-invest-provider-tencent-finance
+    - id: dsh-invest-provider-eastmoney
+      name: dsh-invest-provider-eastmoney
+    - id: dsh-invest-provider-sse
+      name: dsh-invest-provider-sse
+    - id: dsh-invest-provider-szse
+      name: dsh-invest-provider-szse
+
+    # ── A 股商业行情:KlineShare / TickDB(API Key;目录 + K 线 + 报价 + Tick)────
+    - id: dsh-invest-provider-klineshare
+      name: dsh-invest-provider-klineshare
+    - id: dsh-invest-provider-tickdb
+      name: dsh-invest-provider-tickdb
+
+    # ── 美股:需要自己在插件配置里填凭据引用名(fmp 的 FMP_API_KEY)──────────
+    - id: dsh-invest-provider-fmp
+      name: dsh-invest-provider-fmp
+
+    # ── 加密:Binance 现货/永续、CCXT 全交易所 ───────────────────────────────
+    - id: dsh-invest-provider-binance
+      name: dsh-invest-provider-binance
+    - id: dsh-invest-provider-ccxt
+      name: dsh-invest-provider-ccxt
+
+    # ── 预测市场:Kalshi 事件合约(只读行情,免 Key)───────────────────────────
+    - id: dsh-invest-provider-kalshi
+      name: dsh-invest-provider-kalshi
+
+    # ── 预测市场:Polymarket 事件合约(只读行情,不含下单)────────────────────
+    - id: dsh-invest-provider-polymarket
+      name: dsh-invest-provider-polymarket
+
+    # ── 预测市场:42.space 事件结果代币(只读行情,USDT 价格,不含下单)────────
+    - id: dsh-invest-provider-fortytwo
+      name: dsh-invest-provider-fortytwo
+
+    # ── 宏观利率:美联储 / 欧洲央行 / 国际清算银行(dataset,免 Key);ecb 另带
+    #    ecb.fx 外汇参考汇率 venue ───────────────────────────────────────
+    - id: dsh-invest-provider-federal-reserve
+      name: dsh-invest-provider-federal-reserve
+    - id: dsh-invest-provider-ecb
+      name: dsh-invest-provider-ecb
+    - id: dsh-invest-provider-bis
+      name: dsh-invest-provider-bis
+
+    # ── 美股公告:SEC EDGAR(detail `announcements` + dataset,免 Key)────────
+    - id: dsh-invest-provider-sec
+      name: dsh-invest-provider-sec
+
+    # ── 加密链上/情绪/DeFi:DexScreener / Alternative.me / Blockchain.com / DeFiLlama ──
+    - id: dsh-invest-provider-defillama
+      name: dsh-invest-provider-defillama
+    - id: dsh-invest-provider-dexscreener
+      name: dsh-invest-provider-dexscreener
+    - id: dsh-invest-provider-alternative-me
+      name: dsh-invest-provider-alternative-me
+    - id: dsh-invest-provider-blockchain-com
+      name: dsh-invest-provider-blockchain-com
+
+    # ── 宏观日历/标识映射:Forex Factory / OpenFIGI(免 Key)───────────────────
+    - id: dsh-invest-provider-forex-factory
+      name: dsh-invest-provider-forex-factory
+    - id: dsh-invest-provider-openfigi
+      name: dsh-invest-provider-openfigi
+
+    # ── 中国宏观利率：中债曲线 / 银行间回购定盘利率 / 社融 / PMI（免 Key）──
+    - id: dsh-invest-provider-chinabond
+      name: dsh-invest-provider-chinabond
+    - id: dsh-invest-provider-chinamoney
+      name: dsh-invest-provider-chinamoney
+    - id: dsh-invest-provider-pbc
+      name: dsh-invest-provider-pbc
+    - id: dsh-invest-provider-nbs
+      name: dsh-invest-provider-nbs
+
+    # ── 期货/商品:World Bank 商品月度价(dataset,免 Key)─────────────────────
+    - id: dsh-invest-provider-worldbank
+      name: dsh-invest-provider-worldbank
+
+    # ── 波动率:Cboe 指数日线(VIX 等,免 Key)─────────────────────────────
+    - id: dsh-invest-provider-cboe
+      name: dsh-invest-provider-cboe
+
+    # ── 期货持仓:CFTC 持仓报告(dataset `cftc:cot`,免 Key)──────────────────
+    - id: dsh-invest-provider-cftc
+      name: dsh-invest-provider-cftc
+
+    # ── 国内期货:四家交易所的日行情 / 期权 / 持仓排名(官网按日文件,免 Key)──
+    - id: dsh-invest-provider-cffex
+      name: dsh-invest-provider-cffex
+    - id: dsh-invest-provider-shfe
+      name: dsh-invest-provider-shfe
+    - id: dsh-invest-provider-ine
+      name: dsh-invest-provider-ine
+    - id: dsh-invest-provider-czce
+      name: dsh-invest-provider-czce
+    # 广期所 / 上金所：官网数据接口，免 Key。
+    - id: dsh-invest-provider-gfex
+      name: dsh-invest-provider-gfex
+    - id: dsh-invest-provider-sge
+      name: dsh-invest-provider-sge
+
+    # ── A 股全市场日线：通达信官网盘后包（免 Key）────────────────────────
+    - id: dsh-invest-provider-tdx
+      name: dsh-invest-provider-tdx
+
+    # ── 北向权威口径：港交所每日市场统计（免 Key）─────────────────────────
+    - id: dsh-invest-provider-hkex
+      name: dsh-invest-provider-hkex
+
+    # ── 申万行业变迁史（免 Key）──────────────────────────────────────────
+    - id: dsh-invest-provider-sws
+      name: dsh-invest-provider-sws
+
+    # ── A 股发现页榜单:同花顺人气热榜(dataset `ths:hot-list`)──────────────
+    - id: dsh-invest-provider-ths
+      name: dsh-invest-provider-ths
+
+    # ── 全球行情快照:新浪财经(dataset `sina:global`)──────────────────────
+    - id: dsh-invest-provider-sina
+      name: dsh-invest-provider-sina
+
+    # ── 指数成分:中证/国证官方文件(详情页成分 tab 的回退来源)────────────
+    - id: dsh-invest-provider-cnindex
+      name: dsh-invest-provider-cnindex
+
+    # ── 指数相关 ETF:理杏仁跟踪基金(dataset `lixinger:tracking-fund`)──────
+    - id: dsh-invest-provider-lixinger
+      name: dsh-invest-provider-lixinger
+
+    # ── A 股行情与基本面:TuShare(Token;目录 + 日/周/月 K 线 + 七个 dataset)──
+    - id: dsh-invest-provider-tushare
+      name: dsh-invest-provider-tushare
+
+    # ── 全球多市场:Infoway(API Key;九个市场:美股/港股/A 股/日股/印股/韩股/
+    #    台股/加密/外汇,目录 + 多周期 K 线 + 盘口)──────────────────────────
+    - id: dsh-invest-provider-infoway
+      name: dsh-invest-provider-infoway
+
+    # ── A 股公告:巨潮资讯(详情面板的 `announcements` section)──────────────
+    - id: dsh-invest-provider-cninfo
+      name: dsh-invest-provider-cninfo
+
+    # ── 加密资讯/资料:通用新闻与币种资料(与交易所公告互补)──────────────
+    - id: dsh-invest-provider-coindesk
+      name: dsh-invest-provider-coindesk
+    - id: dsh-invest-provider-theblock
+      name: dsh-invest-provider-theblock
+    - id: dsh-invest-provider-coingecko
+      name: dsh-invest-provider-coingecko
+
+    # ── 券商:长桥(行情 + 交易执行器)──────────────────────────────────────
+    - id: dsh-invest-provider-longbridge
+      name: dsh-invest-provider-longbridge
+
+    # ── 美股/港股/A 股分钟线:Yahoo(免 Key,非官方接口)──────────────────────
+    - id: dsh-invest-provider-yahoo
+      name: dsh-invest-provider-yahoo
+
+    # ── 台股:台湾证交所目录/日线/收盘快照(官方开放数据,免 Key)────────────
+    - id: dsh-invest-provider-twse
+      name: dsh-invest-provider-twse
+
+    # ── 印股:NSE 目录/日线/收盘快照(官方归档文件,免 Key)────────────────
+    - id: dsh-invest-provider-nse
+      name: dsh-invest-provider-nse
+
+    # ── 日股:JPX 名录(免 Key)+ J-Quants 日线(需 JQUANTS_API_KEY)──────────
+    - id: dsh-invest-provider-jpx
+      name: dsh-invest-provider-jpx
+
+    # ── 韩股:KRX 名录(免 Key)+ 公共数据门户日线(需 DATA_GO_KR_KEY)────────
+    - id: dsh-invest-provider-krx
+      name: dsh-invest-provider-krx
+
+    # ── 美股分钟线:Polygon(需 POLYGON_API_KEY)────────────────────────────
+    - id: dsh-invest-provider-polygon
+      name: dsh-invest-provider-polygon
+
+    # ── 美股分钟线:Twelve Data(需 TWELVEDATA_API_KEY)──────────────────────
+    - id: dsh-invest-provider-twelvedata
+      name: dsh-invest-provider-twelvedata
+
+    # ── 美股分钟线:Alpaca(需 APCA_API_KEY_ID / APCA_API_SECRET_KEY)─────────
+    - id: dsh-invest-provider-alpaca
+      name: dsh-invest-provider-alpaca
+
+    # ── 美股分钟线:Tiingo(需 TIINGO_API_KEY)──────────────────────────────
+    - id: dsh-invest-provider-tiingo
+      name: dsh-invest-provider-tiingo
+
+    # ── 美股目录/报价/简况/新闻/Finnhub(需 FINNHUB_API_KEY)────────────────────
+    - id: dsh-invest-provider-finnhub
+      name: dsh-invest-provider-finnhub
+
+    # ── 港股/美股/A 股:本机 FutuOpenD(WebSocket 33333,免 Key)────────────────
+    - id: dsh-invest-provider-futu
+      name: dsh-invest-provider-futu

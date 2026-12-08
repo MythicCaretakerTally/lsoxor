@@ -1,0 +1,22 @@
+// TradingView → Pine v6: WaveTrend
+// 参考: LazyBear, https://www.tradingview.com/script/2KE8wTuF-Indicator-WaveTrend-Oscillator-WT/
+// 独立实现, 不复制原脚本
+//@version=6
+indicator("WaveTrend", "WT", overlay=false)
+
+n1 = input.int(10, "Channel Length", minval=1)
+n2 = input.int(21, "Average Length", minval=1)
+ob = input.float(60.0, "Overbought")
+os = input.float(-60.0, "Oversold")
+ap = hlc3
+esa = ta.ema(ap, n1)
+d = ta.ema(math.abs(ap - esa), n1)
+ci = (ap - esa) / (0.015 * d)
+tci = ta.ema(ci, n2)
+wt1 = tci
+wt2 = ta.sma(wt1, 4)
+plot(wt1, "WT1", color=color.blue, linewidth=1)
+plot(wt2, "WT2", color=color.red, linewidth=1)
+hline(ob, "Overbought", color=color.new(color.red, 60))
+hline(os, "Oversold", color=color.new(color.green, 60))
+hline(0, "Zero", color=color.new(color.gray, 60))

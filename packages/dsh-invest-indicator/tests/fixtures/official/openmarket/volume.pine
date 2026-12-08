@@ -1,0 +1,7 @@
+// OpenMarket → Pine v6: Volume
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · Volume", "OM Volume", overlay=false)
+
+plot(volume, "Volume", style=plot.style_columns, color=close >= open ? color.new(color.green, 40) : color.new(color.red, 40))

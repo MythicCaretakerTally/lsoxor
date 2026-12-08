@@ -1,0 +1,25 @@
+# 行尾与生成物策略。
+#
+# 为什么需要它：`npm run verify` 的失败信息、以及 README 里贴出来的断言输出，
+# 都假设文本是 LF。工作区里一旦出现一次 CRLF，任何逐字节/逐行的比较都会报出
+# 「平台相关的假缺陷」—— 一个 checkout 选项就能让判据变红。
+#
+# 逐行理由：
+#
+# 1) `* text=auto eol=lf`
+#    所有文本文件在工作区一律 LF，`text=auto` 让 git 自己识别二进制（icon.svg 之外
+#    本仓库没有二进制资产，但这条规则让将来加图片时不需要再改这份文件）。
+#
+# 2) 生成物标记
+#    `lib/**` 是构建产物，它对 DSH 是**加载入口**（`package.json` 的 main/exports），
+#    但在 `.gitignore` 里、不进版本库。所以这里**不**需要、也不该给它加标记 ——
+#    只有进了对象库的文件才需要 GitHub 折叠它。
+#
+#    本仓库目前在 `src/` 下没有生成的 `.generated.ts`（阶段模型是手写的单一真源，
+#    刻意不是生成物：它要被 review）。将来若出现生成物，在这里加一行
+#    `src/**/*.generated.ts linguist-generated=true`。
+* text=auto eol=lf
+
+# 指标库 fixture 带上游原始字节：`index.json` 里记着每个 `.pine` 的 sha256，
+# 行尾被 `text=auto` 归一化后 hash 就对不上了。这一棵树必须按二进制原样存。
+packages/dsh-invest-indicator/tests/fixtures/** -text

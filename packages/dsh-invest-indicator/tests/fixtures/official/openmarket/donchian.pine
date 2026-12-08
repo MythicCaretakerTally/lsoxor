@@ -1,0 +1,13 @@
+// OpenMarket → Pine v6: Donchian Channels
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · Donchian", "OM DC", overlay=true)
+
+len = input.int(20, "Length", minval=1)
+upper = ta.highest(high, len)
+lower = ta.lowest(low, len)
+pUp = plot(upper, "Upper", color=color.new(color.green, 20))
+pLo = plot(lower, "Lower", color=color.new(color.red, 20))
+plot((upper + lower) / 2, "Basis", color=color.new(color.gray, 20))
+fill(pUp, pLo, color=color.new(color.gray, 92))

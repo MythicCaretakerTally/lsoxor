@@ -1,0 +1,7 @@
+# twse:把台湾证券交易所 注册进核心的微内核。
+#
+# 本包只有 host 半（没有浏览器半），只向 `ctx.invest.provideVenues` 注册一份 manifest：
+# 目录（上市公司名录）、日线（个股日成交资讯）、收盘快照。
+- insert:
+    - id: dsh-invest-provider-twse
+      name: dsh-invest-provider-twse

@@ -1,0 +1,13 @@
+// OpenMarket → Pine v6: Keltner Channels
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · Keltner", "OM KC", overlay=true)
+
+len = input.int(20, "Length", minval=2)
+mult = input.float(2.0, "ATR Mult", minval=0.1, step=0.1)
+[basis, upper, lower] = ta.kc(close, len, mult)
+pUp = plot(upper, "Upper", color=color.new(color.orange, 20))
+pLo = plot(lower, "Lower", color=color.new(color.orange, 20))
+plot(basis, "Basis", color=color.new(color.gray, 20))
+fill(pUp, pLo, color=color.new(color.orange, 90))

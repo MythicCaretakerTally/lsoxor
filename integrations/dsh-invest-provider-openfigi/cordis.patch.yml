@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-openfigi：把 OpenFIGI 的证券标识映射注册进核心的微内核。
+#
+# 本包只有 host 半（没有浏览器半），只向 `ctx.invest.provideDatasets` 注册一个
+# dataset（`openfigi:map`）：一个标识进、一串候选出。
+#
+# 不需要 API Key：OpenFIGI 的映射端点匿名可用，按 IP 限 25 次/分（见 README 的
+# 「限流与轮询」）。
+- insert:
+    - id: dsh-invest-provider-openfigi
+      name: dsh-invest-provider-openfigi

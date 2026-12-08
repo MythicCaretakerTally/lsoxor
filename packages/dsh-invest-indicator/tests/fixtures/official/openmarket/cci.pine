@@ -1,0 +1,10 @@
+// OpenMarket → Pine v6: Commodity Channel Index
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · CCI", "OM CCI", overlay=false)
+
+len = input.int(20, "Length", minval=1)
+plot(ta.cci(close, len), "CCI", color=color.yellow, linewidth=2)
+hline(100, "Overbought", color=color.new(color.red, 60))
+hline(-100, "Oversold", color=color.new(color.green, 60))

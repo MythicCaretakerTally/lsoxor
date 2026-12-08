@@ -1,0 +1,13 @@
+// TradingView → Pine v6: Elder Impulse System
+// 参考: Alexander Elder, https://www.tradingview.com/scripts/?query=Elder%20Impulse%20System
+// 独立实现, 不复制原脚本
+//@version=6
+indicator("Elder Impulse System", "EIS", overlay=true)
+
+emaLen = input.int(13, "EMA Length", minval=1)
+[macdLine, signalLine, hist] = ta.macd(close, 12, 26, 9)
+ema = ta.ema(close, emaLen)
+bull = ema > ema[1] and hist > hist[1]
+bear = ema < ema[1] and hist < hist[1]
+plot(ema, "EMA 13", color=bull ? color.green : bear ? color.red : color.blue, linewidth=2)
+bgcolor(bull ? color.new(color.green, 88) : bear ? color.new(color.red, 88) : color.new(color.blue, 92))

@@ -1,0 +1,5149 @@
+{
+  "format": "dsh-invest-indicators",
+  "formatVersion": 1,
+  "slug": "dsh-invest-official-indicators",
+  "version": "1.0.0",
+  "revision": 1,
+  "title": {
+    "zh": "官方指标库",
+    "en": "Official indicators"
+  },
+  "description": {
+    "zh": "dsh-invest 官方 Pine 指标库",
+    "en": "Official Pine indicator library for dsh-invest"
+  },
+  "homepage": "https://github.com/LinXueyuanStdio/dsh-invest-official-indicators",
+  "repository": "https://github.com/LinXueyuanStdio/dsh-invest-official-indicators",
+  "author": "mihakralj",
+  "license": "MIT",
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "indicators": [
+    {
+      "key": "core/avgprice",
+      "title": {
+        "zh": "平均价",
+        "en": "AVGPRICE: Average Price"
+      },
+      "description": {
+        "zh": "平均价 (O+H+L+C)/4",
+        "en": "AVGPRICE: Average Price"
+      },
+      "family": "other",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "avgprice",
+          "title": {
+            "zh": "AvgPrice",
+            "en": "AvgPrice"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./core/avgprice.pine",
+        "sha256": "317dd55f0065bf380703f7dedef355d1c7c1dde2a0025d2722f80f48d9a957f5"
+      }
+    },
+    {
+      "key": "core/medprice",
+      "title": {
+        "zh": "中位价",
+        "en": "MEDPRICE: Median Price"
+      },
+      "description": {
+        "zh": "中位价 (H+L)/2",
+        "en": "MEDPRICE: Median Price"
+      },
+      "family": "other",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "medprice",
+          "title": {
+            "zh": "MedPrice",
+            "en": "MedPrice"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./core/medprice.pine",
+        "sha256": "8ba79dfd48951f371fe129746d51ede2b62cf6e67de3c790e98bbae3ea665ab9"
+      }
+    },
+    {
+      "key": "core/midprice",
+      "title": {
+        "zh": "周期内最高价与最低价的中点",
+        "en": "MIDPRICE: Midpoint Price over Period"
+      },
+      "description": {
+        "zh": "周期内最高价与最低价的中点",
+        "en": "MIDPRICE: Midpoint Price over Period"
+      },
+      "family": "other",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "midprice",
+          "title": {
+            "zh": "MidPrice",
+            "en": "MidPrice"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./core/midprice.pine",
+        "sha256": "d4aa5d83847200251dcee66a3c211467a288440af77fa878c07953d387d99431"
+      }
+    },
+    {
+      "key": "core/typprice",
+      "title": {
+        "zh": "典型价",
+        "en": "TYPPRICE: Typical Price"
+      },
+      "description": {
+        "zh": "典型价 (H+L+C)/3",
+        "en": "TYPPRICE: Typical Price"
+      },
+      "family": "other",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "typprice",
+          "title": {
+            "zh": "TypPrice",
+            "en": "TypPrice"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./core/typprice.pine",
+        "sha256": "93698fc8824189f3f0b893c12188d86b89208718af6d2e654e6501e262da8583"
+      }
+    },
+    {
+      "key": "core/wclprice",
+      "title": {
+        "zh": "加权收盘价",
+        "en": "WCLPRICE: Weighted Close Price"
+      },
+      "description": {
+        "zh": "加权收盘价 (H+L+2C)/4",
+        "en": "WCLPRICE: Weighted Close Price"
+      },
+      "family": "other",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "wclprice",
+          "title": {
+            "zh": "WclPrice",
+            "en": "WclPrice"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./core/wclprice.pine",
+        "sha256": "6150835b79248782876fbf16039dd9f8dc431935cd881cc173ab00c0e6acb720"
+      }
+    },
+    {
+      "key": "channels/bbands",
+      "title": {
+        "zh": "布林带",
+        "en": "Bollinger Bands (BBANDS)"
+      },
+      "description": {
+        "zh": "布林带:均线 ± N 倍标准差",
+        "en": "Bollinger Bands (BBANDS)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "basis",
+          "title": {
+            "zh": "Basis",
+            "en": "Basis"
+          }
+        },
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "band-fill",
+          "title": {
+            "zh": "Band Fill",
+            "en": "Band Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/bbands.pine",
+        "sha256": "09efdff66c927fc695aa4b9a06aea069749f5a8177d1e2f7fef0f5a9866f54a6"
+      }
+    },
+    {
+      "key": "channels/kchannel",
+      "title": {
+        "zh": "肯特纳通道",
+        "en": "Keltner Channel (KCHANNEL)"
+      },
+      "description": {
+        "zh": "肯特纳通道:EMA ± N 倍 ATR",
+        "en": "Keltner Channel (KCHANNEL)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "middle",
+          "title": {
+            "zh": "Middle",
+            "en": "Middle"
+          }
+        },
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "band-fill",
+          "title": {
+            "zh": "Band Fill",
+            "en": "Band Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/kchannel.pine",
+        "sha256": "1bb614fbe60d8dc26eae69f9b30627b51fbd0bb75af82ebd9eee95363c929628"
+      }
+    },
+    {
+      "key": "channels/dchannel",
+      "title": {
+        "zh": "唐奇安通道",
+        "en": "Donchian Channels (DCHANNEL)"
+      },
+      "description": {
+        "zh": "唐奇安通道:N 根内的最高价与最低价",
+        "en": "Donchian Channels (DCHANNEL)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "basis",
+          "title": {
+            "zh": "Basis",
+            "en": "Basis"
+          }
+        },
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "band-fill",
+          "title": {
+            "zh": "Band Fill",
+            "en": "Band Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/dchannel.pine",
+        "sha256": "0ef016244426c72c0fc0d0b92f64fae7ee8e002ba009b030b208d19763999fe4"
+      }
+    },
+    {
+      "key": "channels/atrbands",
+      "title": {
+        "zh": "ATR 通道",
+        "en": "ATR Bands (ATRBANDS)"
+      },
+      "description": {
+        "zh": "ATR 通道:均线按 ATR 倍数上下展开",
+        "en": "ATR Bands (ATRBANDS)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "middle",
+          "title": {
+            "zh": "Middle",
+            "en": "Middle"
+          }
+        },
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "band-fill",
+          "title": {
+            "zh": "Band Fill",
+            "en": "Band Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/atrbands.pine",
+        "sha256": "be8f6d3a59fb6633b5d787c8b60d0578f5e1e327b08e1137c1cb60ff9a29c942"
+      }
+    },
+    {
+      "key": "channels/stbands",
+      "title": {
+        "zh": "超级趋势带",
+        "en": "Super Trend Bands (STBANDS)"
+      },
+      "description": {
+        "zh": "超级趋势带:ATR 定宽的方向带",
+        "en": "Super Trend Bands (STBANDS)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "upper-band",
+          "title": {
+            "zh": "Upper Band",
+            "en": "Upper Band"
+          }
+        },
+        {
+          "id": "lower-band",
+          "title": {
+            "zh": "Lower Band",
+            "en": "Lower Band"
+          }
+        },
+        {
+          "id": "band-fill",
+          "title": {
+            "zh": "Band Fill",
+            "en": "Band Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/stbands.pine",
+        "sha256": "6cdbf368e07e1d191e5b0abc1d0ca012da7ac838464f5092691c0459ce4b0e69"
+      }
+    },
+    {
+      "key": "channels/maenv",
+      "title": {
+        "zh": "均线包络",
+        "en": "MA Envelope (MAE)"
+      },
+      "description": {
+        "zh": "均线包络:均线上下按百分比展开",
+        "en": "MA Envelope (MAE)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "middle",
+          "title": {
+            "zh": "Middle",
+            "en": "Middle"
+          }
+        },
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "band-fill",
+          "title": {
+            "zh": "Band Fill",
+            "en": "Band Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/maenv.pine",
+        "sha256": "2d66166623d9ec7b46b2fde0993af722378d6bf0db0a587a95db221f8b3e9415"
+      }
+    },
+    {
+      "key": "channels/accbands",
+      "title": {
+        "zh": "加速带",
+        "en": "Acceleration Bands (ACCBANDS)"
+      },
+      "description": {
+        "zh": "加速带:按动量加速度缩放的高低带",
+        "en": "Acceleration Bands (ACCBANDS)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "middle",
+          "title": {
+            "zh": "Middle",
+            "en": "Middle"
+          }
+        },
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "band-fill",
+          "title": {
+            "zh": "Band Fill",
+            "en": "Band Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/accbands.pine",
+        "sha256": "1d4e51514aaebbe4ca3da544c97a5239d15f9d89038cd7d5f41b2f9358f146a7"
+      }
+    },
+    {
+      "key": "channels/regchannel",
+      "title": {
+        "zh": "回归通道",
+        "en": "Regression Channels (REGCHANNEL)"
+      },
+      "description": {
+        "zh": "回归通道:线性回归 ± 标准差",
+        "en": "Regression Channels (REGCHANNEL)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "upper-band",
+          "title": {
+            "zh": "Upper Band",
+            "en": "Upper Band"
+          }
+        },
+        {
+          "id": "regression-line",
+          "title": {
+            "zh": "Regression Line",
+            "en": "Regression Line"
+          }
+        },
+        {
+          "id": "lower-band",
+          "title": {
+            "zh": "Lower Band",
+            "en": "Lower Band"
+          }
+        },
+        {
+          "id": "upper-fill",
+          "title": {
+            "zh": "Upper Fill",
+            "en": "Upper Fill"
+          }
+        },
+        {
+          "id": "lower-fill",
+          "title": {
+            "zh": "Lower Fill",
+            "en": "Lower Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/regchannel.pine",
+        "sha256": "3ba35663c1509f513734d9ec089cf24b2470b34dcecb29be8f690ff206aceb5e"
+      }
+    },
+    {
+      "key": "channels/apchannel",
+      "title": {
+        "zh": "安德鲁斯干草叉",
+        "en": "Andrews' Pitchfork (AP)"
+      },
+      "description": {
+        "zh": "安德鲁斯干草叉:由枢轴点推出的平行通道",
+        "en": "Andrews' Pitchfork (AP)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "median",
+          "title": {
+            "zh": "Median",
+            "en": "Median"
+          }
+        },
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "fill",
+          "title": {
+            "zh": "Fill",
+            "en": "Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/apchannel.pine",
+        "sha256": "63653f22865f58bb4a7ec2c666301e391d0716d51efddbe934c9202b3d36066e"
+      }
+    },
+    {
+      "key": "channels/vwapbands",
+      "title": {
+        "zh": "VWAP 标准差带",
+        "en": "VWAP Bands (VWAPBANDS)"
+      },
+      "description": {
+        "zh": "VWAP 标准差带",
+        "en": "VWAP Bands (VWAPBANDS)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "vwap",
+          "title": {
+            "zh": "VWAP",
+            "en": "VWAP"
+          }
+        },
+        {
+          "id": "upper-band-1",
+          "title": {
+            "zh": "Upper Band 1σ",
+            "en": "Upper Band 1σ"
+          }
+        },
+        {
+          "id": "lower-band-1",
+          "title": {
+            "zh": "Lower Band 1σ",
+            "en": "Lower Band 1σ"
+          }
+        },
+        {
+          "id": "upper-band-2",
+          "title": {
+            "zh": "Upper Band 2σ",
+            "en": "Upper Band 2σ"
+          }
+        },
+        {
+          "id": "lower-band-2",
+          "title": {
+            "zh": "Lower Band 2σ",
+            "en": "Lower Band 2σ"
+          }
+        },
+        {
+          "id": "1-band-fill",
+          "title": {
+            "zh": "1σ Band Fill",
+            "en": "1σ Band Fill"
+          }
+        },
+        {
+          "id": "upper-2-fill",
+          "title": {
+            "zh": "Upper 2σ Fill",
+            "en": "Upper 2σ Fill"
+          }
+        },
+        {
+          "id": "lower-2-fill",
+          "title": {
+            "zh": "Lower 2σ Fill",
+            "en": "Lower 2σ Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/vwapbands.pine",
+        "sha256": "60d4dd8ce94da81dade36d94580bb173c0c4a92d6e78cf5d6902ada45e336908"
+      }
+    },
+    {
+      "key": "channels/jbands",
+      "title": {
+        "zh": "Jurik 波动带",
+        "en": "Jurik Volatility Bands (JBANDS)"
+      },
+      "description": {
+        "zh": "Jurik 波动带",
+        "en": "Jurik Volatility Bands (JBANDS)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        },
+        {
+          "id": "band-fill",
+          "title": {
+            "zh": "Band Fill",
+            "en": "Band Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/jbands.pine",
+        "sha256": "9121ef955ce10f4f14e124cc57775578a275125fe3f5f7e7a02b345409979ecf"
+      }
+    },
+    {
+      "key": "channels/ubands",
+      "title": {
+        "zh": "Ehlers 终极带",
+        "en": "Ehlers Ultimate Bands (UBANDS)"
+      },
+      "description": {
+        "zh": "Ehlers 终极带",
+        "en": "Ehlers Ultimate Bands (UBANDS)"
+      },
+      "family": "channel",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "middle-band",
+          "title": {
+            "zh": "Middle Band",
+            "en": "Middle Band"
+          }
+        },
+        {
+          "id": "upper-band",
+          "title": {
+            "zh": "Upper Band",
+            "en": "Upper Band"
+          }
+        },
+        {
+          "id": "lower-band",
+          "title": {
+            "zh": "Lower Band",
+            "en": "Lower Band"
+          }
+        },
+        {
+          "id": "band-fill",
+          "title": {
+            "zh": "Band Fill",
+            "en": "Band Fill"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./channels/ubands.pine",
+        "sha256": "25dfb04ef4547a76e4f3278cf42640e10d46c80ce5469fd657fbfdb874fd80e8"
+      }
+    },
+    {
+      "key": "cycles/ccor",
+      "title": {
+        "zh": "相关性周期",
+        "en": "Ehlers Correlation Cycle (CCOR)"
+      },
+      "description": {
+        "zh": "相关性周期:价格与正弦波的相关性",
+        "en": "Ehlers Correlation Cycle (CCOR)"
+      },
+      "family": "cycle",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "real-100",
+          "title": {
+            "zh": "Real (×100)",
+            "en": "Real (×100)"
+          }
+        },
+        {
+          "id": "imag-100",
+          "title": {
+            "zh": "Imag (×100)",
+            "en": "Imag (×100)"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./cycles/ccor.pine",
+        "sha256": "9d6b9e6a2dbc415c84473714b364b8d0ed6e0c7666bfb2297c4a679dde7f720e"
+      }
+    },
+    {
+      "key": "cycles/ccyc",
+      "title": {
+        "zh": "Ehlers 网络周期",
+        "en": "Ehlers Cyber Cycle (CCYC)"
+      },
+      "description": {
+        "zh": "Ehlers 网络周期",
+        "en": "Ehlers Cyber Cycle (CCYC)"
+      },
+      "family": "cycle",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "cycle",
+          "title": {
+            "zh": "Cycle",
+            "en": "Cycle"
+          }
+        },
+        {
+          "id": "trigger",
+          "title": {
+            "zh": "Trigger",
+            "en": "Trigger"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./cycles/ccyc.pine",
+        "sha256": "75adba0dbf17715f426cabe7da77fdd303a5de683b0425aec7fbf2c1cffee4e0"
+      }
+    },
+    {
+      "key": "cycles/cg",
+      "title": {
+        "zh": "重心指标",
+        "en": "Center of Gravity (CG)"
+      },
+      "description": {
+        "zh": "重心指标:价格加权重心",
+        "en": "Center of Gravity (CG)"
+      },
+      "family": "cycle",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "cg",
+          "title": {
+            "zh": "CG",
+            "en": "CG"
+          }
+        },
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./cycles/cg.pine",
+        "sha256": "d93a92558aab55e75d042f1858dd2558bf29f635ccf68a63f14a53c9067e36ef"
+      }
+    },
+    {
+      "key": "cycles/dsp",
+      "title": {
+        "zh": "去趋势合成价格",
+        "en": "Detrended Synthetic Price (DSP)"
+      },
+      "description": {
+        "zh": "去趋势合成价格",
+        "en": "Detrended Synthetic Price (DSP)"
+      },
+      "family": "cycle",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "dsp",
+          "title": {
+            "zh": "DSP",
+            "en": "DSP"
+          }
+        },
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./cycles/dsp.pine",
+        "sha256": "fc52783cd346f9359ed56ca77b7f09df22bfc7fbce2e8d814acd086ffb0e34d9"
+      }
+    },
+    {
+      "key": "cycles/ht_sine",
+      "title": {
+        "zh": "希尔伯特变换正弦波",
+        "en": "HT_SINE: Hilbert Transform - SineWave"
+      },
+      "description": {
+        "zh": "希尔伯特变换正弦波",
+        "en": "HT_SINE: Hilbert Transform - SineWave"
+      },
+      "family": "cycle",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "sine",
+          "title": {
+            "zh": "Sine",
+            "en": "Sine"
+          }
+        },
+        {
+          "id": "leadsine",
+          "title": {
+            "zh": "LeadSine",
+            "en": "LeadSine"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./cycles/ht_sine.pine",
+        "sha256": "f94dd9c85ff4159002f5d73c4844186c84258ea213c8eb2d73b8112559fcd939"
+      }
+    },
+    {
+      "key": "dynamics/adx",
+      "title": {
+        "zh": "平均趋向指数",
+        "en": "Average Directional Movement Index (ADX)"
+      },
+      "description": {
+        "zh": "平均趋向指数",
+        "en": "Average Directional Movement Index (ADX)"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "adx",
+          "title": {
+            "zh": "ADX",
+            "en": "ADX"
+          }
+        },
+        {
+          "id": "di",
+          "title": {
+            "zh": "+DI",
+            "en": "+DI"
+          }
+        },
+        {
+          "id": "di-2",
+          "title": {
+            "zh": "-DI",
+            "en": "-DI"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/adx.pine",
+        "sha256": "bdb969e4483f6cb24677281193b2c83771427e72cde3614678004a5dc1a46832"
+      }
+    },
+    {
+      "key": "dynamics/adxr",
+      "title": {
+        "zh": "ADX 评级",
+        "en": "Average Directional Movement Index Rating (ADXR)"
+      },
+      "description": {
+        "zh": "ADX 评级",
+        "en": "Average Directional Movement Index Rating (ADXR)"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "adxr",
+          "title": {
+            "zh": "ADXR",
+            "en": "ADXR"
+          }
+        },
+        {
+          "id": "adx",
+          "title": {
+            "zh": "ADX",
+            "en": "ADX"
+          }
+        },
+        {
+          "id": "di",
+          "title": {
+            "zh": "+DI",
+            "en": "+DI"
+          }
+        },
+        {
+          "id": "di-2",
+          "title": {
+            "zh": "-DI",
+            "en": "-DI"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/adxr.pine",
+        "sha256": "0e4da8c9e32a76ce91a09d8baab1701000fa4ba0852449305ff66f59bd929c18"
+      }
+    },
+    {
+      "key": "dynamics/alligator",
+      "title": {
+        "zh": "威廉鳄鱼线",
+        "en": "Williams Alligator"
+      },
+      "description": {
+        "zh": "威廉鳄鱼线",
+        "en": "Williams Alligator"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "jaw",
+          "title": {
+            "zh": "Jaw",
+            "en": "Jaw"
+          }
+        },
+        {
+          "id": "teeth",
+          "title": {
+            "zh": "Teeth",
+            "en": "Teeth"
+          }
+        },
+        {
+          "id": "lips",
+          "title": {
+            "zh": "Lips",
+            "en": "Lips"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/alligator.pine",
+        "sha256": "ce6bff900638fca9b11d8881737732c187c94bbcf89cfd987241815f482f0ebf"
+      }
+    },
+    {
+      "key": "dynamics/aroon",
+      "title": {
+        "zh": "阿隆指标",
+        "en": "Aroon (AROON)"
+      },
+      "description": {
+        "zh": "阿隆指标:距最近高低点的距离",
+        "en": "Aroon (AROON)"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "aroon-up",
+          "title": {
+            "zh": "Aroon Up",
+            "en": "Aroon Up"
+          }
+        },
+        {
+          "id": "aroon-down",
+          "title": {
+            "zh": "Aroon Down",
+            "en": "Aroon Down"
+          }
+        },
+        {
+          "id": "mid-level",
+          "title": {
+            "zh": "Mid Level",
+            "en": "Mid Level"
+          }
+        },
+        {
+          "id": "upper-level",
+          "title": {
+            "zh": "Upper Level",
+            "en": "Upper Level"
+          }
+        },
+        {
+          "id": "lower-level",
+          "title": {
+            "zh": "Lower Level",
+            "en": "Lower Level"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/aroon.pine",
+        "sha256": "e605108d69c777550e0a3f4c3212dc59affed81252bb016bcc6cd16f98673fc7"
+      }
+    },
+    {
+      "key": "dynamics/aroonosc",
+      "title": {
+        "zh": "阿隆振荡器",
+        "en": "Aroon Oscillator"
+      },
+      "description": {
+        "zh": "阿隆振荡器:AroonUp - AroonDown",
+        "en": "Aroon Oscillator"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "aroon-oscillator",
+          "title": {
+            "zh": "Aroon Oscillator",
+            "en": "Aroon Oscillator"
+          }
+        },
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        },
+        {
+          "id": "upper-level",
+          "title": {
+            "zh": "Upper Level",
+            "en": "Upper Level"
+          }
+        },
+        {
+          "id": "lower-level",
+          "title": {
+            "zh": "Lower Level",
+            "en": "Lower Level"
+          }
+        },
+        {
+          "id": "background",
+          "title": {
+            "zh": "Background",
+            "en": "Background"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/aroonosc.pine",
+        "sha256": "c45d34e49d0630a710761b0bbee0f7b2ea93a43c97c39e07dfa62b129a44fe8a"
+      }
+    },
+    {
+      "key": "dynamics/chop",
+      "title": {
+        "zh": "震荡指数",
+        "en": "Choppiness Index"
+      },
+      "description": {
+        "zh": "震荡指数:趋势 / 盘整程度",
+        "en": "Choppiness Index"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "chop",
+          "title": {
+            "zh": "CHOP",
+            "en": "CHOP"
+          }
+        },
+        {
+          "id": "high-threshold",
+          "title": {
+            "zh": "High Threshold",
+            "en": "High Threshold"
+          }
+        },
+        {
+          "id": "low-threshold",
+          "title": {
+            "zh": "Low Threshold",
+            "en": "Low Threshold"
+          }
+        },
+        {
+          "id": "midline",
+          "title": {
+            "zh": "Midline",
+            "en": "Midline"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/chop.pine",
+        "sha256": "78dd7a03c50930d078a133713f945f32eeeeff48c07731ee40fd5395c635d2a7"
+      }
+    },
+    {
+      "key": "dynamics/dx",
+      "title": {
+        "zh": "动向指数",
+        "en": "Directional Movement Index (DX)"
+      },
+      "description": {
+        "zh": "动向指数",
+        "en": "Directional Movement Index (DX)"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "dx",
+          "title": {
+            "zh": "DX",
+            "en": "DX"
+          }
+        },
+        {
+          "id": "di",
+          "title": {
+            "zh": "+DI",
+            "en": "+DI"
+          }
+        },
+        {
+          "id": "di-2",
+          "title": {
+            "zh": "-DI",
+            "en": "-DI"
+          }
+        },
+        {
+          "id": "strong-trend-threshold",
+          "title": {
+            "zh": "Strong Trend Threshold",
+            "en": "Strong Trend Threshold"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/dx.pine",
+        "sha256": "a24763c6a05a3a26465c4601f19c0171a8325caa1b777ebc2b7fdcf70deba9dd"
+      }
+    },
+    {
+      "key": "dynamics/ichimoku",
+      "title": {
+        "zh": "一目均衡表",
+        "en": "Ichimoku Cloud"
+      },
+      "description": {
+        "zh": "一目均衡表",
+        "en": "Ichimoku Cloud"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "tenkan-sen",
+          "title": {
+            "zh": "Tenkan-sen",
+            "en": "Tenkan-sen"
+          }
+        },
+        {
+          "id": "kijun-sen",
+          "title": {
+            "zh": "Kijun-sen",
+            "en": "Kijun-sen"
+          }
+        },
+        {
+          "id": "chikou-span",
+          "title": {
+            "zh": "Chikou Span",
+            "en": "Chikou Span"
+          }
+        },
+        {
+          "id": "senkou-span-a",
+          "title": {
+            "zh": "Senkou Span A",
+            "en": "Senkou Span A"
+          }
+        },
+        {
+          "id": "senkou-span-b",
+          "title": {
+            "zh": "Senkou Span B",
+            "en": "Senkou Span B"
+          }
+        },
+        {
+          "id": "kumo-cloud",
+          "title": {
+            "zh": "Kumo Cloud",
+            "en": "Kumo Cloud"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/ichimoku.pine",
+        "sha256": "16524c95e6d4a4e98051e47c4da0d5c77bb8f5b8a18df3e1ce4222f4f72713c7"
+      }
+    },
+    {
+      "key": "dynamics/pfe",
+      "title": {
+        "zh": "极化分形效率",
+        "en": "PFE: Polarized Fractal Efficiency"
+      },
+      "description": {
+        "zh": "极化分形效率",
+        "en": "PFE: Polarized Fractal Efficiency"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "pfe",
+          "title": {
+            "zh": "PFE",
+            "en": "PFE"
+          }
+        },
+        {
+          "id": "upper-threshold",
+          "title": {
+            "zh": "Upper Threshold",
+            "en": "Upper Threshold"
+          }
+        },
+        {
+          "id": "lower-threshold",
+          "title": {
+            "zh": "Lower Threshold",
+            "en": "Lower Threshold"
+          }
+        },
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/pfe.pine",
+        "sha256": "dca75a0b4ca46f9481b0b665d338b20f91229c3aee30abf23407b9dbf11738d6"
+      }
+    },
+    {
+      "key": "dynamics/qstick",
+      "title": {
+        "zh": "Q 棒",
+        "en": "Qstick Indicator"
+      },
+      "description": {
+        "zh": "Q 棒:收盘减开盘的均线",
+        "en": "Qstick Indicator"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "qstick",
+          "title": {
+            "zh": "Qstick",
+            "en": "Qstick"
+          }
+        },
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        },
+        {
+          "id": "background",
+          "title": {
+            "zh": "Background",
+            "en": "Background"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/qstick.pine",
+        "sha256": "0d0b3c51cfbba8e9ca2934c0f026228746c13108d35b4727a7a83b37bb83e061"
+      }
+    },
+    {
+      "key": "dynamics/super",
+      "title": {
+        "zh": "超级趋势",
+        "en": "SuperTrend"
+      },
+      "description": {
+        "zh": "超级趋势",
+        "en": "SuperTrend"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "supertrend",
+          "title": {
+            "zh": "SuperTrend",
+            "en": "SuperTrend"
+          }
+        },
+        {
+          "id": "buy-signal",
+          "title": {
+            "zh": "Buy Signal",
+            "en": "Buy Signal"
+          }
+        },
+        {
+          "id": "sell-signal",
+          "title": {
+            "zh": "Sell Signal",
+            "en": "Sell Signal"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/super.pine",
+        "sha256": "c599672538bba28ebba2901ee720d0d4832c336cde946b4480326d1a5b315d36"
+      }
+    },
+    {
+      "key": "dynamics/vhf",
+      "title": {
+        "zh": "纵横比",
+        "en": "VHF: Vertical Horizontal Filter"
+      },
+      "description": {
+        "zh": "纵横比:趋势方向清晰度",
+        "en": "VHF: Vertical Horizontal Filter"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "vhf",
+          "title": {
+            "zh": "VHF",
+            "en": "VHF"
+          }
+        },
+        {
+          "id": "trend-threshold",
+          "title": {
+            "zh": "Trend Threshold",
+            "en": "Trend Threshold"
+          }
+        },
+        {
+          "id": "range-threshold",
+          "title": {
+            "zh": "Range Threshold",
+            "en": "Range Threshold"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/vhf.pine",
+        "sha256": "8730504048e06d564f3eb204750a4d179b8b56191933bff877628705f607040e"
+      }
+    },
+    {
+      "key": "dynamics/vortex",
+      "title": {
+        "zh": "涡旋指标",
+        "en": "Vortex Indicator"
+      },
+      "description": {
+        "zh": "涡旋指标",
+        "en": "Vortex Indicator"
+      },
+      "family": "trend",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "vi",
+          "title": {
+            "zh": "VI+",
+            "en": "VI+"
+          }
+        },
+        {
+          "id": "vi-2",
+          "title": {
+            "zh": "VI-",
+            "en": "VI-"
+          }
+        },
+        {
+          "id": "reference",
+          "title": {
+            "zh": "Reference",
+            "en": "Reference"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/vortex.pine",
+        "sha256": "ca5e5525f370ea3e000866ba1b61a550e0b59f75d195c0dfebad1d9cab5937eb"
+      }
+    },
+    {
+      "key": "dynamics/ttm",
+      "title": {
+        "zh": "TTM 趋势",
+        "en": "TTM Trend"
+      },
+      "description": {
+        "zh": "TTM 趋势",
+        "en": "TTM Trend"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "ttm-trend",
+          "title": {
+            "zh": "TTM Trend",
+            "en": "TTM Trend"
+          }
+        },
+        {
+          "id": "upper-strength",
+          "title": {
+            "zh": "Upper Strength",
+            "en": "Upper Strength"
+          }
+        },
+        {
+          "id": "lower-strength",
+          "title": {
+            "zh": "Lower Strength",
+            "en": "Lower Strength"
+          }
+        },
+        {
+          "id": "strength-band",
+          "title": {
+            "zh": "Strength Band",
+            "en": "Strength Band"
+          }
+        },
+        {
+          "id": "up",
+          "title": {
+            "zh": "Up",
+            "en": "Up"
+          }
+        },
+        {
+          "id": "down",
+          "title": {
+            "zh": "Down",
+            "en": "Down"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./dynamics/ttm.pine",
+        "sha256": "92c7df689e3413add149523de23ccc8428253e985159a1c5363301a40d1da6e4"
+      }
+    },
+    {
+      "key": "filters/alaguerre",
+      "title": {
+        "zh": "自适应拉盖尔滤波器",
+        "en": "Ehlers Adaptive Laguerre Filter (ALAGUERRE)"
+      },
+      "description": {
+        "zh": "自适应拉盖尔滤波器",
+        "en": "Ehlers Adaptive Laguerre Filter (ALAGUERRE)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "alaguerre",
+          "title": {
+            "zh": "ALaguerre",
+            "en": "ALaguerre"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./filters/alaguerre.pine",
+        "sha256": "733813d38cf4d60833ebd1527941d216095ed1e0edaf642cfb4a41f8544aa253"
+      }
+    },
+    {
+      "key": "filters/bilateral",
+      "title": {
+        "zh": "双边滤波",
+        "en": "Bilateral Filter (BILATERAL)"
+      },
+      "description": {
+        "zh": "双边滤波",
+        "en": "Bilateral Filter (BILATERAL)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "bilateral",
+          "title": {
+            "zh": "Bilateral",
+            "en": "Bilateral"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./filters/bilateral.pine",
+        "sha256": "8f6131809204a580d86802242a7118b96a68e8be8c84b3c9d68daf5e5c4477cb"
+      }
+    },
+    {
+      "key": "filters/butter2",
+      "title": {
+        "zh": "二极点巴特沃斯滤波",
+        "en": "Ehlers 2-Pole Butterworth Filter (BUTTER2)"
+      },
+      "description": {
+        "zh": "二极点巴特沃斯滤波",
+        "en": "Ehlers 2-Pole Butterworth Filter (BUTTER2)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "butterworth-2-pole",
+          "title": {
+            "zh": "Butterworth 2-Pole",
+            "en": "Butterworth 2-Pole"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./filters/butter2.pine",
+        "sha256": "66850c7ace7939c1f8b30c15de2222f62e507afb245eac9bb2ed2b4719524f08"
+      }
+    },
+    {
+      "key": "filters/gauss",
+      "title": {
+        "zh": "高斯滤波",
+        "en": "Gaussian Filter (GAUSS)"
+      },
+      "description": {
+        "zh": "高斯滤波",
+        "en": "Gaussian Filter (GAUSS)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "gaussian",
+          "title": {
+            "zh": "Gaussian",
+            "en": "Gaussian"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./filters/gauss.pine",
+        "sha256": "a22c11b38473411dbe8981f2236d99bd76cdbbe792be6fbe1b199c280712fe00"
+      }
+    },
+    {
+      "key": "filters/kalman",
+      "title": {
+        "zh": "卡尔曼滤波",
+        "en": "Kalman Filter (KALMAN)"
+      },
+      "description": {
+        "zh": "卡尔曼滤波",
+        "en": "Kalman Filter (KALMAN)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "kf",
+          "title": {
+            "zh": "KF",
+            "en": "KF"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./filters/kalman.pine",
+        "sha256": "34286de48c41fbf8c39a2c3774df57bcf23d73d275bfd5a8dbfb23b4ace5378f"
+      }
+    },
+    {
+      "key": "filters/oneeuro",
+      "title": {
+        "zh": "一欧元滤波",
+        "en": "One Euro Filter (ONEEURO)"
+      },
+      "description": {
+        "zh": "一欧元滤波:低延迟平滑",
+        "en": "One Euro Filter (ONEEURO)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "oneeuro",
+          "title": {
+            "zh": "OneEuro",
+            "en": "OneEuro"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./filters/oneeuro.pine",
+        "sha256": "4fefea90337142bb1a8c8397eb5b141e8f21765a72d3956ff55a31fdce54c8f9"
+      }
+    },
+    {
+      "key": "filters/sgf",
+      "title": {
+        "zh": "Savitzky-Golay 滤波",
+        "en": "Savitzky-Golay Filter (SGF)"
+      },
+      "description": {
+        "zh": "Savitzky-Golay 滤波",
+        "en": "Savitzky-Golay Filter (SGF)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "sgf",
+          "title": {
+            "zh": "SGF",
+            "en": "SGF"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./filters/sgf.pine",
+        "sha256": "c82e896653cb0d169463c1597ab74ded8867cd88c99f2252ce5c0b158140f069"
+      }
+    },
+    {
+      "key": "filters/wiener",
+      "title": {
+        "zh": "维纳滤波",
+        "en": "Wiener Filter (WIENER)"
+      },
+      "description": {
+        "zh": "维纳滤波",
+        "en": "Wiener Filter (WIENER)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "wiener",
+          "title": {
+            "zh": "Wiener",
+            "en": "Wiener"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./filters/wiener.pine",
+        "sha256": "bf7e205b70a537dd4f158f11c6ce123c41e40ce9ad7015398ea6629034d1d21b"
+      }
+    },
+    {
+      "key": "forecasts/afirma",
+      "title": {
+        "zh": "自适应 FIR 移动平均预测",
+        "en": "Autoregressive FIR Moving Average (AFIRMA)"
+      },
+      "description": {
+        "zh": "自适应 FIR 移动平均预测",
+        "en": "Autoregressive FIR Moving Average (AFIRMA)"
+      },
+      "family": "statistics",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "afirma",
+          "title": {
+            "zh": "AFIRMA",
+            "en": "AFIRMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./forecasts/afirma.pine",
+        "sha256": "e444b72a71f96acd68155256903a0b738e3c6f82c8187618151d5b46fdcb3cff"
+      }
+    },
+    {
+      "key": "forecasts/mlp",
+      "title": {
+        "zh": "多层感知机预测",
+        "en": "Multilayer Perceptron Predictor"
+      },
+      "description": {
+        "zh": "多层感知机预测",
+        "en": "Multilayer Perceptron Predictor"
+      },
+      "family": "statistics",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "historical-prediction",
+          "title": {
+            "zh": "Historical Prediction",
+            "en": "Historical Prediction"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./forecasts/mlp.pine",
+        "sha256": "e83f78b81282171f95ec6523773fb1c53bc3ce9e589aace2316a9040247aa835"
+      }
+    },
+    {
+      "key": "momentum/asi",
+      "title": {
+        "zh": "累积摆动指标",
+        "en": "Accumulation Swing Index (ASI)"
+      },
+      "description": {
+        "zh": "累积摆动指标",
+        "en": "Accumulation Swing Index (ASI)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        },
+        {
+          "id": "asi",
+          "title": {
+            "zh": "ASI",
+            "en": "ASI"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/asi.pine",
+        "sha256": "74f23144e5d49e754b5dc0728853bdf4ab81cfaa8729f4e66f0a66780cb65f70"
+      }
+    },
+    {
+      "key": "momentum/bias",
+      "title": {
+        "zh": "乖离率",
+        "en": "Bias (BIAS)"
+      },
+      "description": {
+        "zh": "乖离率",
+        "en": "Bias (BIAS)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "bias",
+          "title": {
+            "zh": "BIAS",
+            "en": "BIAS"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/bias.pine",
+        "sha256": "6f61d57b0b347cee77daf3b180e21b2e0255ccca06fff568615844e5e8210186"
+      }
+    },
+    {
+      "key": "momentum/bop",
+      "title": {
+        "zh": "均势指标",
+        "en": "Balance of Power (BOP)"
+      },
+      "description": {
+        "zh": "均势指标",
+        "en": "Balance of Power (BOP)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "bop",
+          "title": {
+            "zh": "BOP",
+            "en": "BOP"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/bop.pine",
+        "sha256": "156b69cac14eba6cd2158ef46f920932dfd910a92aca8eec89dc447f9d308333"
+      }
+    },
+    {
+      "key": "momentum/cci",
+      "title": {
+        "zh": "顺势指标",
+        "en": "Commodity Channel Index (CCI)"
+      },
+      "description": {
+        "zh": "顺势指标",
+        "en": "Commodity Channel Index (CCI)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "cci",
+          "title": {
+            "zh": "CCI",
+            "en": "CCI"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/cci.pine",
+        "sha256": "0e3b94bb5a6f38740a1e8176398a5d0562cde11556403ee2623d5c1fdb394309"
+      }
+    },
+    {
+      "key": "momentum/cmo",
+      "title": {
+        "zh": "钱德动量摆动",
+        "en": "Chande Momentum Oscillator (CMO)"
+      },
+      "description": {
+        "zh": "钱德动量摆动",
+        "en": "Chande Momentum Oscillator (CMO)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "cmo",
+          "title": {
+            "zh": "CMO",
+            "en": "CMO"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/cmo.pine",
+        "sha256": "b018d74394ae5bef17e475e0fa718b3673762127aad603267117365c0f24db54"
+      }
+    },
+    {
+      "key": "momentum/macd",
+      "title": {
+        "zh": "指数平滑异同移动平均",
+        "en": "Moving Average Convergence Divergence (MACD)"
+      },
+      "description": {
+        "zh": "指数平滑异同移动平均",
+        "en": "Moving Average Convergence Divergence (MACD)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        },
+        {
+          "id": "histogram",
+          "title": {
+            "zh": "Histogram",
+            "en": "Histogram"
+          }
+        },
+        {
+          "id": "macd",
+          "title": {
+            "zh": "MACD",
+            "en": "MACD"
+          }
+        },
+        {
+          "id": "signal",
+          "title": {
+            "zh": "Signal",
+            "en": "Signal"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/macd.pine",
+        "sha256": "2630a4bccde7b4e603f166d3c5eb4c819171441e0ec41fc3c1c75a5c3fa7bdd2"
+      }
+    },
+    {
+      "key": "momentum/mom",
+      "title": {
+        "zh": "动量",
+        "en": "Momentum (MOM)"
+      },
+      "description": {
+        "zh": "动量",
+        "en": "Momentum (MOM)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "mom",
+          "title": {
+            "zh": "MOM",
+            "en": "MOM"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/mom.pine",
+        "sha256": "c9e2b7e3954cf55a43f888b0ff1dec28f2e028d162a632c8f1add44550ad820b"
+      }
+    },
+    {
+      "key": "momentum/pmo",
+      "title": {
+        "zh": "价格动量摆动",
+        "en": "Price Momentum Oscillator (PMO)"
+      },
+      "description": {
+        "zh": "价格动量摆动",
+        "en": "Price Momentum Oscillator (PMO)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "pmo",
+          "title": {
+            "zh": "PMO",
+            "en": "PMO"
+          }
+        },
+        {
+          "id": "signal",
+          "title": {
+            "zh": "Signal",
+            "en": "Signal"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/pmo.pine",
+        "sha256": "8f4d540f05605d82f1967cf48ee1d0a3288c1cacb2f470ffc4f9ddb1cf216161"
+      }
+    },
+    {
+      "key": "momentum/ppo",
+      "title": {
+        "zh": "百分比价格摆动",
+        "en": "Percentage Price Oscillator (PPO)"
+      },
+      "description": {
+        "zh": "百分比价格摆动",
+        "en": "Percentage Price Oscillator (PPO)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "ppo",
+          "title": {
+            "zh": "PPO",
+            "en": "PPO"
+          }
+        },
+        {
+          "id": "signal",
+          "title": {
+            "zh": "Signal",
+            "en": "Signal"
+          }
+        },
+        {
+          "id": "histogram",
+          "title": {
+            "zh": "Histogram",
+            "en": "Histogram"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/ppo.pine",
+        "sha256": "20946d399c10e432cfabeea5270e931eae3eba23991a585f460211de52375994"
+      }
+    },
+    {
+      "key": "momentum/roc",
+      "title": {
+        "zh": "变动率",
+        "en": "Rate of Change (ROC)"
+      },
+      "description": {
+        "zh": "变动率",
+        "en": "Rate of Change (ROC)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "roc",
+          "title": {
+            "zh": "ROC",
+            "en": "ROC"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/roc.pine",
+        "sha256": "7839ef3a41b5d4afbfad9e923a7088cbdf1b8b2a43f2eccbf2e1f7813c9926e7"
+      }
+    },
+    {
+      "key": "momentum/rocr",
+      "title": {
+        "zh": "变动率比率",
+        "en": "Rate of Change Ratio (ROCR)"
+      },
+      "description": {
+        "zh": "变动率比率",
+        "en": "Rate of Change Ratio (ROCR)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "rocr",
+          "title": {
+            "zh": "ROCR",
+            "en": "ROCR"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/rocr.pine",
+        "sha256": "080585366dce93c7114d3cc16825d831cc2e9019da24abe841644e60f43c3748"
+      }
+    },
+    {
+      "key": "momentum/rsi",
+      "title": {
+        "zh": "相对强弱指标",
+        "en": "Relative Strength Index (RSI)"
+      },
+      "description": {
+        "zh": "相对强弱指标",
+        "en": "Relative Strength Index (RSI)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "rsi",
+          "title": {
+            "zh": "RSI",
+            "en": "RSI"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/rsi.pine",
+        "sha256": "f0c2eab2f6571f1ebbc00a1ca46cb2a0a66153ecf4faeb5b307fea26f390fa58"
+      }
+    },
+    {
+      "key": "momentum/rsx",
+      "title": {
+        "zh": "Jurik 平滑 RSI",
+        "en": "Relative Strength Xtra (RSX)"
+      },
+      "description": {
+        "zh": "Jurik 平滑 RSI",
+        "en": "Relative Strength Xtra (RSX)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "rsx",
+          "title": {
+            "zh": "RSX",
+            "en": "RSX"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/rsx.pine",
+        "sha256": "2ed84c77447dbff5a0e7db7f538e45115a5610f208721a442df678aa591938d9"
+      }
+    },
+    {
+      "key": "momentum/tsi",
+      "title": {
+        "zh": "真实强弱指数",
+        "en": "True Strength Index (TSI)"
+      },
+      "description": {
+        "zh": "真实强弱指数",
+        "en": "True Strength Index (TSI)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "tsi",
+          "title": {
+            "zh": "TSI",
+            "en": "TSI"
+          }
+        },
+        {
+          "id": "signal-line",
+          "title": {
+            "zh": "Signal Line",
+            "en": "Signal Line"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./momentum/tsi.pine",
+        "sha256": "05ba666d9a7b4c2a3570d4c4c8c83da6578a2147f6112ea0c6ad005e408db50f"
+      }
+    },
+    {
+      "key": "oscillators/ao",
+      "title": {
+        "zh": "动量震荡指标",
+        "en": "Awesome Oscillator (AO)"
+      },
+      "description": {
+        "zh": "动量震荡指标",
+        "en": "Awesome Oscillator (AO)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "ao",
+          "title": {
+            "zh": "AO",
+            "en": "AO"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/ao.pine",
+        "sha256": "5484d6e42c909665022f44f053330d6065c8fa813b69eeb326b76cca1ea51a9d"
+      }
+    },
+    {
+      "key": "oscillators/ac",
+      "title": {
+        "zh": "加速震荡指标",
+        "en": "Accelerator Oscillator (AC)"
+      },
+      "description": {
+        "zh": "加速震荡指标",
+        "en": "Accelerator Oscillator (AC)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "ac",
+          "title": {
+            "zh": "AC",
+            "en": "AC"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/ac.pine",
+        "sha256": "6894eb8e55579b665242c9e76ebf4d7e4768e8cf24f52c0ec52abcc6a56521ae"
+      }
+    },
+    {
+      "key": "oscillators/coppock",
+      "title": {
+        "zh": "估波曲线",
+        "en": "Coppock Curve (COPPOCK)"
+      },
+      "description": {
+        "zh": "估波曲线",
+        "en": "Coppock Curve (COPPOCK)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "coppock",
+          "title": {
+            "zh": "Coppock",
+            "en": "Coppock"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/coppock.pine",
+        "sha256": "460ad265d509b117e046922eed8d962d2874c5685dc3db3382c1e79af7c4ab69"
+      }
+    },
+    {
+      "key": "oscillators/cti",
+      "title": {
+        "zh": "相关性趋势指标",
+        "en": "Correlation Trend Indicator (CTI)"
+      },
+      "description": {
+        "zh": "相关性趋势指标",
+        "en": "Correlation Trend Indicator (CTI)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "cti",
+          "title": {
+            "zh": "CTI",
+            "en": "CTI"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        },
+        {
+          "id": "upper",
+          "title": {
+            "zh": "Upper",
+            "en": "Upper"
+          }
+        },
+        {
+          "id": "lower",
+          "title": {
+            "zh": "Lower",
+            "en": "Lower"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/cti.pine",
+        "sha256": "ff9b0b3ad6dd89baf8ab7c5c0c0380a0734b4a8e7b4864e735b14edb1f558e40"
+      }
+    },
+    {
+      "key": "oscillators/dpo",
+      "title": {
+        "zh": "去趋势价格摆动",
+        "en": "Detrended Price Oscillator (DPO)"
+      },
+      "description": {
+        "zh": "去趋势价格摆动",
+        "en": "Detrended Price Oscillator (DPO)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "dpo",
+          "title": {
+            "zh": "DPO",
+            "en": "DPO"
+          }
+        },
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/dpo.pine",
+        "sha256": "5857672c1be080972d9776e908ca74395460b446093fb50e6816f492610b3720"
+      }
+    },
+    {
+      "key": "oscillators/fisher",
+      "title": {
+        "zh": "费雪变换",
+        "en": "Fisher Transform"
+      },
+      "description": {
+        "zh": "费雪变换",
+        "en": "Fisher Transform"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "fisher",
+          "title": {
+            "zh": "Fisher",
+            "en": "Fisher"
+          }
+        },
+        {
+          "id": "signal",
+          "title": {
+            "zh": "Signal",
+            "en": "Signal"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        },
+        {
+          "id": "overbought",
+          "title": {
+            "zh": "Overbought",
+            "en": "Overbought"
+          }
+        },
+        {
+          "id": "oversold",
+          "title": {
+            "zh": "Oversold",
+            "en": "Oversold"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/fisher.pine",
+        "sha256": "94bd71dd49f2b6431e07f80a6831271e89c0d0f2b8ee656fa7a5c03d30876d62"
+      }
+    },
+    {
+      "key": "oscillators/kdj",
+      "title": {
+        "zh": "随机 KDJ",
+        "en": "KDJ"
+      },
+      "description": {
+        "zh": "随机 KDJ",
+        "en": "KDJ"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "k",
+          "title": {
+            "zh": "K",
+            "en": "K"
+          }
+        },
+        {
+          "id": "d",
+          "title": {
+            "zh": "D",
+            "en": "D"
+          }
+        },
+        {
+          "id": "j",
+          "title": {
+            "zh": "J",
+            "en": "J"
+          }
+        },
+        {
+          "id": "overbought-k",
+          "title": {
+            "zh": "Overbought K",
+            "en": "Overbought K"
+          }
+        },
+        {
+          "id": "overbought-d",
+          "title": {
+            "zh": "Overbought D",
+            "en": "Overbought D"
+          }
+        },
+        {
+          "id": "midline",
+          "title": {
+            "zh": "Midline",
+            "en": "Midline"
+          }
+        },
+        {
+          "id": "oversold-d",
+          "title": {
+            "zh": "Oversold D",
+            "en": "Oversold D"
+          }
+        },
+        {
+          "id": "oversold-k",
+          "title": {
+            "zh": "Oversold K",
+            "en": "Oversold K"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/kdj.pine",
+        "sha256": "117fc3236b781c805786736a9df196eea556b8982cfadd0b9668d490a4107f0f"
+      }
+    },
+    {
+      "key": "oscillators/kst",
+      "title": {
+        "zh": "确然指标",
+        "en": "KST Oscillator (KST)"
+      },
+      "description": {
+        "zh": "确然指标",
+        "en": "KST Oscillator (KST)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "kst",
+          "title": {
+            "zh": "KST",
+            "en": "KST"
+          }
+        },
+        {
+          "id": "signal",
+          "title": {
+            "zh": "Signal",
+            "en": "Signal"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/kst.pine",
+        "sha256": "6e28eba39b52acb2162c44f73327c7d644f6e1bb626ef2806d86692677e290cd"
+      }
+    },
+    {
+      "key": "oscillators/qqe",
+      "title": {
+        "zh": "定量定性估计",
+        "en": "Quantitative Qualitative Estimation (QQE)"
+      },
+      "description": {
+        "zh": "定量定性估计",
+        "en": "Quantitative Qualitative Estimation (QQE)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "qqe",
+          "title": {
+            "zh": "QQE",
+            "en": "QQE"
+          }
+        },
+        {
+          "id": "trailing",
+          "title": {
+            "zh": "Trailing",
+            "en": "Trailing"
+          }
+        },
+        {
+          "id": "midline",
+          "title": {
+            "zh": "Midline",
+            "en": "Midline"
+          }
+        },
+        {
+          "id": "overbought",
+          "title": {
+            "zh": "Overbought",
+            "en": "Overbought"
+          }
+        },
+        {
+          "id": "oversold",
+          "title": {
+            "zh": "Oversold",
+            "en": "Oversold"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/qqe.pine",
+        "sha256": "620282bc2084527258fb5b2a12da9b13f3d218e15d9188e234d9ccfa8641ac92"
+      }
+    },
+    {
+      "key": "oscillators/squeeze",
+      "title": {
+        "zh": "挤压动量",
+        "en": "Squeeze Momentum (SQUEEZE)"
+      },
+      "description": {
+        "zh": "挤压动量",
+        "en": "Squeeze Momentum (SQUEEZE)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "momentum",
+          "title": {
+            "zh": "Momentum",
+            "en": "Momentum"
+          }
+        },
+        {
+          "id": "squeeze-on",
+          "title": {
+            "zh": "Squeeze On",
+            "en": "Squeeze On"
+          }
+        },
+        {
+          "id": "squeeze-off",
+          "title": {
+            "zh": "Squeeze Off",
+            "en": "Squeeze Off"
+          }
+        },
+        {
+          "id": "zero",
+          "title": {
+            "zh": "Zero",
+            "en": "Zero"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/squeeze.pine",
+        "sha256": "bde2c8c97f3cf9de64e7c42ed0d83e9a17952b8eacaa4633223a0ed39c6e01b1"
+      }
+    },
+    {
+      "key": "oscillators/stc",
+      "title": {
+        "zh": "沙夫趋势周期",
+        "en": "Schaff Trend Cycle (STC)"
+      },
+      "description": {
+        "zh": "沙夫趋势周期",
+        "en": "Schaff Trend Cycle (STC)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "stc",
+          "title": {
+            "zh": "STC",
+            "en": "STC"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/stc.pine",
+        "sha256": "2e99c6a94bb17b67a99b18366f1293239d73ad5e46a8cfe8bdd170d81276325e"
+      }
+    },
+    {
+      "key": "oscillators/stoch",
+      "title": {
+        "zh": "随机指标",
+        "en": "Stochastic Oscillator (STOCH)"
+      },
+      "description": {
+        "zh": "随机指标",
+        "en": "Stochastic Oscillator (STOCH)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "stochastic-k",
+          "title": {
+            "zh": "Stochastic %K",
+            "en": "Stochastic %K"
+          }
+        },
+        {
+          "id": "stochastic-d",
+          "title": {
+            "zh": "Stochastic %D",
+            "en": "Stochastic %D"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/stoch.pine",
+        "sha256": "b55e6f0d57b9cdec6ef0f3374eef1d63eded68f04c015531c75ed99252695b1b"
+      }
+    },
+    {
+      "key": "oscillators/stochrsi",
+      "title": {
+        "zh": "随机 RSI",
+        "en": "Stochastic RSI (STOCHRSI)"
+      },
+      "description": {
+        "zh": "随机 RSI",
+        "en": "Stochastic RSI (STOCHRSI)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "stochrsi-k",
+          "title": {
+            "zh": "StochRSI %K",
+            "en": "StochRSI %K"
+          }
+        },
+        {
+          "id": "stochrsi-d",
+          "title": {
+            "zh": "StochRSI %D",
+            "en": "StochRSI %D"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/stochrsi.pine",
+        "sha256": "e5dcb2dd842fa4b6ee0739f2d74bb3e95a3d6d32b9159dd6681dcc00ae9d1e46"
+      }
+    },
+    {
+      "key": "oscillators/trix",
+      "title": {
+        "zh": "三重指数平滑",
+        "en": "TRIX"
+      },
+      "description": {
+        "zh": "三重指数平滑",
+        "en": "TRIX"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "trix",
+          "title": {
+            "zh": "TRIX",
+            "en": "TRIX"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/trix.pine",
+        "sha256": "c3329f87aa3668ae29f5adeecf8aac473a07cf17d1526e8855ffbbc7e1dbdc51"
+      }
+    },
+    {
+      "key": "oscillators/ultosc",
+      "title": {
+        "zh": "终极振荡指标",
+        "en": "Ultimate Oscillator (ULTOSC)"
+      },
+      "description": {
+        "zh": "终极振荡指标",
+        "en": "Ultimate Oscillator (ULTOSC)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "ultimate-oscillator",
+          "title": {
+            "zh": "Ultimate Oscillator",
+            "en": "Ultimate Oscillator"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/ultosc.pine",
+        "sha256": "7e41a7db86e6dd98f2bb47b579e6724f12ef4993a6c8902d348e8cd553c53130"
+      }
+    },
+    {
+      "key": "oscillators/willr",
+      "title": {
+        "zh": "威廉 %R",
+        "en": "Williams %R (WILLR)"
+      },
+      "description": {
+        "zh": "威廉 %R",
+        "en": "Williams %R (WILLR)"
+      },
+      "family": "momentum",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "williams-r",
+          "title": {
+            "zh": "Williams %R",
+            "en": "Williams %R"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./oscillators/willr.pine",
+        "sha256": "8e710364f3a53d4967ec98933082994d9f532c096337133d253ba3b1440ad839"
+      }
+    },
+    {
+      "key": "reversals/fractals",
+      "title": {
+        "zh": "威廉分形",
+        "en": "Williams Fractals"
+      },
+      "description": {
+        "zh": "威廉分形",
+        "en": "Williams Fractals"
+      },
+      "family": "other",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "up-fractal",
+          "title": {
+            "zh": "Up Fractal",
+            "en": "Up Fractal"
+          }
+        },
+        {
+          "id": "down-fractal",
+          "title": {
+            "zh": "Down Fractal",
+            "en": "Down Fractal"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./reversals/fractals.pine",
+        "sha256": "8a6f48d38accb76a77f094563d87c4b256cc64b1ca74701e7d20947a65c2caac"
+      }
+    },
+    {
+      "key": "reversals/psar",
+      "title": {
+        "zh": "抛物线 SAR",
+        "en": "Parabolic SAR"
+      },
+      "description": {
+        "zh": "抛物线 SAR",
+        "en": "Parabolic SAR"
+      },
+      "family": "other",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "psar-above",
+          "title": {
+            "zh": "PSAR Above",
+            "en": "PSAR Above"
+          }
+        },
+        {
+          "id": "psar-below",
+          "title": {
+            "zh": "PSAR Below",
+            "en": "PSAR Below"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./reversals/psar.pine",
+        "sha256": "3f4a5107e87491e6628e3a12bc2ebabe30903499a8a18945c09f49da4c7ed952"
+      }
+    },
+    {
+      "key": "reversals/swings",
+      "title": {
+        "zh": "摆动高低点",
+        "en": "Swing High/Low Detection"
+      },
+      "description": {
+        "zh": "摆动高低点",
+        "en": "Swing High/Low Detection"
+      },
+      "family": "other",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "swing-high",
+          "title": {
+            "zh": "Swing High",
+            "en": "Swing High"
+          }
+        },
+        {
+          "id": "swing-low",
+          "title": {
+            "zh": "Swing Low",
+            "en": "Swing Low"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./reversals/swings.pine",
+        "sha256": "d89cd5770ec72c5271fedd2deaf2a4a200b716a077b18c4f91ee26265038d4b6"
+      }
+    },
+    {
+      "key": "reversals/ttmscalper",
+      "title": {
+        "zh": "TTM 三棒枢轴剥头皮",
+        "en": "TTM Scalper Alert"
+      },
+      "description": {
+        "zh": "TTM 三棒枢轴剥头皮",
+        "en": "TTM Scalper Alert"
+      },
+      "family": "other",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "pivot-high",
+          "title": {
+            "zh": "Pivot High",
+            "en": "Pivot High"
+          }
+        },
+        {
+          "id": "pivot-low",
+          "title": {
+            "zh": "Pivot Low",
+            "en": "Pivot Low"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./reversals/ttmscalper.pine",
+        "sha256": "4baba52234124abf7237adc71d307aedbc1b92859314905242ba2901a1f15ee3"
+      }
+    },
+    {
+      "key": "statistics/zscore",
+      "title": {
+        "zh": "标准分",
+        "en": "Z-Score (ZSCORE)"
+      },
+      "description": {
+        "zh": "标准分",
+        "en": "Z-Score (ZSCORE)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "z-score",
+          "title": {
+            "zh": "Z-Score",
+            "en": "Z-Score"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./statistics/zscore.pine",
+        "sha256": "8a2fff6f818723dab3daed0d8b3d148d12024eb8dfe031c019b015098f9872c3"
+      }
+    },
+    {
+      "key": "statistics/stddev",
+      "title": {
+        "zh": "滚动标准差",
+        "en": "Standard Deviation (STDDEV)"
+      },
+      "description": {
+        "zh": "滚动标准差",
+        "en": "Standard Deviation (STDDEV)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "stddev",
+          "title": {
+            "zh": "StdDev",
+            "en": "StdDev"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./statistics/stddev.pine",
+        "sha256": "cad416ee234041d87a6d62e3d79e032b44bd792918d504029361227509b17f8e"
+      }
+    },
+    {
+      "key": "statistics/variance",
+      "title": {
+        "zh": "滚动方差",
+        "en": "Variance, Dispersion or Spread (VARIANCE)"
+      },
+      "description": {
+        "zh": "滚动方差",
+        "en": "Variance, Dispersion or Spread (VARIANCE)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "var",
+          "title": {
+            "zh": "Var",
+            "en": "Var"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./statistics/variance.pine",
+        "sha256": "1fbf8d5db00135d9520da31a653a310aac583bb891cb7782051b6fec6d86623c"
+      }
+    },
+    {
+      "key": "statistics/linreg",
+      "title": {
+        "zh": "线性回归线",
+        "en": "Linear Regression (LINREG)"
+      },
+      "description": {
+        "zh": "线性回归线",
+        "en": "Linear Regression (LINREG)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "linreg",
+          "title": {
+            "zh": "LinReg",
+            "en": "LinReg"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./statistics/linreg.pine",
+        "sha256": "0582c7a2fe378adf88701f5d80d1ce52e2bc88ce198fb6296f8496154589102b"
+      }
+    },
+    {
+      "key": "statistics/hurst",
+      "title": {
+        "zh": "赫斯特指数",
+        "en": "Hurst Exponent (HURST)"
+      },
+      "description": {
+        "zh": "赫斯特指数",
+        "en": "Hurst Exponent (HURST)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "hurst-exponent",
+          "title": {
+            "zh": "Hurst Exponent",
+            "en": "Hurst Exponent"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./statistics/hurst.pine",
+        "sha256": "55b4c9701ba2777574c00c4dc774b62e8fdf0a255eefd8e6be2caccfc944a161"
+      }
+    },
+    {
+      "key": "statistics/skew",
+      "title": {
+        "zh": "滚动偏度",
+        "en": "Skewness (SKEW)"
+      },
+      "description": {
+        "zh": "滚动偏度",
+        "en": "Skewness (SKEW)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "skewness",
+          "title": {
+            "zh": "Skewness",
+            "en": "Skewness"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./statistics/skew.pine",
+        "sha256": "99fd2b191447cccbb84324548e19b2f64e0ca93a4472be555befa1ecb50f8057"
+      }
+    },
+    {
+      "key": "statistics/kurtosis",
+      "title": {
+        "zh": "滚动峰度",
+        "en": "Kurtosis, tailedness (KURTOSIS)"
+      },
+      "description": {
+        "zh": "滚动峰度",
+        "en": "Kurtosis, tailedness (KURTOSIS)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "kurtosis",
+          "title": {
+            "zh": "Kurtosis",
+            "en": "Kurtosis"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./statistics/kurtosis.pine",
+        "sha256": "fabc6dc92323635bb6ac3dc430f3e4b99f293d3b80f0f91e24e08dad87a671b5"
+      }
+    },
+    {
+      "key": "statistics/cummean",
+      "title": {
+        "zh": "累积均值",
+        "en": "Cumulative Mean (CUMMEAN)"
+      },
+      "description": {
+        "zh": "累积均值",
+        "en": "Cumulative Mean (CUMMEAN)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "cummean",
+          "title": {
+            "zh": "CumMean",
+            "en": "CumMean"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./statistics/cummean.pine",
+        "sha256": "4c32a66051790f023dfd1af8779656fd89b03af99af88bb22daee720a4b587f2"
+      }
+    },
+    {
+      "key": "trends-fir/alma",
+      "title": {
+        "zh": "阿诺德均线",
+        "en": "Arnaud Legoux Moving Average (ALMA)"
+      },
+      "description": {
+        "zh": "阿诺德均线",
+        "en": "Arnaud Legoux Moving Average (ALMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "alma",
+          "title": {
+            "zh": "ALMA",
+            "en": "ALMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/alma.pine",
+        "sha256": "7ad01b91fdf114131a027b6d8320f1602d39bb170829dc92adf84f4fce436b6e"
+      }
+    },
+    {
+      "key": "trends-fir/hma",
+      "title": {
+        "zh": "赫尔均线",
+        "en": "Hull Moving Average (HMA)"
+      },
+      "description": {
+        "zh": "赫尔均线",
+        "en": "Hull Moving Average (HMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "hma",
+          "title": {
+            "zh": "HMA",
+            "en": "HMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/hma.pine",
+        "sha256": "905c8b528d31240c5467eccc13c7e03f3a24f507aa64ed67311c61a2fa756361"
+      }
+    },
+    {
+      "key": "trends-fir/lsma",
+      "title": {
+        "zh": "最小二乘均线",
+        "en": "Least Squares Moving Average (LSMA)"
+      },
+      "description": {
+        "zh": "最小二乘均线",
+        "en": "Least Squares Moving Average (LSMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "lsma",
+          "title": {
+            "zh": "LSMA",
+            "en": "LSMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/lsma.pine",
+        "sha256": "a7e6a218611e70fe250a8ae324383995e127ca625d6d5f26f442a2196ccd1927"
+      }
+    },
+    {
+      "key": "trends-fir/trima",
+      "title": {
+        "zh": "三角均线",
+        "en": "Triangular Moving Average (TRIMA)"
+      },
+      "description": {
+        "zh": "三角均线",
+        "en": "Triangular Moving Average (TRIMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "trima",
+          "title": {
+            "zh": "TRIMA",
+            "en": "TRIMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/trima.pine",
+        "sha256": "c39db2e09e511533dc6ce708f920f40f41c7fa86f160c79b96afa7b42e109302"
+      }
+    },
+    {
+      "key": "trends-fir/swma",
+      "title": {
+        "zh": "对称加权均线",
+        "en": "SWMA: Symmetric Weighted Moving Average"
+      },
+      "description": {
+        "zh": "对称加权均线",
+        "en": "SWMA: Symmetric Weighted Moving Average"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "swma",
+          "title": {
+            "zh": "SWMA",
+            "en": "SWMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/swma.pine",
+        "sha256": "7e8dedd258e4a6066b8abf115c24640ee17a31df0af8b9d65142c05f334bfa29"
+      }
+    },
+    {
+      "key": "trends-fir/fwma",
+      "title": {
+        "zh": "斐波那契加权均线",
+        "en": "Fibonacci Weighted Moving Average (FWMA)"
+      },
+      "description": {
+        "zh": "斐波那契加权均线",
+        "en": "Fibonacci Weighted Moving Average (FWMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "fwma",
+          "title": {
+            "zh": "FWMA",
+            "en": "FWMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/fwma.pine",
+        "sha256": "7c0c35ccd948fc8112cd28398f38636380005c0acc0603b2941a157334b816b4"
+      }
+    },
+    {
+      "key": "trends-fir/gwma",
+      "title": {
+        "zh": "高斯加权均线",
+        "en": "Gaussian-Weighted Moving Average (GWMA)"
+      },
+      "description": {
+        "zh": "高斯加权均线",
+        "en": "Gaussian-Weighted Moving Average (GWMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "gwma",
+          "title": {
+            "zh": "GWMA",
+            "en": "GWMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/gwma.pine",
+        "sha256": "02bd2f626d9ab178f8758c97d8a7c9a103a863e6d1fd6e9fe14990c6263e740d"
+      }
+    },
+    {
+      "key": "trends-fir/hamma",
+      "title": {
+        "zh": "汉宁均线",
+        "en": "Hamming Moving Average (HAMMA)"
+      },
+      "description": {
+        "zh": "汉宁均线",
+        "en": "Hamming Moving Average (HAMMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "hamma",
+          "title": {
+            "zh": "HAMMA",
+            "en": "HAMMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/hamma.pine",
+        "sha256": "b4de5d12e4a8f11e70464cd207b61464b75df6b0ad91f07e5bda868f74d3d460"
+      }
+    },
+    {
+      "key": "trends-fir/hanma",
+      "title": {
+        "zh": "汉明均线",
+        "en": "Hanning Moving Average (HANMA)"
+      },
+      "description": {
+        "zh": "汉明均线",
+        "en": "Hanning Moving Average (HANMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "hanma",
+          "title": {
+            "zh": "HANMA",
+            "en": "HANMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/hanma.pine",
+        "sha256": "f5555b6ba32ab6942fe0961d4eb81100ac1cd40f85fb5e807ff752a0d556343a"
+      }
+    },
+    {
+      "key": "trends-fir/kaiser",
+      "title": {
+        "zh": "凯泽均线",
+        "en": "Kaiser Window Moving Average (KAISER)"
+      },
+      "description": {
+        "zh": "凯泽均线",
+        "en": "Kaiser Window Moving Average (KAISER)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "kaiser",
+          "title": {
+            "zh": "KAISER",
+            "en": "KAISER"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/kaiser.pine",
+        "sha256": "819aa875fb8dd0f1bda8039a5d1267b084cf7ca5e5ac78a14bb2522ea45d0c1c"
+      }
+    },
+    {
+      "key": "trends-fir/lanczos",
+      "title": {
+        "zh": "兰佐斯均线",
+        "en": "Lanczos (Sinc) Window Moving Average (LANCZOS)"
+      },
+      "description": {
+        "zh": "兰佐斯均线",
+        "en": "Lanczos (Sinc) Window Moving Average (LANCZOS)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "lanczos",
+          "title": {
+            "zh": "LANCZOS",
+            "en": "LANCZOS"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/lanczos.pine",
+        "sha256": "8cb98a70bcfcffe36c63cb15c19e339f574451ee38ea69e2384c10605d8ad091"
+      }
+    },
+    {
+      "key": "trends-fir/tukey_w",
+      "title": {
+        "zh": "Tukey 窗均线",
+        "en": "TUKEY_W: Tukey (Tapered Cosine) Window MA"
+      },
+      "description": {
+        "zh": "Tukey 窗均线",
+        "en": "TUKEY_W: Tukey (Tapered Cosine) Window MA"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "tukey-w",
+          "title": {
+            "zh": "TUKEY_W",
+            "en": "TUKEY_W"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-fir/tukey_w.pine",
+        "sha256": "791a919bd055cab0de9d818b9c97cbb32b7044d834c0f9b4f76d852c10224167"
+      }
+    },
+    {
+      "key": "trends-iir/ema",
+      "title": {
+        "zh": "指数均线",
+        "en": "Exponential Moving Average (EMA)"
+      },
+      "description": {
+        "zh": "指数均线",
+        "en": "Exponential Moving Average (EMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "ema",
+          "title": {
+            "zh": "EMA",
+            "en": "EMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/ema.pine",
+        "sha256": "42efc4b28552b373d18e304adc7d79a6de1438445c906a43421691d9b044ec33"
+      }
+    },
+    {
+      "key": "trends-iir/dema",
+      "title": {
+        "zh": "双指数均线",
+        "en": "Double Exponential Moving Average (DEMA)"
+      },
+      "description": {
+        "zh": "双指数均线",
+        "en": "Double Exponential Moving Average (DEMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "dema",
+          "title": {
+            "zh": "DEMA",
+            "en": "DEMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/dema.pine",
+        "sha256": "d533968feb98244d61fe7e80e225505af6c650bd6beca43ef0252f31c9b92315"
+      }
+    },
+    {
+      "key": "trends-iir/tema",
+      "title": {
+        "zh": "三指数均线",
+        "en": "Triple Exponential Moving Average (TEMA)"
+      },
+      "description": {
+        "zh": "三指数均线",
+        "en": "Triple Exponential Moving Average (TEMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "tema",
+          "title": {
+            "zh": "TEMA",
+            "en": "TEMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/tema.pine",
+        "sha256": "79eb64bd68e544bd5cd317513dbc3216fedcee886405d64da5bf787658cc3bed"
+      }
+    },
+    {
+      "key": "trends-iir/zlema",
+      "title": {
+        "zh": "零延迟指数均线",
+        "en": "Zero-Lag EMA (ZLEMA)"
+      },
+      "description": {
+        "zh": "零延迟指数均线",
+        "en": "Zero-Lag EMA (ZLEMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "zlema",
+          "title": {
+            "zh": "ZLEMA",
+            "en": "ZLEMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/zlema.pine",
+        "sha256": "8a388ffa08b49e252bd505075bb76155b21fe54fd16fe6b72f560dec136ac6f6"
+      }
+    },
+    {
+      "key": "trends-iir/kama",
+      "title": {
+        "zh": "考夫曼自适应均线",
+        "en": "Kaufman's Adaptive Moving Average (KAMA)"
+      },
+      "description": {
+        "zh": "考夫曼自适应均线",
+        "en": "Kaufman's Adaptive Moving Average (KAMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "kama",
+          "title": {
+            "zh": "KAMA",
+            "en": "KAMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/kama.pine",
+        "sha256": "48af44b29f5ce1b28f1aeffcbb5e72c47fbcbbd853112e8594cfc5004260c425"
+      }
+    },
+    {
+      "key": "trends-iir/vidya",
+      "title": {
+        "zh": "可变指数动态均线",
+        "en": "Variable Index Dynamic Average (VIDYA)"
+      },
+      "description": {
+        "zh": "可变指数动态均线",
+        "en": "Variable Index Dynamic Average (VIDYA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "vidya",
+          "title": {
+            "zh": "VIDYA",
+            "en": "VIDYA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/vidya.pine",
+        "sha256": "57078a61819e2827e502354449639255256c71cee75cd47a87e672d3a2e29063"
+      }
+    },
+    {
+      "key": "trends-iir/frama",
+      "title": {
+        "zh": "分形自适应均线",
+        "en": "Fractal Adaptive Moving Average (FRAMA)"
+      },
+      "description": {
+        "zh": "分形自适应均线",
+        "en": "Fractal Adaptive Moving Average (FRAMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "frama",
+          "title": {
+            "zh": "FRAMA",
+            "en": "FRAMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/frama.pine",
+        "sha256": "8af84d493bfb82316e03aec1ec240835f531f42591c791207edc368ae7ff5fe0"
+      }
+    },
+    {
+      "key": "trends-iir/jma",
+      "title": {
+        "zh": "Jurik 均线",
+        "en": "Jurik Moving Average (JMA)"
+      },
+      "description": {
+        "zh": "Jurik 均线",
+        "en": "Jurik Moving Average (JMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "jma",
+          "title": {
+            "zh": "JMA",
+            "en": "JMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/jma.pine",
+        "sha256": "18613a9df1608c14cee2343569f6b9b7735c575bd53f7d107d703aaadbf830be"
+      }
+    },
+    {
+      "key": "trends-iir/t3",
+      "title": {
+        "zh": "T3 均线",
+        "en": "Tillson T3 Moving Average (T3)"
+      },
+      "description": {
+        "zh": "T3 均线",
+        "en": "Tillson T3 Moving Average (T3)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "t3",
+          "title": {
+            "zh": "T3",
+            "en": "T3"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/t3.pine",
+        "sha256": "fd59e74a2cf678428a5231517cc0d6c19ba4b141e60a1d1b9a7eb691db7d00ac"
+      }
+    },
+    {
+      "key": "trends-iir/mama",
+      "title": {
+        "zh": "MESA 自适应均线",
+        "en": "MESA Adaptive Moving Average (MAMA)"
+      },
+      "description": {
+        "zh": "MESA 自适应均线",
+        "en": "MESA Adaptive Moving Average (MAMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "mama",
+          "title": {
+            "zh": "MAMA",
+            "en": "MAMA"
+          }
+        },
+        {
+          "id": "fama",
+          "title": {
+            "zh": "FAMA",
+            "en": "FAMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/mama.pine",
+        "sha256": "4fefebcd8e40539a791fa9db7be7fe9efd1ddd08e0ef6508e44b32adbeea12d1"
+      }
+    },
+    {
+      "key": "trends-iir/vama",
+      "title": {
+        "zh": "波动率调整均线",
+        "en": "Volatility Adjusted Moving Average (VAMA)"
+      },
+      "description": {
+        "zh": "波动率调整均线",
+        "en": "Volatility Adjusted Moving Average (VAMA)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "vama",
+          "title": {
+            "zh": "VAMA",
+            "en": "VAMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/vama.pine",
+        "sha256": "5d43f1eb989d8aab78671c68602eb92b35601ead093ce9140abd3d6829b48d7e"
+      }
+    },
+    {
+      "key": "trends-iir/coral",
+      "title": {
+        "zh": "珊瑚趋势",
+        "en": "Coral Filter (CORAL)"
+      },
+      "description": {
+        "zh": "珊瑚趋势",
+        "en": "Coral Filter (CORAL)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "coral",
+          "title": {
+            "zh": "CORAL",
+            "en": "CORAL"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/coral.pine",
+        "sha256": "facc13949247ee09020a084cd13a8d6f4b2be2d9bcad69b0df37d72f55be77d4"
+      }
+    },
+    {
+      "key": "trends-iir/decycler",
+      "title": {
+        "zh": "去周期滤波",
+        "en": "Ehlers Decycler (DECYCLER)"
+      },
+      "description": {
+        "zh": "去周期滤波",
+        "en": "Ehlers Decycler (DECYCLER)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "decycler",
+          "title": {
+            "zh": "DECYCLER",
+            "en": "DECYCLER"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/decycler.pine",
+        "sha256": "362a5cbebddfa4d26db84ff773760f5ede22754bd6af48fc278825c0d02914a9"
+      }
+    },
+    {
+      "key": "trends-iir/holt",
+      "title": {
+        "zh": "霍尔特线性趋势",
+        "en": "Holt Exponential Moving Average (HOLT)"
+      },
+      "description": {
+        "zh": "霍尔特线性趋势",
+        "en": "Holt Exponential Moving Average (HOLT)"
+      },
+      "family": "trend",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "holt",
+          "title": {
+            "zh": "HOLT",
+            "en": "HOLT"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./trends-iir/holt.pine",
+        "sha256": "433e0dddfc2e605257b8ae9336722ba5785b72d4624917093fb9514b3814512e"
+      }
+    },
+    {
+      "key": "volatility/atr",
+      "title": {
+        "zh": "平均真实波幅",
+        "en": "Average True Range (ATR)"
+      },
+      "description": {
+        "zh": "平均真实波幅",
+        "en": "Average True Range (ATR)"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "atr",
+          "title": {
+            "zh": "ATR",
+            "en": "ATR"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volatility/atr.pine",
+        "sha256": "42aa474a7ee7862fa3e0208bd394a0d79cc6d6ed7425f303a03f5b8acba3963d"
+      }
+    },
+    {
+      "key": "volatility/natr",
+      "title": {
+        "zh": "归一化 ATR",
+        "en": "Normalized Average True Range"
+      },
+      "description": {
+        "zh": "归一化 ATR",
+        "en": "Normalized Average True Range"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "natr",
+          "title": {
+            "zh": "NATR",
+            "en": "NATR"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volatility/natr.pine",
+        "sha256": "d10f08b63fdc1ff8e29fa64576aafca466ffa5a335f869854e8794abd9695d0b"
+      }
+    },
+    {
+      "key": "volatility/atrp",
+      "title": {
+        "zh": "ATR 百分比",
+        "en": "Average True Range Percent (ATRP)"
+      },
+      "description": {
+        "zh": "ATR 百分比",
+        "en": "Average True Range Percent (ATRP)"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "atrp",
+          "title": {
+            "zh": "ATRP",
+            "en": "ATRP"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volatility/atrp.pine",
+        "sha256": "4decbca17799109a958f319a4100d1f2d14b44995a1faf8df2a162383656d31a"
+      }
+    },
+    {
+      "key": "volatility/bbw",
+      "title": {
+        "zh": "布林带宽度",
+        "en": "Bollinger Band Width (BBW)"
+      },
+      "description": {
+        "zh": "布林带宽度",
+        "en": "Bollinger Band Width (BBW)"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "bbw",
+          "title": {
+            "zh": "BBW",
+            "en": "BBW"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volatility/bbw.pine",
+        "sha256": "7df9542f2ca7e8b6a3b684b36793a087867f939831d0747a18127f4d9435bba3"
+      }
+    },
+    {
+      "key": "volatility/hv",
+      "title": {
+        "zh": "历史波动率",
+        "en": "Historical Volatility (HV)"
+      },
+      "description": {
+        "zh": "历史波动率",
+        "en": "Historical Volatility (HV)"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "hv",
+          "title": {
+            "zh": "HV",
+            "en": "HV"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volatility/hv.pine",
+        "sha256": "e5e33795dadd53d477b9798db1e380ddf990524c8b60983bf21753ad84893da6"
+      }
+    },
+    {
+      "key": "volatility/rvi",
+      "title": {
+        "zh": "相对波动率",
+        "en": "Relative Volatility Index (RVI)"
+      },
+      "description": {
+        "zh": "相对波动率",
+        "en": "Relative Volatility Index (RVI)"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "rvi",
+          "title": {
+            "zh": "RVI",
+            "en": "RVI"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volatility/rvi.pine",
+        "sha256": "233784b9adb2181dc55aafb4582179e74e0503862686d7759d20d61163b56667"
+      }
+    },
+    {
+      "key": "volatility/vr",
+      "title": {
+        "zh": "波动率比率",
+        "en": "Volatility Ratio (VR)"
+      },
+      "description": {
+        "zh": "波动率比率",
+        "en": "Volatility Ratio (VR)"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "vr",
+          "title": {
+            "zh": "VR",
+            "en": "VR"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volatility/vr.pine",
+        "sha256": "5b788e715a95e1866c793d05a20cecd0fc4f1796602bbfcb3bf2eed70c731310"
+      }
+    },
+    {
+      "key": "volatility/ui",
+      "title": {
+        "zh": "Ulcer 指数",
+        "en": "Ulcer Index (UI)"
+      },
+      "description": {
+        "zh": "Ulcer 指数",
+        "en": "Ulcer Index (UI)"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "ui",
+          "title": {
+            "zh": "UI",
+            "en": "UI"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volatility/ui.pine",
+        "sha256": "5f6ce6bc84814deedbe3aa7160bca3fd90af924ed09c16db0135b371dbab6ce1"
+      }
+    },
+    {
+      "key": "volatility/massi",
+      "title": {
+        "zh": "质量指数",
+        "en": "Mass Index (MASSI)"
+      },
+      "description": {
+        "zh": "质量指数",
+        "en": "Mass Index (MASSI)"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "massi",
+          "title": {
+            "zh": "MASSI",
+            "en": "MASSI"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volatility/massi.pine",
+        "sha256": "1123ed964ed88001499e1cad2373d02437f9db3c2de0fa302c23791bf86af1ea"
+      }
+    },
+    {
+      "key": "volatility/etherm",
+      "title": {
+        "zh": "Ehlers 热力学",
+        "en": "Elder's Thermometer"
+      },
+      "description": {
+        "zh": "Ehlers 热力学",
+        "en": "Elder's Thermometer"
+      },
+      "family": "volatility",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "thermometer",
+          "title": {
+            "zh": "Thermometer",
+            "en": "Thermometer"
+          }
+        },
+        {
+          "id": "signal",
+          "title": {
+            "zh": "Signal",
+            "en": "Signal"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volatility/etherm.pine",
+        "sha256": "10380e9cfd3c95156a92a9455011af32ef6b49eac68ba8f44be8e32e1d85ea32"
+      }
+    },
+    {
+      "key": "volume/obv",
+      "title": {
+        "zh": "能量潮",
+        "en": "On Balance Volume (OBV)"
+      },
+      "description": {
+        "zh": "能量潮",
+        "en": "On Balance Volume (OBV)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "obv",
+          "title": {
+            "zh": "OBV",
+            "en": "OBV"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/obv.pine",
+        "sha256": "3757b938711b361f54eeb242220e25bd3766717b27448bdc126e5c5343e01757"
+      }
+    },
+    {
+      "key": "volume/mfi",
+      "title": {
+        "zh": "资金流量指标",
+        "en": "Money Flow Index (MFI)"
+      },
+      "description": {
+        "zh": "资金流量指标",
+        "en": "Money Flow Index (MFI)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "mfi",
+          "title": {
+            "zh": "MFI",
+            "en": "MFI"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/mfi.pine",
+        "sha256": "b6ddca12a0962391031fc2348509dbca480166faa0a9a0413541a6bc5dae5587"
+      }
+    },
+    {
+      "key": "volume/cmf",
+      "title": {
+        "zh": "蔡金资金流",
+        "en": "Chaikin Money Flow (CMF)"
+      },
+      "description": {
+        "zh": "蔡金资金流",
+        "en": "Chaikin Money Flow (CMF)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "cmf",
+          "title": {
+            "zh": "CMF",
+            "en": "CMF"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/cmf.pine",
+        "sha256": "3c16f50d29f6760b9e3201d3a70b552513e017bc1cd54b98fccef765afffd529"
+      }
+    },
+    {
+      "key": "volume/adl",
+      "title": {
+        "zh": "累积 / 派发线",
+        "en": "Accumulation/Distribution Line (ADL)"
+      },
+      "description": {
+        "zh": "累积 / 派发线",
+        "en": "Accumulation/Distribution Line (ADL)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "adl",
+          "title": {
+            "zh": "ADL",
+            "en": "ADL"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/adl.pine",
+        "sha256": "d52c14be2f77f15871c5f560e88141de7db2132c509362c6b14d62db2c31d79f"
+      }
+    },
+    {
+      "key": "volume/adosc",
+      "title": {
+        "zh": "蔡金摆动",
+        "en": "Chaikin A/D Oscillator (ADOSC)"
+      },
+      "description": {
+        "zh": "蔡金摆动",
+        "en": "Chaikin A/D Oscillator (ADOSC)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "adosc",
+          "title": {
+            "zh": "ADOSC",
+            "en": "ADOSC"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/adosc.pine",
+        "sha256": "ea49134ab8247dd49ab30c04a8fcd56a256ba9349cdb0e257c28480a33f12743"
+      }
+    },
+    {
+      "key": "volume/efi",
+      "title": {
+        "zh": "长者力量指数",
+        "en": "Elder's Force Index (EFI)"
+      },
+      "description": {
+        "zh": "长者力量指数",
+        "en": "Elder's Force Index (EFI)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "efi",
+          "title": {
+            "zh": "EFI",
+            "en": "EFI"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/efi.pine",
+        "sha256": "3df7dc60c91d8cc3307cb02ae4449cc97d7698caf4d7b4f844f7e79b7e4b2c98"
+      }
+    },
+    {
+      "key": "volume/eom",
+      "title": {
+        "zh": "简易波动指标",
+        "en": "Ease of Movement (EOM)"
+      },
+      "description": {
+        "zh": "简易波动指标",
+        "en": "Ease of Movement (EOM)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "eom",
+          "title": {
+            "zh": "EOM",
+            "en": "EOM"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/eom.pine",
+        "sha256": "5acf510741a5d8842decc9e2100734649830bb8513d9c5442d6809927fcc69bd"
+      }
+    },
+    {
+      "key": "volume/kvo",
+      "title": {
+        "zh": "克林格量价摆动",
+        "en": "Klinger Volume Oscillator (KVO)"
+      },
+      "description": {
+        "zh": "克林格量价摆动",
+        "en": "Klinger Volume Oscillator (KVO)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "kvo",
+          "title": {
+            "zh": "KVO",
+            "en": "KVO"
+          }
+        },
+        {
+          "id": "signal",
+          "title": {
+            "zh": "Signal",
+            "en": "Signal"
+          }
+        },
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        },
+        {
+          "id": "histogram",
+          "title": {
+            "zh": "Histogram",
+            "en": "Histogram"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/kvo.pine",
+        "sha256": "ac901f4947fa7f0b6a2ad052ca77b529c94296ce7efe7114ba8816e88084d8c9"
+      }
+    },
+    {
+      "key": "volume/pvo",
+      "title": {
+        "zh": "百分比成交量摆动",
+        "en": "Percentage Volume Oscillator (PVO)"
+      },
+      "description": {
+        "zh": "百分比成交量摆动",
+        "en": "Percentage Volume Oscillator (PVO)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "pvo",
+          "title": {
+            "zh": "PVO",
+            "en": "PVO"
+          }
+        },
+        {
+          "id": "signal",
+          "title": {
+            "zh": "Signal",
+            "en": "Signal"
+          }
+        },
+        {
+          "id": "histogram",
+          "title": {
+            "zh": "Histogram",
+            "en": "Histogram"
+          }
+        },
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/pvo.pine",
+        "sha256": "f1bc0ed9d3d9923933f2f1f190b369695bd394cc3643956df5ec7f2352e60bec"
+      }
+    },
+    {
+      "key": "volume/pvt",
+      "title": {
+        "zh": "价量趋势",
+        "en": "Price Volume Trend (PVT)"
+      },
+      "description": {
+        "zh": "价量趋势",
+        "en": "Price Volume Trend (PVT)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "pvt",
+          "title": {
+            "zh": "PVT",
+            "en": "PVT"
+          }
+        },
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        },
+        {
+          "id": "pvt-signal",
+          "title": {
+            "zh": "PVT Signal",
+            "en": "PVT Signal"
+          }
+        },
+        {
+          "id": "bgcolor-0",
+          "title": {
+            "zh": "bgcolor#0",
+            "en": "bgcolor#0"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/pvt.pine",
+        "sha256": "558418108686dfaaf242376ba352c3879b6597f7ac448ca76fe9ca635a2baf53"
+      }
+    },
+    {
+      "key": "volume/vwap",
+      "title": {
+        "zh": "成交量加权均价",
+        "en": "Volume Weighted Average Price (VWAP)"
+      },
+      "description": {
+        "zh": "成交量加权均价",
+        "en": "Volume Weighted Average Price (VWAP)"
+      },
+      "family": "volume",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "vwap",
+          "title": {
+            "zh": "VWAP",
+            "en": "VWAP"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/vwap.pine",
+        "sha256": "e2d456d0113ad489d0c373e90095fdaf818411ef6c12ec4a23b13f87a17ce97d"
+      }
+    },
+    {
+      "key": "volume/vwma",
+      "title": {
+        "zh": "成交量加权均线",
+        "en": "Volume Weighted Moving Average (VWMA)"
+      },
+      "description": {
+        "zh": "成交量加权均线",
+        "en": "Volume Weighted Moving Average (VWMA)"
+      },
+      "family": "volume",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "vwma",
+          "title": {
+            "zh": "VWMA",
+            "en": "VWMA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/vwma.pine",
+        "sha256": "efbec9ca2d25a1ffa7b9f4d51cdbb9b896c5c8c087dd74324f573eb6fa295a87"
+      }
+    },
+    {
+      "key": "volume/va",
+      "title": {
+        "zh": "成交量累积",
+        "en": "Volume Accumulation (VA)"
+      },
+      "description": {
+        "zh": "成交量累积",
+        "en": "Volume Accumulation (VA)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "va",
+          "title": {
+            "zh": "VA",
+            "en": "VA"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/va.pine",
+        "sha256": "a3843cf31e977b4a1ee1c99e929852023445bad0ed54c859120b1415d458c220"
+      }
+    },
+    {
+      "key": "volume/wad",
+      "title": {
+        "zh": "威廉累积 / 派发",
+        "en": "Williams Accumulation/Distribution (WAD)"
+      },
+      "description": {
+        "zh": "威廉累积 / 派发",
+        "en": "Williams Accumulation/Distribution (WAD)"
+      },
+      "family": "volume",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "wad",
+          "title": {
+            "zh": "WAD",
+            "en": "WAD"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./volume/wad.pine",
+        "sha256": "0b8d3182504e0e02b73692fe53f0e4f2ce5f17adf19fe02e54a0618c4a77d6b8"
+      }
+    },
+    {
+      "key": "numerics/change",
+      "title": {
+        "zh": "价格变动",
+        "en": "Percentage Change (CHANGE)"
+      },
+      "description": {
+        "zh": "价格变动",
+        "en": "Percentage Change (CHANGE)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "change",
+          "title": {
+            "zh": "Change %",
+            "en": "Change %"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./numerics/change.pine",
+        "sha256": "443a527796174704bc5eaf38a32fb99b1c4a43216d37b8bdff983023a58e5388"
+      }
+    },
+    {
+      "key": "numerics/highest",
+      "title": {
+        "zh": "滚动最高值",
+        "en": "Highest Value (HIGHEST)"
+      },
+      "description": {
+        "zh": "滚动最高值",
+        "en": "Highest Value (HIGHEST)"
+      },
+      "family": "statistics",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "highest",
+          "title": {
+            "zh": "Highest",
+            "en": "Highest"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./numerics/highest.pine",
+        "sha256": "3fcc7f5ae24abbd9268e220c481d56c7bd6b66bf2e2e704552bcdc27a7a8c690"
+      }
+    },
+    {
+      "key": "numerics/lowest",
+      "title": {
+        "zh": "滚动最低值",
+        "en": "Lowest Value (LOWEST)"
+      },
+      "description": {
+        "zh": "滚动最低值",
+        "en": "Lowest Value (LOWEST)"
+      },
+      "family": "statistics",
+      "overlay": true,
+      "plots": [
+        {
+          "id": "lowest",
+          "title": {
+            "zh": "Lowest",
+            "en": "Lowest"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./numerics/lowest.pine",
+        "sha256": "6cd1c1f2f7484c8bf29b4ee79a896fc2c8c6652c7d5bdccdb3fbdc1404150420"
+      }
+    },
+    {
+      "key": "numerics/normalize",
+      "title": {
+        "zh": "区间归一化",
+        "en": "Min-Max Normalization (NORMALIZE)"
+      },
+      "description": {
+        "zh": "区间归一化",
+        "en": "Min-Max Normalization (NORMALIZE)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "normalized-value-0-1",
+          "title": {
+            "zh": "Normalized Value [0,1]",
+            "en": "Normalized Value [0,1]"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./numerics/normalize.pine",
+        "sha256": "c10d001fbaff4fa865223e0aaf51d3fd0de99875d1ef7bd40baaa2ae9ee0acfa"
+      }
+    },
+    {
+      "key": "numerics/standardize",
+      "title": {
+        "zh": "滚动标准化",
+        "en": "Standardization (Z-score)"
+      },
+      "description": {
+        "zh": "滚动标准化",
+        "en": "Standardization (Z-score)"
+      },
+      "family": "statistics",
+      "overlay": false,
+      "plots": [
+        {
+          "id": "z-score",
+          "title": {
+            "zh": "Z-score",
+            "en": "Z-score"
+          }
+        },
+        {
+          "id": "zero-line",
+          "title": {
+            "zh": "Zero Line",
+            "en": "Zero Line"
+          }
+        }
+      ],
+      "version": "1.0.0",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": {
+        "type": "file",
+        "url": "./numerics/standardize.pine",
+        "sha256": "fcc0ee7d2ccd0358fb67c6a1f67d6866cd6dd9566cf95a8a2bd9c2e906bf79d5"
+      }
+    }
+  ]
+}

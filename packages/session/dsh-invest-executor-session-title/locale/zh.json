@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器会话标题",
+    "description": "执行会话标题的 log-only 状态：由不可变 header 确定性派生，只在文本变化时追加 title/title 事件；header 没有 title 字段，也没有 per-session sidecar。"
+  }
+}

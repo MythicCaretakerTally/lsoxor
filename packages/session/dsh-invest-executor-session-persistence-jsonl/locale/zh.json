@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器会话 JSONL 持久化",
+    "description": "executor session 的落盘 backend：一个会话一份 append-only 的 session.vN.jsonl 加一把独占 session.lock，含 generation 选择、fsync 屏障与撕裂尾部恢复。"
+  }
+}

@@ -1,0 +1,9 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# polygon:把 Polygon 注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideVenues` 注册一份 manifest。
+# 如果这个包其实是 dataset / 纯客户端 / 有执行面的,改这里与 src/index.ts,
+# 判据见 .dsh/skills/writing-dsh-invest-provider/references/01-decide.md。
+- insert:
+    - id: dsh-invest-provider-polygon
+      name: dsh-invest-provider-polygon

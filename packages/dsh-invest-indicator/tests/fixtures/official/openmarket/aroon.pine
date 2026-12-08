@@ -1,0 +1,13 @@
+// OpenMarket → Pine v6: Aroon
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · Aroon", "OM AROON", overlay=false)
+
+len = input.int(14, "Length", minval=1)
+up = 100.0 * (len + ta.highestbars(high, len)) / len
+down = 100.0 * (len + ta.lowestbars(low, len)) / len
+plot(up, "Aroon Up", color=color.green, linewidth=1)
+plot(down, "Aroon Down", color=color.red, linewidth=1)
+hline(70, "Strong", color=color.new(color.gray, 50))
+hline(30, "Weak", color=color.new(color.gray, 50))

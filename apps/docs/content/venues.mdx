@@ -1,0 +1,104 @@
+---
+title: Venue 清单
+description: 通过 provideVenue(s) 注册的 venue、显示名与市场。
+---
+
+{/* 由 scripts/gen-reference.mjs 生成，不要手改 */}
+
+<Frame caption="提供商配置：已配置与全部 provider。">
+  ![提供商配置：已配置与全部 provider。](./_screenshots/18-venues.png)
+</Frame>
+
+所有通过 `ctx.invest.provideVenue(s)` 注册的 venue，按 id 排序。`市场` 为空表示这是一个 detail-only 源（RSS / 资料），没有行情轴。
+
+| id | 名称 | 市场 | 提供包 |
+| --- | --- | --- | --- |
+| `alpaca` | Alpaca 美股 | stock | `dsh-invest-provider-alpaca` |
+| `binance` | Binance | spot、perp | `dsh-invest-provider-binance` |
+| `binance-testnet` | Binance 测试网 | spot | `dsh-invest-provider-binance` |
+| `cboe` | Cboe 指数 | stock | `dsh-invest-provider-cboe` |
+| `ccxt.bybit` | Bybit | spot | `dsh-invest-provider-ccxt` |
+| `ccxt.coinbase` | Coinbase | spot | `dsh-invest-provider-ccxt` |
+| `ccxt.hyperliquid` | Hyperliquid | perp | `dsh-invest-provider-ccxt` |
+| `ccxt.kraken` | Kraken | spot | `dsh-invest-provider-ccxt` |
+| `ccxt.okx` | OKX | spot | `dsh-invest-provider-ccxt` |
+| `ccxt.polymarket` | Polymarket Perps | perp | `dsh-invest-provider-ccxt` |
+| `cninfo` | 巨潮资讯 | — | `dsh-invest-provider-cninfo` |
+| `coindesk` | CoinDesk | — | `dsh-invest-provider-coindesk` |
+| `coingecko` | CoinGecko | — | `dsh-invest-provider-coingecko` |
+| `eastmoney.bj.stock` | 东方财富·北交所 | stock | `dsh-invest-provider-eastmoney` |
+| `eastmoney.board` | 东财板块 | stock | `dsh-invest-provider-eastmoney` |
+| `eastmoney.hk.stock` | 东方财富·港股 | stock | `dsh-invest-provider-eastmoney` |
+| `eastmoney.index` | 东财指数 | stock | `dsh-invest-provider-eastmoney` |
+| `eastmoney.index.world` | 东财全球指数 | stock | `dsh-invest-provider-eastmoney` |
+| `eastmoney.sh.etf` | 东方财富·沪市 ETF | etf | `dsh-invest-provider-eastmoney` |
+| `eastmoney.sh.stock` | 东方财富·沪市股票 | stock | `dsh-invest-provider-eastmoney` |
+| `eastmoney.sz.etf` | 东方财富·深市 ETF | etf | `dsh-invest-provider-eastmoney` |
+| `eastmoney.sz.stock` | 东方财富·深市股票 | stock | `dsh-invest-provider-eastmoney` |
+| `eastmoney.us.stock` | 东方财富·美股 | stock | `dsh-invest-provider-eastmoney` |
+| `ecb.fx` | ECB 外汇参考汇率 | fx | `dsh-invest-provider-ecb` |
+| `finnhub` | Finnhub 美股 | stock | `dsh-invest-provider-finnhub` |
+| `finnhub.crypto` | Finnhub 加密 | spot | `dsh-invest-provider-finnhub` |
+| `finnhub.forex` | Finnhub 外汇 | fx | `dsh-invest-provider-finnhub` |
+| `fmp` | FMP 美股 | stock | `dsh-invest-provider-fmp` |
+| `fmp-1d` | FMP 美股日线 | stock | `dsh-invest-provider-fmp` |
+| `fmp.fx` | FMP 外汇 | fx | `dsh-invest-provider-fmp` |
+| `fortytwo` | 42.space | prediction | `dsh-invest-provider-fortytwo` |
+| `futu.hk` | Futu 港股 | stock | `dsh-invest-provider-futu` |
+| `futu.sh` | Futu 沪股 | stock | `dsh-invest-provider-futu` |
+| `futu.sz` | Futu 深股 | stock | `dsh-invest-provider-futu` |
+| `futu.us` | Futu 美股 | stock | `dsh-invest-provider-futu` |
+| `infoway.cn` | Infoway A 股 | stock | `dsh-invest-provider-infoway` |
+| `infoway.crypto` | Infoway 加密 | spot、perp | `dsh-invest-provider-infoway` |
+| `infoway.fx` | Infoway 外汇/贵金属 | fx | `dsh-invest-provider-infoway` |
+| `infoway.hk` | Infoway 港股 | stock | `dsh-invest-provider-infoway` |
+| `infoway.in` | Infoway 印股 | stock | `dsh-invest-provider-infoway` |
+| `infoway.jp` | Infoway 日股 | stock | `dsh-invest-provider-infoway` |
+| `infoway.kr` | Infoway 韩股 | stock | `dsh-invest-provider-infoway` |
+| `infoway.tw` | Infoway 台股 | stock | `dsh-invest-provider-infoway` |
+| `infoway.us` | Infoway 美股 | stock | `dsh-invest-provider-infoway` |
+| `jpx` | 东京证交所 | stock | `dsh-invest-provider-jpx` |
+| `kalshi` | Kalshi 预测市场 | prediction | `dsh-invest-provider-kalshi` |
+| `klineshare` | KlineShare | stock、etf | `dsh-invest-provider-klineshare` |
+| `krx` | 韩国交易所 | stock | `dsh-invest-provider-krx` |
+| `lixinger` | 理杏仁 | — | `dsh-invest-provider-lixinger` |
+| `longbridge` | 长桥港股/美股 | stock | `dsh-invest-provider-longbridge` |
+| `nse` | 印度国家证券交易所 | stock | `dsh-invest-provider-nse` |
+| `polygon` | Polygon 美股 | stock | `dsh-invest-provider-polygon` |
+| `polymarket` | Polymarket 预测市场 | prediction | `dsh-invest-provider-polymarket` |
+| `sec` | SEC EDGAR | — | `dsh-invest-provider-sec` |
+| `sina.cn` | 新浪 A 股 | stock | `dsh-invest-provider-sina` |
+| `sina.cn.etf` | 新浪 ETF | etf | `dsh-invest-provider-sina` |
+| `sina.cn.index` | 新浪指数 | stock | `dsh-invest-provider-sina` |
+| `sina.futures` | 新浪期货 | stock | `dsh-invest-provider-sina` |
+| `sse` | 上交所 ETF | etf | `dsh-invest-provider-sse` |
+| `szse` | 深交所 ETF | etf | `dsh-invest-provider-szse` |
+| `tencent` | 腾讯行情 | stock、etf | `dsh-invest-provider-tencent-finance` |
+| `tencent-1d` | 腾讯日线 | stock | `dsh-invest-provider-tencent-finance` |
+| `tencent.bj` | 北交所 | stock | `dsh-invest-provider-tencent-finance` |
+| `tencent.hk` | 港股 | stock | `dsh-invest-provider-tencent-finance` |
+| `tencent.index` | 腾讯指数 | stock | `dsh-invest-provider-tencent-finance` |
+| `tencent.index.world` | 腾讯全球指数 | stock | `dsh-invest-provider-tencent-finance` |
+| `tencent.sh` | 沪市 A 股 | stock | `dsh-invest-provider-tencent-finance` |
+| `tencent.sz` | 深市 A 股 | stock | `dsh-invest-provider-tencent-finance` |
+| `theblock` | The Block | — | `dsh-invest-provider-theblock` |
+| `tickdb` | TickDB | stock | `dsh-invest-provider-tickdb` |
+| `tiingo` | Tiingo 美股 | stock | `dsh-invest-provider-tiingo` |
+| `tiingo.fx` | Tiingo 外汇 | fx | `dsh-invest-provider-tiingo` |
+| `tushare.bj.stock` | TuShare·北交所 | stock | `dsh-invest-provider-tushare` |
+| `tushare.sh.stock` | TuShare·沪市股票 | stock | `dsh-invest-provider-tushare` |
+| `tushare.sz.stock` | TuShare·深市股票 | stock | `dsh-invest-provider-tushare` |
+| `twelvedata` | Twelve Data 美股 | stock | `dsh-invest-provider-twelvedata` |
+| `twelvedata.fx` | Twelve Data 外汇 | fx | `dsh-invest-provider-twelvedata` |
+| `twse` | 台湾证交所 | stock | `dsh-invest-provider-twse` |
+| `yahoo.cn` | Yahoo A 股 | stock | `dsh-invest-provider-yahoo` |
+| `yahoo.hk` | Yahoo 港股 | stock | `dsh-invest-provider-yahoo` |
+| `yahoo.in` | Yahoo 印度股 | stock | `dsh-invest-provider-yahoo` |
+| `yahoo.index` | Yahoo 美股指数 | stock | `dsh-invest-provider-yahoo` |
+| `yahoo.index.world` | Yahoo 全球指数 | stock | `dsh-invest-provider-yahoo` |
+| `yahoo.jp` | Yahoo 日股 | stock | `dsh-invest-provider-yahoo` |
+| `yahoo.kr` | Yahoo 韩股 | stock | `dsh-invest-provider-yahoo` |
+| `yahoo.tw` | Yahoo 台股 | stock | `dsh-invest-provider-yahoo` |
+| `yahoo.us` | Yahoo 美股 | stock | `dsh-invest-provider-yahoo` |
+
+CCXT 的长尾交易所在运行时由 `ccxtLongTailManifests()` 按上游发现结果注册，不在本表。

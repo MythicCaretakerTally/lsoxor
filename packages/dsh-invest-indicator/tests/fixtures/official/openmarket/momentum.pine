@@ -1,0 +1,9 @@
+// OpenMarket → Pine v6: Momentum
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · Momentum", "OM MOM", overlay=false)
+
+len = input.int(10, "Length", minval=1)
+plot(ta.mom(close, len), "Momentum", color=color.blue, linewidth=2)
+hline(0, "Zero", color=color.new(color.gray, 50))

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Kalshi 预测市场",
+    "description": "Kalshi 事件合约的目录、0–1 概率 K 线与买卖报价；支持公开行情、本地模拟盘与 testnet/live 交易。"
+  }
+}

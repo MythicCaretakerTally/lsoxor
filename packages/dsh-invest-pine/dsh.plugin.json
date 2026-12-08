@@ -1,0 +1,13 @@
+{
+  "id": "dsh-invest-pine",
+  "name": {
+    "zh": "Pine 指标引擎",
+    "en": "Pine indicator engines"
+  },
+  "description": {
+    "zh": "Pine Script 指标引擎（PineTS / Vela），在图表里运行 Pine 指标；需要 dsh-invest，许可为 AGPL-3.0-only；可选。",
+    "en": "Pine Script indicator engines (PineTS / Vela) that run Pine indicators on charts; requires dsh-invest; licensed AGPL-3.0-only; optional."
+  },
+  "version": "0.1.0",
+  "contributes": {}
+}

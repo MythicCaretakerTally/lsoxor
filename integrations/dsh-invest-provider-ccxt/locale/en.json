@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CCXT exchange quotes",
+    "description": "Crypto exchange quotes through CCXT, with six curated venues and long-tail discovery; public market data needs no API key, trading requires that exchange key; optional."
+  }
+}

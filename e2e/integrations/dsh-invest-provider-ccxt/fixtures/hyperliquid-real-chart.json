@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "revision": 7,
+  "symbol": "HYPERLIQUID:BTC",
+  "instrument": {"venue": "hyperliquid", "ticker": "BTC"},
+  "timeframe": "240",
+  "view": {
+    "from": 0,
+    "to": 0
+  },
+  "studies": [],
+  "drawings": [],
+  "reports": [],
+  "name": "ccxt hyperliquid real",
+  "origin": {
+    "kind": "file",
+    "importedAt": 1760000000000,
+    "appliedRevision": 0
+  }
+}

@@ -1,0 +1,78 @@
+---
+title: 页面与 tab
+description: 往投资工作台注入一级页面，或往已有的详情/首页注入一个 tab。
+---
+
+<Frame caption="投资导航：首页、图表、行情、自选、资产、策略。">
+  ![投资导航：首页、图表、行情、自选、资产、策略。](./_screenshots/15-page-tabs.png)
+</Frame>
+
+## 目标
+
+让自己的功能有一个稳定入口：要么是投资 tab 里的一个一级页面，要么是已有页面里的一个页签。不要为边缘功能再开一个右侧栏 tab。
+
+## 要改哪些文件
+
+```text
+src/client/index.ts        浏览器半 apply：ctx.inject(['invest']) → register
+src/client/page.tsx        页面组件；只依赖 props，不读全局会话
+src/client/nav.ts          标题 / 描述 / 图标（跟随语言用 thunk）
+tests/client/nav.spec.tsx  用 jsdom 断言注册、切换与清理
+```
+
+## 契约
+
+```ts
+ctx.inject(['invest'], (injected) => {
+  const invest = injected.get('invest') as InvestService | undefined;
+  if (invest === undefined || !invest.features.includes('nav')) return;
+  return invest.nav.register({
+    id: 'demo',                         // 同时是 ui.ensure 的 path
+    order: 50,
+    title: () => t('nav.title'),
+    description: () => t('nav.description'),
+    icon: (size) => createElement(Box, { size }),
+    component: ({ t, locale, sessionId, workspace }) => createElement(DemoPage, {
+      t, locale, sessionId, workspace,
+    }),
+  });
+});
+```
+
+约定：
+
+- `id` 就是路径；`shell.navigate(id)`、`ui.ensure({ path: id })`、恢复页面都用它。不要再维护第二套映射。
+- 页面只有一个宿主 tab。图、自选、策略都住在「投资」里；你的页面也一样。
+- `title` / `description` 写成 thunk 才会跟随语言。
+- `order` 只是用户没改过时的默认顺序；用户可以在自定义导航里改。
+- 会话/工作区由宿主传入 `InvestNavPageProps`；页面不要自己读 `useSession`。
+- 位置与显隐是用户偏好，存在浏览器 `localStorage`（键 `dsh-invest:nav:v1`）。
+
+其他注入面：
+
+| 面 | 用途 |
+| --- | --- |
+| `ctx.invest.watchlist.registerDetailTab` | 自选详情里的页签 |
+| `ctx.invest.instrumentDetail` | 标的详情的模板 / 插槽 / 全局实例 |
+| `dsh-invest-home.tabs` 席位 | 首页 tablist |
+| `dsh-invest-home.cards` 席位 | 发现页卡片 body |
+
+席位注册用 `ctx.slots.inject(...)`，同样返回 disposer。
+
+## 失败与重试
+
+- 服务没到（`ctx.inject` 回调还没跑）时不要抢先注册；用动态注入，不要静态 `inject(['invest'])`。
+- `features` 里没有 `nav`：记一条 warn 并少一个页面，不要让整个插件失败。
+- 重复 id：宿主会拒绝后来者；注册前先用稳定 id，不要按会话拼。
+- 页面组件抛错会被宿主的错误边界接住并给重试；不要自己吞异常。
+- 注册必须挂 disposer，HMR 后第二次激活不能抛 `already registered`。
+
+## 验证
+
+```bash
+pnpm --filter dsh-invest-provider-demo exec vitest run tests/client/nav.spec.tsx
+```
+
+预期注册返回 disposer；卸载后再注册不抛错；`nav.list()` 里只有一项。
+
+装进 profile 后刷新页面，投资 tab 的导航组里应出现你的页面；长按导航按钮可以在自定义弹窗里隐藏或排序。

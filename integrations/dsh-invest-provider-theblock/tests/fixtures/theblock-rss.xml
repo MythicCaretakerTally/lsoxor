@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:media="http://search.yahoo.com/mrss/"
+    >
+<channel>
+    <title>The Block</title>
+    <link>https://www.theblock.co</link>
+    <atom:link href="https://www.theblock.co/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://www.theblock.co/rss.xml?paged=2" rel="next" type="application/rss+xml" />
+    <description>The Block features breaking Crypto news about Bitcoin, Blockchain, Web3, and DeFi.</description>
+    <lastBuildDate>Thu, 05 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <language>en-US</language>
+    <item>
+        <title><![CDATA[Bitcoin ETF inflows hit a record as BTC tops $100,000]]></title>
+        <link>https://www.theblock.co/news/markets/2026-11-05-bitcoin-etf-inflows-record</link>
+        <guid isPermaLink="false">btc-etf-inflows-record</guid>
+        <pubDate>Thu, 05 Nov 2026 10:00:00 +0000</pubDate>
+        <description><![CDATA[<p>Spot <strong>Bitcoin</strong> ETFs drew record inflows &amp; pushed the price above $100,000, while <em>traders</em> watched funding rates and the next round of macro data closely. This sentence exists only to make the summary longer than two hundred characters so the provider has to truncate it.</p><script>window.bad = true;</script>]]></description>
+    </item>
+    <item>
+        <title>Bitcoin miners face a margin squeeze after the halving &amp; fee drop</title>
+        <link>https://www.theblock.co/news/mining/2026-11-05-bitcoin-miners-margin-squeeze</link>
+        <guid isPermaLink="false">btc-miners-margin</guid>
+        <pubDate>Thu, 05 Nov 2026 09:30:00 +0000</pubDate>
+        <description><![CDATA[Miner revenue per hash has fallen after the halving, and several operators are selling reserves to fund upgrades.]]></description>
+    </item>
+    <item>
+        <title>Ethereum developers set date for next upgrade &amp; testnet</title>
+        <link>https://www.theblock.co/news/tech/2026-11-05-ethereum-upgrade-testnet</link>
+        <guid isPermaLink="false">eth-upgrade-testnet</guid>
+        <pubDate>Thu, 05 Nov 2026 09:00:00 +0000</pubDate>
+        <description><![CDATA[<p>Ethereum&#8217;s core developers agreed on a date &hellip; with a new testnet&nbsp;deployment.</p>]]></description>
+    </item>
+    <item>
+        <title><![CDATA[Ether ETF flows turn positive as staking debate heats up]]></title>
+        <link>javascript:alert('do not link this')</link>
+        <pubDate>Wed, 04 Nov 2026 08:00:00 +0000</pubDate>
+        <description><![CDATA[<a href="https://example.com">Ether</a> funds saw their first weekly inflow in a month.]]></description>
+    </item>
+    <item>
+        <title><![CDATA[Solana’s DeFi volumes climb as SOL rallies]]></title>
+        <link>https://www.theblock.co/news/defi/2026-11-05-solana-defi-volumes</link>
+        <guid isPermaLink="false">sol-defi-volumes</guid>
+        <pubDate>Thu, 05 Nov 2026 11:30:00 +0000</pubDate>
+        <description><![CDATA[<p>Solana DEX volumes rose for a third week.</p>]]></description>
+    </item>
+    <item>
+        <title>Apple&#8217;s services revenue beats expectations</title>
+        <link>https://www.theblock.co/news/companies/2026-11-05-apple-services</link>
+        <guid isPermaLink="false">aapl-services</guid>
+        <pubDate>Thu, 05 Nov 2026 11:45:00 +0000</pubDate>
+        <description><![CDATA[<p>Apple reported growth in services.</p>]]></description>
+    </item>
+    <item>
+        <title><![CDATA[]]></title>
+        <link>https://www.theblock.co/news/empty/2026-11-05-empty-title</link>
+        <guid isPermaLink="false">empty-title</guid>
+        <pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
+    </item>
+</channel>
+</rss>

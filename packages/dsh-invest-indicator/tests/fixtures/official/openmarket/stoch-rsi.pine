@@ -1,0 +1,17 @@
+// OpenMarket → Pine v6: Stochastic RSI
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · Stoch RSI", "OM STOCHRSI", overlay=false)
+
+rsiLen = input.int(14, "RSI Length", minval=1)
+stochLen = input.int(14, "Stoch Length", minval=1)
+kSmooth = input.int(3, "K Smooth", minval=1)
+dSmooth = input.int(3, "D Smooth", minval=1)
+r = ta.rsi(close, rsiLen)
+k = ta.sma(ta.stoch(r, r, r, stochLen), kSmooth)
+d = ta.sma(k, dSmooth)
+plot(k, "K", color=color.blue, linewidth=1)
+plot(d, "D", color=color.orange, linewidth=1)
+hline(80, "Overbought", color=color.new(color.red, 60))
+hline(20, "Oversold", color=color.new(color.green, 60))

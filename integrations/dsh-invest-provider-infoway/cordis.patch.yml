@@ -1,0 +1,16 @@
+# dsh-invest-provider-infoway:把 Infoway 的全球多市场行情注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest` 注册**九个** venue:
+# `infoway.us` / `.hk` / `.cn` / `.jp` / `.in` / `.kr` / `.tw` / `.crypto` / `.fx`。
+# 每一个都是同一份 manifest 形状的三个切面:catalog(目录)、history(K 线)与
+# detail(盘口)。九份分开注册而不是塞进一个多市场 manifest,因为身份里的
+# `marketKey('stock')` 在同一个 manifest 里只能出现一次,而且各市场的上游业务路径
+# 不同(`stock` / `japan` / `india` / `korea` / `taiwan` / `crypto` / `common`)。
+#
+# 需要 API Key:manifest 声明 `requiresApiKey`,宿主按工作区解析凭据并传给
+# `history.fetch` 的 `q.credentials`;目录与盘口走官方凭据域 / 启动环境里的
+# `INFOWAY_API_KEY`(默认的 `.env` 变量名)。缺 Key 时得到一条可重试的说明,
+# 不会静默空白。
+- insert:
+    - id: dsh-invest-provider-infoway
+      name: dsh-invest-provider-infoway

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session",
+    "description": "The record layer of one executor session: an immutable header, a 1-based seq counter, the state machine folded from session/* events, and a replayable event stream. It records; it does not drive the loop."
+  }
+}

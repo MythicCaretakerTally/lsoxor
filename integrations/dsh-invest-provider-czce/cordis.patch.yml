@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-czce:把郑商所的横截面数据注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册三个 dataset:
+# `czce:futures-daily` / `czce:option-daily` / `czce:position-rank`。
+#
+# 不需要 API Key:上游是官网「数据」栏目按日发布的纯文本(编码会变,按字节嗅探)。
+- insert:
+    - id: dsh-invest-provider-czce
+      name: dsh-invest-provider-czce

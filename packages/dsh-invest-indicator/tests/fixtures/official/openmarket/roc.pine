@@ -1,0 +1,9 @@
+// OpenMarket → Pine v6: Rate of Change
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · ROC", "OM ROC", overlay=false)
+
+len = input.int(10, "Length", minval=1)
+plot(ta.roc(close, len), "ROC", color=color.purple, linewidth=2)
+hline(0, "Zero", color=color.new(color.gray, 50))

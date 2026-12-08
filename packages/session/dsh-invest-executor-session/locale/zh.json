@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器会话",
+    "description": "一个 executor session 的记录层：不可变 header、从 1 起的 seq 计数、由 session/* 事件折叠的状态机与可重放事件流；它只记录，不驱动 loop。"
+  }
+}

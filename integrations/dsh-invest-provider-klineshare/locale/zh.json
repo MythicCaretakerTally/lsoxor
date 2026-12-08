@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "KlineShare A 股 / ETF",
+    "description": "A 股与 ETF 的实时行情、分时、多周期 K 线与个股 Tick 推送；需要 KlineShare API Key；可选。"
+  }
+}

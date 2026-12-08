@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器循环",
+    "description": "由 clock tick 驱动的 turn/step 循环：先合并 bar 聚合与行情快照做 observe，再跑 Compose 自己的 action，最后逐个 pumpOne 各 Executor 的 inbox。"
+  }
+}

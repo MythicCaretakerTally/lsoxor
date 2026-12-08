@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "revision": 3,
+  "symbol": "FMP:AAPL",
+  "instrument": {"venue": "fmp", "ticker": "AAPL"},
+  "timeframe": "D",
+  "view": {
+    "from": 0,
+    "to": 0
+  },
+  "studies": [],
+  "drawings": [],
+  "reports": [],
+  "name": "fmp eod chart",
+  "origin": {
+    "kind": "user",
+    "author": "e2e",
+    "version": "1",
+    "id": "fmp-eod"
+  }
+}

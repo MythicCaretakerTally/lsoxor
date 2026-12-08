@@ -1,0 +1,7 @@
+# krx:把韩国交易所 注册进核心的微内核。
+#
+# 本包只有 host 半（没有浏览器半），只向 `ctx.invest.provideVenues` 注册一份 manifest：
+# 目录（KIND 상장법인목록，免 Key）与日线（公共数据门户，需要 DATA_GO_KR_KEY）。
+- insert:
+    - id: dsh-invest-provider-krx
+      name: dsh-invest-provider-krx

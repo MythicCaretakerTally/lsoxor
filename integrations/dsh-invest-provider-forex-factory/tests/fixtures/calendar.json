@@ -1,0 +1,114 @@
+[
+  {
+    "title": "Core Retail Sales q/q",
+    "country": "NZD",
+    "date": "2026-11-22T16:45:00-05:00",
+    "impact": "Low",
+    "forecast": "0.8%",
+    "previous": "0.7%"
+  },
+  {
+    "title": "Retail Sales q/q",
+    "country": "NZD",
+    "date": "2026-11-22T16:45:00-05:00",
+    "impact": "Low",
+    "forecast": "0.5%",
+    "previous": "-0.5%"
+  },
+  {
+    "title": "Flash Manufacturing PMI",
+    "country": "AUD",
+    "date": "2026-11-22T17:00:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "49.7"
+  },
+  {
+    "title": "Flash Services PMI",
+    "country": "AUD",
+    "date": "2026-11-22T17:00:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "47.8"
+  },
+  {
+    "title": "Bank Holiday",
+    "country": "JPY",
+    "date": "2026-11-22T19:00:00-05:00",
+    "impact": "Holiday",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "French Flash Manufacturing PMI",
+    "country": "EUR",
+    "date": "2026-11-23T03:15:00-05:00",
+    "impact": "Medium",
+    "forecast": "49.8",
+    "previous": "49.3"
+  },
+  {
+    "title": "French Flash Services PMI",
+    "country": "EUR",
+    "date": "2026-11-23T03:15:00-05:00",
+    "impact": "Medium",
+    "forecast": "47.4",
+    "previous": "48.4"
+  },
+  {
+    "title": "German Flash Manufacturing PMI",
+    "country": "EUR",
+    "date": "2026-11-23T03:30:00-05:00",
+    "impact": "Medium",
+    "forecast": "54.1",
+    "previous": "54.2"
+  },
+  {
+    "title": "German Flash Services PMI",
+    "country": "EUR",
+    "date": "2026-11-23T03:30:00-05:00",
+    "impact": "Medium",
+    "forecast": "52.4",
+    "previous": "51.7"
+  },
+  {
+    "title": "CPI m/m",
+    "country": "AUD",
+    "date": "2026-11-24T19:30:00-05:00",
+    "impact": "High",
+    "forecast": "0.4%",
+    "previous": "0.8%"
+  },
+  {
+    "title": "CPI y/y",
+    "country": "AUD",
+    "date": "2026-11-24T19:30:00-05:00",
+    "impact": "High",
+    "forecast": "4.7%",
+    "previous": "4.3%"
+  },
+  {
+    "title": "Trimmed Mean CPI m/m",
+    "country": "AUD",
+    "date": "2026-11-24T19:30:00-05:00",
+    "impact": "High",
+    "forecast": "0.3%",
+    "previous": "0.3%"
+  },
+  {
+    "title": "Core PCE Price Index m/m",
+    "country": "USD",
+    "date": "2026-11-25T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "0.3%",
+    "previous": "0.3%"
+  },
+  {
+    "title": "Prelim GDP q/q",
+    "country": "USD",
+    "date": "2026-11-25T08:30:00-05:00",
+    "impact": "High",
+    "forecast": "3.5%",
+    "previous": "3.4%"
+  }
+]

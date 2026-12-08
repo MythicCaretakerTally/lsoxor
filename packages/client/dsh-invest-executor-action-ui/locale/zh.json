@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器会话动作界面",
+    "description": "executor 会话的只读展示层：把 InboxView / ApprovalView / ReconcileView 画成动作卡、合并审批线程与对账线程，决定只经回调交给调用方。"
+  }
+}

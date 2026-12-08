@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Futu local gateway",
+    "description": "Hong Kong, US, Shanghai and Shenzhen symbol directories and intraday-to-daily candles, plus native trading on Futu simulated/real accounts through a local FutuOpenD; requires a logged-in, unlocked FutuOpenD and the matching quote entitlement; optional."
+  }
+}

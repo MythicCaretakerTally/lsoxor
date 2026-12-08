@@ -1,0 +1,23 @@
+// TradingView → Pine v6: Chandelier Exit
+// 参考: everget, https://www.tradingview.com/script/AqXxNS7j-Chandelier-Exit-everget/
+// 独立实现, 不复制原脚本
+//@version=6
+indicator("Chandelier Exit", "CE", overlay=true)
+
+length = input.int(22, "Length", minval=1)
+mult = input.float(3.0, "ATR Mult", minval=0.1, step=0.1)
+atr = ta.atr(length)
+longStop = ta.highest(high, length) - mult * atr
+shortStop = ta.lowest(low, length) + mult * atr
+var int dir = 1
+var float stop = na
+if na(stop[1])
+    stop := longStop
+    dir := 1
+else if close > stop[1]
+    dir := 1
+    stop := math.max(longStop, stop[1])
+else
+    dir := -1
+    stop := math.min(shortStop, stop[1])
+plot(stop, "Chandelier", color=dir == 1 ? color.green : color.red, linewidth=2)

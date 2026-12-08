@@ -1,0 +1,81 @@
+---
+title: 数据源
+description: 启用行情源、填凭据、设置代理，以及读不到数据时的排查顺序。
+---
+
+<Frame caption="图表页右上角设置 → 提供商配置：选择 provider 并填写 API Key。">
+  ![图表页右上角设置 → 提供商配置：选择 provider 并填写 API Key。](./_screenshots/02-data-sources.png)
+</Frame>
+
+## 先分清两类源
+
+| 类型 | 怎么来 | 要不要配 |
+| --- | --- | --- |
+| 插件源 | 装了 `dsh-invest-provider-*` 就自动可用 | 公开源不用配；要 Key 的在「提供商配置」里填 |
+| Key 派生的源 | 从交易所连接自动生成 | 去「交易账户」连交易所（图表页右上角设置 → 交易账户） |
+
+插件源装了就注册，没有单独的开关。关掉一个源的正确做法是在插件页关掉对应 provider 组件，或卸载它。
+
+## 配凭据
+
+打开 `图表页右上角设置 → 提供商配置`。只列已配置的 provider，未配置的用选择器搜。
+
+- 值写入 DSH 官方凭据域（默认 `~/.dsh/.credentials.yaml`，权限 `0600`），接口永远不返回它。
+- 读取顺序是：工作区 `.env` → 启动环境变量 → 全局凭据域。保存永远只写全局凭据域。
+- 界面上只看得到「已配置 / 未配置」和掩码；看不到明文。
+
+需要 Key 的源：
+
+| 源 | 申请入口 | 备注 |
+| --- | --- | --- |
+| 理杏仁 | [申请 API KEY](https://www.lixinger.com/open/api/token) | 指数与个股估值、财务、公告等 15 张数据表 |
+| TuShare | [申请 API KEY](https://tushare.pro/user/token) | 行情与财务数据表，需 2000 积分 |
+| 长桥 | [申请 API KEY](https://open.longbridge.com/) | 港股与美股行情、盘口、账户与交易 |
+| Infoway | [申请 API KEY](https://docs.infoway.io/getting-started/api-key-application) | 九个市场的行情、盘口与模拟盘 |
+| FMP | [申请 API KEY](https://site.financialmodelingprep.com/developer/docs) | 美股日线、目录、简况、资讯、ETF 持仓、指数成分与涨跌榜 |
+| Finnhub | [申请 API KEY](https://finnhub.io/register) | 美股、外汇与加密行情，107 张数据表，免费档不含 K 线 |
+| Polygon | [申请 API KEY](https://polygon.io/dashboard/api-keys) | 分钟～日线，免费档 5 次/分、2 年历史 |
+| Twelve Data | [申请 API KEY](https://twelvedata.com/account/api-keys) | 分钟～日线，免费档 8 次/分 |
+| Alpaca | [申请 API KEY](https://app.alpaca.markets/signup) | 分钟～日线，免费档走 IEX、最近 15 分钟受限 |
+| Tiingo | [申请 API KEY](https://www.tiingo.com/account/api/token) | 分钟～日线，免费档 500 标的/月 |
+| [KlineShare](https://klineshare.cn) | 申请 API KEY | A 股与 ETF 的目录、K 线、报价与个股 Tick |
+| [TickDB](https://tickdb.ai) | 申请 API KEY | A 股目录、K 线、报价与 Tick |
+| J-Quants | [申请 API KEY](https://jpx.gitbook.io/j-quants-ja) | 日股日线；JPX 名录免 Key |
+| data.go.kr | [申请服务密钥](https://www.data.go.kr) | 韩股日线；KRX 名录免 Key |
+
+其余公开源不需要 Key：腾讯财经、东方财富、同花顺、Yahoo Finance、上交所、深交所、中证 / 国证、Cboe、商品期货交易所、宏观、资讯与加密数据等。Futu 不需要 Key，但要求本机 FutuOpenD 在跑。CCXT 接入的 104 家交易所公开行情同样不需要 Key，只有账户与交易才需要交易所签发的 Key。
+
+完整清单与每个源的覆盖范围见 [Venue 清单](./venues)；上游条款见 [数据源与合规](./compliance)。
+
+## 配代理
+
+`图表页右上角设置 → 代理` 只作用于宿主侧出站请求：行情、交易所探针与下单、出口 IP 探测、更新检查都走它。浏览器自身流量不受影响。
+
+只支持 `http://` 代理；SOCKS 会回退直连并告警。点「测试代理」会真的走一遍 CONNECT → TLS → HTTP，端口开着不等于代理可用。
+
+## 读不到数据时
+
+按这个顺序排查：
+
+1. **标的写法**：必须是 `VENUE:TICKER`，例如 `BINANCE:BTCUSDT`、`TENCENT:600519`。裸 ticker 只在市场唯一时才能解析。
+2. **源有没有注册**：`图表页右上角设置 → 提供商配置` 里能看到它；插件页里对应组件是开着的。
+3. **凭据**：需要 Key 的源显示「未配置」就先填；填过仍失败时确认工作区 `.env` 里没有一条过期值覆盖它。
+4. **代理**：关掉全局代理再试一次。
+5. **上游**：`/dsh-invest/health` 与图表卡片会给出最近一次失败；限流会过一会儿恢复，`not-covered` 表示这个源确实没有这个标的。
+
+图表状态的四种结论：
+
+| 状态 | 含义 | 下一步 |
+| --- | --- | --- |
+| `就绪` | 最近一次读取成功 | 无 |
+| `加载中` | 请求还没回来 | 等；重复失败看卡片详情 |
+| `暂时没有数据` | 上游、代理或闭市导致这一段窗口为空 | 页面会自己退避重试；持续失败再换源 |
+| `找不到 {symbol}` | venue 或 ticker 不认识 | 换写法，或换一个已安装的源 |
+
+## 数据落在哪
+
+工作区里的投资数据都在 `<workspace>/.dsh/invest/`：设置、策略、图表、自选、回测结果与客户端诊断 `client.log`。
+
+跨工作区共用的在 `~/.dsh/invest/`：全机设置、账户、全局自选、行情湖 `lake/`、派生缓存 `cache/` 与诊断日志 `logs/`。行情湖只有全机一份，不随工作区切换。
+
+备份和迁移就是拷这两个目录；交易所密钥在 DSH 官方凭据域，不在工作区里。

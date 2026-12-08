@@ -1,0 +1,6 @@
+# finnhub:把 Finnhub 注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半)：一份 venue(目录 / K 线 / 报价 / 详情)与四个 dataset。
+- insert:
+    - id: dsh-invest-provider-finnhub
+      name: dsh-invest-provider-finnhub

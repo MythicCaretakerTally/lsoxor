@@ -1,0 +1,20 @@
+{
+  "id": "dsh-invest-asset",
+  "name": {
+    "zh": "资产",
+    "en": "Assets"
+  },
+  "description": {
+    "zh": "资产页：账户与策略组合的持仓、敞口、盈亏与对账；需要 dsh-invest；可选。",
+    "en": "Assets page: positions, exposure, P&L and reconciliation for account and strategy portfolios; requires dsh-invest; optional."
+  },
+  "version": "0.1.0",
+  "contributes": {
+    "windows": [
+      "asset:overview"
+    ],
+    "commands": [
+      "/assets"
+    ]
+  }
+}

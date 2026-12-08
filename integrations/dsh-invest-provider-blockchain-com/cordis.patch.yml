@@ -1,0 +1,12 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-blockchain-com:把 Blockchain.com 的链上数据注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册两个 dataset:
+#   - `blockchain-com:stats`  链上统计快照(价格 / 哈希率 / 交易数 / 总供应 / 难度 / 内存池)
+#   - `blockchain-com:chart`  五个图表的按日序列(参数 chart / timespan / limit)
+#
+# 不需要 API Key:两条端点都是 Blockchain.com 的公开接口。上游走 Cloudflare,
+# 没有公开配额承诺;本包把轮询下限声明为 stats 5 分钟、chart 1 小时(见 README 的「限流」)。
+- insert:
+    - id: dsh-invest-provider-blockchain-com
+      name: dsh-invest-provider-blockchain-com

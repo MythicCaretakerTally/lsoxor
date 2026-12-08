@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session API",
+    "description": "The read surface of executor sessions: folds the header and event log into an ExecutorSessionView and projects it into the three /dsh-invest/executor-sessions HTTP routes plus a seq-ordered SSE delta stream."
+  }
+}

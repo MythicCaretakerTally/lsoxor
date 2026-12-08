@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor core",
+    "description": "The composition root of an executor session: it aggregates every Executor's action catalog and per-owner inbox, routes submissions by target, and keeps each execution on pumpOne plus one append sink."
+  }
+}

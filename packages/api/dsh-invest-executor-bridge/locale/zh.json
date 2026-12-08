@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器会话桥",
+    "description": "agent tool / human UI 与 ComposeExecutor 之间唯一的外部适配层：列出 compose 聚合的 actions、提交带 target 的 action、读取各 owner inbox 的只读聚合快照。"
+  }
+}

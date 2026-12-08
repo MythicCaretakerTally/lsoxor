@@ -1,0 +1,7 @@
+// OpenMarket → Pine v6: On-Balance Volume
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · OBV", "OM OBV", overlay=false)
+
+plot(ta.obv, "OBV", color=color.teal, linewidth=2)

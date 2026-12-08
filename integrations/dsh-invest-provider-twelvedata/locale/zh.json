@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Twelve Data 美股",
+    "description": "Twelve Data 的美股目录与分钟至日线 K 线；需要 Twelve Data API Key，免费档限 8 次/分，行情不复权；可选。"
+  }
+}

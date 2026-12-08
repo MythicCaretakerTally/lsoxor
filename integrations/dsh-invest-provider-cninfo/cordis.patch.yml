@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-cninfo:把巨潮资讯的上市公司公告注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideVenue` 注册一份
+# detail-only manifest:新增的 `announcements` section(`cninfo:detail`)。
+#
+# 不需要 API Key,也没有配置项:公告查询是公开端点。公告与个股新闻是**两个
+# section** —— 同一 section 的多个 provider 是回退链而不是合并。
+- insert:
+    - id: dsh-invest-provider-cninfo
+      name: dsh-invest-provider-cninfo

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tokyo Stock Exchange",
+    "description": "JPX listed companies plus J-Quants daily candles; the directory needs no key, daily bars need a J-Quants API key (free plan delayed 12 weeks); optional."
+  }
+}

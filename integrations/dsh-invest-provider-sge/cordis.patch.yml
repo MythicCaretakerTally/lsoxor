@@ -1,0 +1,9 @@
+# dsh-invest-provider-sge:把上金所的现货日线注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册一个 dataset:
+# `sge:spot`。
+#
+# 不需要 API Key:上游是官网图表页的公开 JSON 端点(POST 表单,带 Referer)。
+- insert:
+    - id: dsh-invest-provider-sge
+      name: dsh-invest-provider-sge

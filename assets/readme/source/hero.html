@@ -1,0 +1,63 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<!--
+  assets/readme/hero.png 的布局源，不参与 README 渲染（GitHub 不执行它）。
+
+  为什么是 HTML 而不是 SVG 里嵌 <image>：同一张截图在 SVG 的 <image> 里会被
+  Chrome 按内在像素画出来（而不是 width/height），换行与字号也不受控。
+  HTML 里这些都是一句 CSS 的事，改文案后重渲染一次就够。
+
+  重新生成（仓库根，Playwright 装在根依赖里）：
+
+    const b = await chromium.launch({ channel: 'chrome' });
+    const p = await b.newPage({ viewport: { width: 1280, height: 620 }, deviceScaleFactor: 1.5 });
+    await p.goto(`file://${process.cwd()}/assets/readme/source/hero.html`);
+    await p.waitForTimeout(600);
+    await p.screenshot({ path: 'assets/readme/hero.png' });
+    await b.close();
+
+  构图的三条约束（改之前先读）：
+  1. 右边是**整块右侧栏**，不是裁出来的图表 —— tab 条、工具条、价格轴要一起出现，
+     读者才知道这东西住在 DSH 的哪一列里；
+  2. 底板是浅色渐变、截图是白卡 + 长阴影：两者靠明度和投影分层，不靠描边；
+  3. 左栏只放品牌信息（名称、中文名、一句话），整体垂直居中；名称是一整行，
+     换更长的名字要重排字号，不要让词标折行。
+
+  图里的价格与时间戳是真实行情时刻，不是装饰；换一天重跑，价格会变，构图不变。
+-->
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1280px; height: 620px; }
+  .board {
+    position: relative; width: 1280px; height: 620px; border-radius: 26px;
+    background: linear-gradient(158deg, #fcfeff 0%, #f6f9fe 46%, #eaf1fa 100%);
+    border: 1px solid #e2e9f4; overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', 'Noto Sans SC', sans-serif;
+  }
+  /* 左上角一点点光，别让渐变看起来像灰底 */
+  .board::before {
+    content: ''; position: absolute; left: -140px; top: -180px; width: 640px; height: 520px;
+    background: radial-gradient(closest-side, rgba(77, 107, 254, 0.10), rgba(77, 107, 254, 0));
+  }
+  .copy { position: absolute; left: 64px; top: 50%; transform: translateY(-50%); width: 440px; }
+  h1 { margin-top: 0; font-size: 44px; line-height: 1; font-weight: 640; letter-spacing: -2.2px; color: #0b1220; white-space: nowrap; }
+  .name { margin-top: 16px; font-size: 27px; line-height: 1; font-weight: 560; letter-spacing: 4px; color: #4d6bfe; }
+  .slogan { margin-top: 34px; font-size: 22px; line-height: 1.5; font-weight: 600; letter-spacing: 0.5px; color: #16233c; white-space: nowrap; }
+  .shot { position: absolute; left: 520px; top: 58px; }
+  .shot img {
+    display: block; width: 708px; border-radius: 12px;
+    box-shadow:
+      0 0 0 1px rgba(15, 23, 42, 0.06),
+      0 38px 74px -38px rgba(15, 23, 42, 0.52),
+      0 12px 26px -20px rgba(15, 23, 42, 0.22);
+  }
+</style>
+<div class="board">
+  <div class="copy">
+    <h1>dsh-invest-workbench</h1>
+    <div class="name">大烧货 · 投资工作台</div>
+    <div class="slogan">让 DeepSeek Harness 创造财富</div>
+  </div>
+  <div class="shot"><img src="panel.png" alt=""></div>
+</div>

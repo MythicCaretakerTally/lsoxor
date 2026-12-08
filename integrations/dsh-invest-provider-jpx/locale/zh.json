@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "东京证交所",
+    "description": "东京证券交易所（JPX）上市名录与 J-Quants 日线；名录免 Key，日线需 J-Quants API Key（免费档延迟 12 周）；可选。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session JSONL persistence",
+    "description": "The on-disk backend for executor sessions: one append-only session.vN.jsonl plus an exclusive session.lock per session, with generation selection, an fsync barrier, and torn-tail recovery."
+  }
+}

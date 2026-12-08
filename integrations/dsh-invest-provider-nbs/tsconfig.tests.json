@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    // 用例 import node:assert / vitest;应用代码保持 types: []。
+    "types": ["node"]
+  },
+  "include": [
+    "tests/**/*.ts",
+    "vitest.config.ts"
+  ]
+}

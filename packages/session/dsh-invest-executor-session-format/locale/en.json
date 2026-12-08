@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session format",
+    "description": "The format layer of executor sessions: the immutable header, the event envelope, and the schema plus strict guards for 16 groups and 52 event types; zero dependencies, not a plugin."
+  }
+}

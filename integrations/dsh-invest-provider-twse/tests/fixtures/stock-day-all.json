@@ -1,0 +1,54 @@
+[
+  {
+    "Date": "1151211",
+    "Code": "00400A",
+    "Name": "主動國泰動能高息",
+    "TradeVolume": "42344210",
+    "TradeValue": "438083476",
+    "OpeningPrice": "10.52",
+    "HighestPrice": "10.56",
+    "LowestPrice": "10.26",
+    "ClosingPrice": "10.28",
+    "Change": "-0.9300",
+    "Transaction": "8983"
+  },
+  {
+    "Date": "1151211",
+    "Code": "1101",
+    "Name": "台泥",
+    "TradeVolume": "33068549",
+    "TradeValue": "781351702",
+    "OpeningPrice": "24.05",
+    "HighestPrice": "24.25",
+    "LowestPrice": "23.30",
+    "ClosingPrice": "23.50",
+    "Change": "-0.9000",
+    "Transaction": "13501"
+  },
+  {
+    "Date": "1151211",
+    "Code": "2330",
+    "Name": "台積電",
+    "TradeVolume": "39832879",
+    "TradeValue": "80230835936",
+    "OpeningPrice": "2010.00",
+    "HighestPrice": "2035.00",
+    "LowestPrice": "2000.00",
+    "ClosingPrice": "2010.00",
+    "Change": "-100.0000",
+    "Transaction": "321247"
+  },
+  {
+    "Date": "1151211",
+    "Code": "1234",
+    "Name": "停牌樣本",
+    "TradeVolume": "0",
+    "TradeValue": "0",
+    "OpeningPrice": "0.00",
+    "HighestPrice": "0.00",
+    "LowestPrice": "0.00",
+    "ClosingPrice": "0.00",
+    "Change": "0.0000",
+    "Transaction": "0"
+  }
+]

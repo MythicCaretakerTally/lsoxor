@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session persistence",
+    "description": "The backend-neutral executor-session persistence seam: store and writer contracts, closed error codes, an in-memory adapter, and a shared contract suite."
+  }
+}

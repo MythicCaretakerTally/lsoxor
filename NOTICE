@@ -1,0 +1,15 @@
+dsh-invest
+Copyright (c) 2026 兮尘
+
+本仓库整体按 MIT 许可发布，全文见 LICENSE。
+
+例外：
+
+- `packages/dsh-invest-pine` 及其打包的 `pinets`、`@luxalgo/vela-pinets` 按 AGPL-3.0-only
+  发布，全文见该包的 `LICENSE`。
+- 各包内附的第三方组件保留自己的许可；逐项声明与许可全文见各包的
+  `THIRD-PARTY-NOTICES.md`。
+- `@luxalgo/vela` 与 `@luxalgo/vela-ui` 按 Apache-2.0 分发，NOTICE 要求随产物保留，
+  见 `packages/dsh-invest/THIRD-PARTY-NOTICES.md`。
+
+数据源、交易所与第三方服务的条款不属于本仓库的许可范围，使用者自行确认。

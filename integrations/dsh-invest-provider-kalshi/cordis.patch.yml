@@ -1,0 +1,9 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# kalshi:把 Kalshi 预测市场（事件合约）注册进核心的微内核。
+#
+# 本包只有 host 半（没有浏览器半），只向 `ctx.invest.provideVenues` 注册一份 manifest；
+# 四个切面（catalog / history / quote / detail）都挂在那份 manifest 上。
+# 不做 execution —— 下单要 RSA-PSS 签名，见 ROADMAP §5.1 与 README。
+- insert:
+    - id: dsh-invest-provider-kalshi
+      name: dsh-invest-provider-kalshi

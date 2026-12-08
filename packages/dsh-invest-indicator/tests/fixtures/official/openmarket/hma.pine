@@ -1,0 +1,8 @@
+// OpenMarket → Pine v6: Hull Moving Average
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · HMA", "OM HMA", overlay=true)
+
+len = input.int(20, "Length", minval=1)
+plot(ta.hma(close, len), "HMA", color=color.teal, linewidth=2)

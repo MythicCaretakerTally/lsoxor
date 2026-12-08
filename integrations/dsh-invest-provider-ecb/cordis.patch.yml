@@ -1,0 +1,12 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-ecb:把 ECB 的三条宏观序列注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册三个
+# dataset(`ecb:yield-curve` / `ecb:policy-rate` / `ecb:hicp`):欧元区 AAA 收益率曲线、
+# 欧洲央行关键利率、欧元区 HICP 同比。
+#
+# 不需要 API Key:ECB Data API 是公开端点。上游有隐性配额(见 README 的「限流」),
+# 本包把日频声明成 1 小时、月频 6 小时一读。
+- insert:
+    - id: dsh-invest-provider-ecb
+      name: dsh-invest-provider-ecb

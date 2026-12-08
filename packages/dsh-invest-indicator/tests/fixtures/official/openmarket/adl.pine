@@ -1,0 +1,8 @@
+// OpenMarket → Pine v6: Accumulation Distribution Line
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · ADL", "OM ADL", overlay=false)
+
+mf = high == low ? 0.0 : ((close - low) - (high - close)) / (high - low) * volume
+plot(ta.cum(mf), "ADL", color=color.blue, linewidth=2)

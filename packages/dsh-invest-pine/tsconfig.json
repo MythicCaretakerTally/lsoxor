@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "exactOptionalPropertyTypes": false,
+
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "types": [],
+
+    /*
+     * 核心包的清单只导出 `lib/**`,而 `lib` 里没有 `.d.ts` —— 对 TypeScript 来说
+     * `dsh-invest` 是一个没有类型面的已构建产物。这里把**类型解析**指到核心源码的
+     * 入口(`src/index.ts` 只额外 re-export 类型,不改变任何行为)。
+     *
+     * 只影响 typecheck:所有对 `dsh-invest` 的 import 都是 `import type`,
+     * 在产物里被擦除,所以构建时不需要它。
+     */
+    "paths": {
+      "dsh-invest": ["../dsh-invest/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}

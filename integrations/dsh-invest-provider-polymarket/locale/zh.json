@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Polymarket 预测市场",
+    "description": "Polymarket 事件合约的目录、概率 K 线、快照与简况，本地模拟盘，以及原生 CLOB 实盘（需钱包私钥、CLOB API 凭据与 allowance）；可选。"
+  }
+}

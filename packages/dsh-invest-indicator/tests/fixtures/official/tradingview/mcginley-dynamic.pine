@@ -1,0 +1,11 @@
+// TradingView → Pine v6: McGinley Dynamic
+// 参考: John R. McGinley, https://www.tradingview.com/script/PXwDunL1-Improved-McGinley-Dynamic/
+// 独立实现, 不复制原脚本
+//@version=6
+indicator("McGinley Dynamic", "MD", overlay=true)
+// John R. McGinley 的自适应均线。
+
+len = input.int(14, "Length", minval=1)
+var float md = close
+md := na(md[1]) or md[1] == 0.0 ? close : md[1] + (close - md[1]) / (len * math.pow(close / md[1], 4))
+plot(md, "McGinley", color=color.purple, linewidth=2)

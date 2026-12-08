@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenFIGI 标识映射",
+    "description": "TICKER、ISIN、CUSIP 或 SEDOL 到 FIGI、交易所代码与证券类型的映射；无需 API Key，免费；可选。"
+  }
+}

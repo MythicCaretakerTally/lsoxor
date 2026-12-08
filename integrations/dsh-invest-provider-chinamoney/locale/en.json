@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ChinaMoney repo fixing rates",
+    "description": "Interbank repo fixing rates (FR / FDR) from China Foreign Exchange Trade System (chinamoney.com.cn); no API key needed, free; optional."
+  }
+}

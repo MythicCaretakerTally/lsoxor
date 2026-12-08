@@ -1,0 +1,11 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-longbridge:把长桥的行情与交易接进 dsh-invest 的微内核。
+#
+# 本包有两半:
+#  · host   —— 向 `ctx.invest.provideVenues` 注册一份 manifest:
+#              history(港股/美股 K 线)、execution(真实账户执行器 + 交易所适配器)、
+#              detail(盘口 / 资讯 / 简况)都是这份 manifest 的切面
+#  · client —— 向 ctx.invest.charts 登记长桥的图表周期表(数据仍走宿主路由)
+- insert:
+    - id: dsh-invest-provider-longbridge
+      name: dsh-invest-provider-longbridge

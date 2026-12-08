@@ -1,0 +1,9 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# fortytwo: 把 42.space 事件结果代币注册进核心的微内核。
+#
+# 本包只有 host 半（没有浏览器半），只向 `ctx.invest.provideVenues` 注册一份 manifest；
+# 四个切面（catalog / history / quote / detail）都挂在那份 manifest 上。
+# 不做 execution —— 交易是 BNB Chain 上的链上合约调用，公开 REST 只有只读接口。
+- insert:
+    - id: dsh-invest-provider-fortytwo
+      name: dsh-invest-provider-fortytwo

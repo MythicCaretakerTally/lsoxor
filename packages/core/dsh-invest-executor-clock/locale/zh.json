@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "执行器时钟",
+    "description": "每个 executor session 一个的内存时钟：把 every / 五字段 cron / rrule 调度与 bar、manual 请求变成有序 tick，busy 时只留一个 pending，重启只补一个 tick。"
+  }
+}

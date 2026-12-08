@@ -1,0 +1,13 @@
+{
+  "id": "dsh-invest-canvas",
+  "name": {
+    "zh": "画布",
+    "en": "Canvas"
+  },
+  "description": {
+    "zh": "投资逻辑画布：多张画布、自由卡片与因果连线，每张卡片自己声明订阅；需要 dsh-invest；可选。",
+    "en": "Investment-logic boards with multiple canvases, free-placed cards and causal links, each card declaring its own subscription; requires dsh-invest; optional."
+  },
+  "version": "0.1.0",
+  "contributes": {}
+}

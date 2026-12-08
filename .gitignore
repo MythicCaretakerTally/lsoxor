@@ -1,0 +1,283 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#   Usually these files are written by a python script from a template
+#   before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+*.lcov
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+#   For a library or package, you might want to ignore these files since the code is
+#   intended to run in multiple environments; otherwise, check them in:
+# .python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+# Pipfile.lock
+
+# uv
+#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+# uv.lock
+
+# poetry
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+# poetry.lock
+# poetry.toml
+
+# pdm
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
+#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
+# pdm.lock
+# pdm.toml
+.pdm-python
+.pdm-build/
+
+# pixi
+#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.
+# pixi.lock
+#   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
+#   in the .venv directory. It is recommended not to include this directory in version control.
+.pixi/*
+!.pixi/config.toml
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule*
+celerybeat.pid
+
+# Redis
+*.rdb
+*.aof
+*.pid
+
+# RabbitMQ
+mnesia/
+rabbitmq/
+rabbitmq-data/
+
+# ActiveMQ
+activemq-data/
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs/Zensical documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+#   JetBrains specific template is maintained in a separate JetBrains.gitignore that can
+#   be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
+#   and can be added to the global gitignore or merged into this file.  For a more nuclear
+#   option (not recommended) you can uncomment the following to ignore the entire idea folder.
+# .idea/
+
+# Abstra
+#   Abstra is an AI-powered process automation framework.
+#   Ignore directories containing user credentials, local state, and settings.
+#   Learn more at https://abstra.io/docs
+.abstra/
+
+# Visual Studio Code
+#   Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore that
+#   can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
+#   and can be added to the global gitignore or merged into this file. However, if you prefer, you
+#   could uncomment the following to ignore the entire vscode folder
+# .vscode/
+# Temporary file for partial code execution
+tempCodeRunnerFile.py
+
+# Ruff stuff:
+.ruff_cache/
+
+# PyPI configuration file
+.pypirc
+
+# Marimo
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# ---- Node / DSH 插件 ----
+# 依赖目录:任何情况下都不进版本库。
+node_modules/
+# 构建产物 lib/ 已由本文件上方的 Python 段(lib/)忽略 —— 与 dsh-git 一致:
+# 它由 `pnpm run build` 生成,发布时由 package.json 的 files 清单带上,
+# 不进版本库是为了避免「产物比源码新」这种无法 review 的提交。
+# 本地调试用的 sourcemap(不进 npm 包,files 里没有 *.map)。
+*.map
+.DS_Store
+
+# `tests/build/` 是**构建配置的测试**(读脚本与包清单),不是构建输出。
+# 上面 Python 段的 `build/` 规则会误伤任意层级的同名目录,这里只放行这一个路径。
+!packages/*/tests/build/
+# 下载管理页的组件目录与 Python 段的 `downloads/`(浏览器/安装器产物)同名;
+# 只放行这一条源码路径,其余 `downloads/` 仍被忽略。
+!packages/dsh-invest/src/client/components/downloads/
+# e2e 的下载套件也撞上这条（目录名同 downloads）；只放行这一个源码路径。
+!/e2e/downloads/
+
+
+/references/
+/.claude
+# 项目级 agent 技能(现在装的是 superpowers 的 skills)。DSH 读 `<项目>/.agents/skills`,
+# Codex / Gemini / Copilot 认同一个目录 —— 这部分是**装到本机的东西**,与 `/.claude`
+# 同样不进版本库;superpowers 那套的来源与版本记在 `.agents/.superpowers.json`,
+# 从 `references/deepseek-harness` 软链过来的插件开发 skill 记在 `.agents/.dsh-skills.json`。
+/.agents/
+# superpowers 的 sdd 过程记录(计划/报告/会话产物):和 `/.agents/` 一样是**本机工作状态**,
+# 内容取决于谁最后一次跑了哪个技能,不进版本库。目录里的 `.gitignore` 只覆盖 sdd/ 一层,
+# 这条是整个 `.superpowers/` 的兜底。
+/.superpowers/
+
+# 开发态临时文件:watch 的 pid、需要人工看的日志。
+# 这些都不该进仓库 —— 它们的内容取决于「谁最后一次跑了什么」。
+/.tmp/
+# E2E Playwright 截图/HTML 报告:派生证据,CI 以 artifact 上传。
+/artifacts/
+# 固定写进 e2e/**/screenshots/ 的图会在每次运行后改写工作区,旧图还会被当成
+# 本次的证据。故事一律用 testInfo.outputPath 落 artifacts/。
+/e2e/**/screenshots/
+# 设计文档与 TODO 只留在本机,不随仓库发布。
+/docs/
+/TODO.md
+.dsh/invest/
+.tmp/
+# 工程技能（ask-matt 那一套）的本地追踪器: spec 草稿、ticket、wayfinder map。
+.scratch/
+
+# ── 生成物(构建 / 依赖 / 测试缓存) ─────────────────────────────────────
+# 这些目录按约定不进版本库;2026-11 的批量提交曾把一部分误收进来,已 untrack。
+# 打包/verify 都先 build,所以克隆后不需要仓库里预置 lib/。
+**/lib/
+**/node_modules/
+**/.tmp/
+# e2e 的行情缓存（本地默认在 .tmp，CI 用工作区里的这一份）
+/.e2e-cache/
+# e2e CI 的 npm 缓存（用工作区里的固定目录，三个平台同一个位置）
+/.npm-cache/
+coverage/
+*.tsbuildinfo
+.pnpm-store/

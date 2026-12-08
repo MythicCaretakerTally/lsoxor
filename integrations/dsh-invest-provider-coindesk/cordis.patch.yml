@@ -1,0 +1,11 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-coindesk:把 CoinDesk 的通用加密资讯注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideVenue` 注册一份
+# detail-only manifest(`markets` 为空):`detail` 切面提供详情面板的 `news` tab
+# (`coindesk:detail`,priority 40)。
+#
+# 不需要 API Key,也不写任何用户数据;上游是一个公开 RSS。
+- insert:
+    - id: dsh-invest-provider-coindesk
+      name: dsh-invest-provider-coindesk

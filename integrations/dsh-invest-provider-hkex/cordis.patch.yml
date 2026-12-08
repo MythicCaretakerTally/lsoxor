@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-hkex:把港交所的北向日度统计注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),向 `ctx.invest.provideDatasets` 注册一个 dataset:
+# `hkex:northbound`。
+#
+# 不需要 API Key:上游是港交所官网「每日市场统计」按日发布的静态 JS 文件。
+- insert:
+    - id: dsh-invest-provider-hkex
+      name: dsh-invest-provider-hkex

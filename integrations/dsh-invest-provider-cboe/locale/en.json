@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cboe indices",
+    "description": "Daily Cboe volatility indices (VIX, VVIX, SKEW and peers) plus the latest cross-section; no API key needed, free; optional."
+  }
+}

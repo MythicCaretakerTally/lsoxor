@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor loop",
+    "description": "Clock-tick-driven turn/step loop: observe the merged bar aggregate and market snapshot first, then run the compose's own actions, then pump each executor inbox one item per step."
+  }
+}

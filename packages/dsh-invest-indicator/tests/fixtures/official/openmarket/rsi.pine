@@ -1,0 +1,11 @@
+// OpenMarket → Pine v6: Relative Strength Index
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · RSI", "OM RSI", overlay=false)
+
+len = input.int(14, "Length", minval=1)
+r = ta.rsi(close, len)
+plot(r, "RSI", color=color.yellow, linewidth=2)
+hline(70, "Overbought", color=color.new(color.red, 60))
+hline(30, "Oversold", color=color.new(color.green, 60))

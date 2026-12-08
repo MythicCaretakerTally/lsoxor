@@ -1,0 +1,19 @@
+# dsh-invest-provider-coingecko:把 CoinGecko 的币种资料与市值榜接进核心。
+#
+# 本包只有 host 半(没有浏览器半),向核心注册两个面:
+#
+#  · `ctx.invest.provideVenue` —— 一份 detail-only manifest(`markets` 为空):
+#    `detail` 切面提供 `profile`,给加密标的的「简况」tab 提供币种资料。
+#  · `ctx.invest.provideDatasets` —— `coingecko:top-coins`,行情页「加密货币」
+#    分类的市值榜(前 N 个币,按市值降序)。
+#
+# 不注册行情源、不做盘口、不做资讯:CoinGecko 的 News 端点要 PRO,本包不抓页面
+# 也不伪造新闻;盘口是交易所的事,币种资料里没有五档。
+#
+# API Key 是**可选**的:不配就走公共端点(受免费额度限制),配了则作为
+# `x-cg-demo-api-key` 请求头发送。Key 只由构建 provider 时注入的解析器提供
+# (入口把配置明文 / 凭据域 / 启动环境串成一条链),provider 自己不读 env;
+# 值不进 URL、不进日志。
+- insert:
+    - id: dsh-invest-provider-coingecko
+      name: dsh-invest-provider-coingecko

@@ -1,0 +1,9 @@
+# dsh-invest-provider-bis:把 BIS 的四个宏观序列注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册四个
+# dataset:政策利率 / 信贷-GDP 缺口 / 住宅价格指数 / 实际有效汇率。
+#
+# 不需要 API Key:BIS 的统计接口是公开的。轮询下限见 README 的「限流与缓存」。
+- insert:
+    - id: dsh-invest-provider-bis
+      name: dsh-invest-provider-bis

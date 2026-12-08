@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-dexscreener:把 DexScreener 的交易对搜索注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册一个
+# dataset(`dexscreener:pairs`):关键词搜索的横截面快照。
+#
+# 不需要 API Key。端点是社区维护的非官方接口,稳定性风险见 README。
+- insert:
+    - id: dsh-invest-provider-dexscreener
+      name: dsh-invest-provider-dexscreener

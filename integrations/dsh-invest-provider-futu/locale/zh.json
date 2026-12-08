@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Futu 本地网关",
+    "description": "港股、美股、沪股与深股的目录及分钟至日线，以及通过本机 FutuOpenD 的 Futu 模拟/真实账户原生交易；需要本机运行并登录、解锁 FutuOpenD，并具备对应行情权限；可选。"
+  }
+}

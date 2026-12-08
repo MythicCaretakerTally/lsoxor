@@ -1,0 +1,10 @@
+// OpenMarket → Pine v6: Parabolic SAR
+// 官方内置指标; 行为说明 https://openmarket.xyz/learn/indicators
+// wrun 源码不公开; 本文件是独立实现
+//@version=6
+indicator("OpenMarket · Parabolic SAR", "OM PSAR", overlay=true)
+
+start = input.float(0.02, "Start", minval=0.001, step=0.001)
+increment = input.float(0.02, "Increment", minval=0.001, step=0.001)
+max = input.float(0.2, "Max", minval=0.01, step=0.01)
+plot(ta.sar(start, increment, max), "PSAR", style=plot.style_cross, color=color.orange, linewidth=2)

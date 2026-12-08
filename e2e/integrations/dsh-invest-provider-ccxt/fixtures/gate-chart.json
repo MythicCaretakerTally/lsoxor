@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "revision": 7,
+  "symbol": "GATE:BTC/USDT",
+  "instrument": {"venue": "gate", "ticker": "BTC/USDT"},
+  "timeframe": "240",
+  "view": {
+    "from": 0,
+    "to": 0
+  },
+  "studies": [],
+  "drawings": [],
+  "reports": [],
+  "name": "ccxt gate chart",
+  "origin": {
+    "kind": "user",
+    "author": "e2e",
+    "version": "1",
+    "id": "ccxt-gate"
+  }
+}

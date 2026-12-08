@@ -1,0 +1,110 @@
+{
+  "name": "dsh-invest-provider-eastmoney",
+  "description": "沪深京股票、ETF、板块、指数、港股、美股与全球指数的行情，以及热榜、资金流、龙虎榜、涨停、可转债与财经日历等数据表，首页还带发现页卡片；无需 API Key，免费；可选。 | Quotes across Shanghai, Shenzhen and Beijing stocks, ETFs, sectors, indices, Hong Kong, US and global markets, plus data tables for hot lists, fund flow, the daily top list, limit-ups, convertible bonds and the financial calendar, and discovery cards on the home page; no API key needed, free; optional.",
+  "version": "0.8.5",
+  "type": "module",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "dsh-invest",
+        "dsh-invest-home"
+      ]
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md",
+    "CHANGELOG.md",
+    "THIRD-PARTY-NOTICES.md",
+    "LICENSE"
+  ],
+  "author": {
+    "name": "兮尘",
+    "url": "https://github.com/LinXueyuanStdio"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "invest",
+    "provider",
+    "eastmoney",
+    "etf"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LinXueyuanStdio/dsh-invest.git"
+  },
+  "homepage": "https://github.com/LinXueyuanStdio/dsh-invest#readme",
+  "bugs": {
+    "url": "https://github.com/LinXueyuanStdio/dsh-invest/issues"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.tests.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "verify": "node scripts/verify.mjs",
+    "check": "node --check lib/index.js && node --check lib/client.js",
+    "check:all": "pnpm run build && pnpm run typecheck && pnpm run check && pnpm run verify && pnpm run test",
+    "prepublishOnly": "pnpm run check:all"
+  },
+  "peerDependencies": {
+    "dsh-invest": "workspace:^",
+    "dsh-invest-home": "workspace:^",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "peerDependenciesMeta": {
+    "dsh-invest-home": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "dsh-invest": "workspace:*",
+    "dsh-invest-home": "workspace:*",
+    "dsh-invest-market": "workspace:*",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "dsh-invest-executor-paper": "workspace:*",
+    "dsh-invest-executor-ui": "workspace:*",
+    "dsh-invest-executor-ticket": "workspace:*"
+  },
+  "icon": "icon.svg"
+}

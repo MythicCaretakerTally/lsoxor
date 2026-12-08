@@ -1,0 +1,18 @@
+// vendored from mihakralj/pinescript @ c4e91b96 (MIT) — indicators/core/midprice.pine
+// https://github.com/mihakralj/pinescript/blob/c4e91b962be09733d8fc76caa5191e9e586c5cee/indicators/core/midprice.pine
+// dsh-invest: pine v6 / overlay / 1 plot(s); verified on 1009 real bars with PineTS 0.13.1
+// The MIT License (MIT)
+// © mihakralj
+//@version=6
+indicator("MIDPRICE: Midpoint Price over Period", overlay=true)
+
+int p = input.int(14, "Period", minval=1)
+
+midprice(int period) =>
+    float hi = ta.highest(high, period)
+    float lo = ta.lowest(low, period)
+    (hi + lo) * 0.5
+
+result = midprice(p)
+
+plot(result, "MidPrice", color.new(color.purple, 0), 2)

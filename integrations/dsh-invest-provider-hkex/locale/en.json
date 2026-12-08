@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "HKEX Connect daily statistics",
+    "description": "HKEX daily market statistics for both directions: Stock Connect turnover (CNY northbound, HKD southbound) with buy/sell split, trade counts, ETF turnover and the top-10 active stocks; no API key, free, optional."
+  }
+}

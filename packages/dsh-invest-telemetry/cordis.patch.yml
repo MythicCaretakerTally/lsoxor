@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-telemetry:把 invest 的遥测事件与 provider 请求链路送到 OTLP 端点。
+#
+# 装不上只会少云上报;本地日志、内存环与 /telemetry 仍由核心照写。
+- insert:
+    - id: dsh-invest-telemetry
+      name: dsh-invest-telemetry

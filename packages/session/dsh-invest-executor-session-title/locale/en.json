@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Executor session title",
+    "description": "Log-only state for executor session titles: derived deterministically from the immutable header and appended as a title/title event only when the text changes; the header has no title field and there is no per-session sidecar."
+  }
+}

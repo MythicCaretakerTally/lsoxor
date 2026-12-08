@@ -1,0 +1,10 @@
+# dsh-invest-provider-binance:把 Binance 的公开行情、交易账户与行情湖接进 dsh-invest。
+#
+# 本包只有 host 半(没有浏览器半):它只向 `ctx.invest.provideVenues` 注册两份
+# manifest,所有面都是 manifest 的切面:
+#  · history / catalog / snapshot / stream —— 公开 K 线 / 目录 / 快照 / WebSocket 推送
+#  · execution —— 交易执行器与交易所适配器(Key → 账户卡 / 数据源卡)
+#  · lake —— 行情湖驱动(历史数据采集)
+- insert:
+    - id: dsh-invest-provider-binance
+      name: dsh-invest-provider-binance

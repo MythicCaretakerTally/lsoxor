@@ -1,0 +1,12 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-ths:把同花顺的人气热榜注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册一个
+# dataset(`ths:hot-list`):发现页卡片读的横截面榜单。
+#
+# 不需要 API Key,也没有配置项:热榜是公开 JSON 端点。它**只**接这一个端点 ——
+# 同花顺的 K 线/一致预期/F10 是 GBK 页面,而宿主的出站口按 UTF-8 解码,中文必然
+# 乱码(见 README 的「它不接什么」)。
+- insert:
+    - id: dsh-invest-provider-ths
+      name: dsh-invest-provider-ths

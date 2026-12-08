@@ -1,0 +1,13 @@
+{
+  "id": "dsh-invest-schedule",
+  "name": {
+    "zh": "自动化任务",
+    "en": "Scheduled tasks"
+  },
+  "description": {
+    "zh": "投资侧的事件提醒、定时任务与已收盘 K 线的价格预警；需要 dsh-invest；可选。",
+    "en": "Invest-side event alerts, scheduled tasks and closed-bar price alerts; requires dsh-invest; optional."
+  },
+  "version": "0.2.0",
+  "contributes": {}
+}

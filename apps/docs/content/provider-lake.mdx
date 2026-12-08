@@ -1,0 +1,83 @@
+---
+title: 湖与落盘缓存
+description: 实现 lake 切面：回填、热读映射与限速，不自己写文件。
+---
+
+<Frame caption="Paper trading：执行器的数据台账与补齐入口。">
+  ![Paper trading：执行器的数据台账与补齐入口。](./_screenshots/13-provider-lake.png)
+</Frame>
+
+## 目标
+
+让一个 venue 的行情能被湖回填到本地，并让热读路径能从同一份身份读回来。湖的调度、并发、限速、压实与文件格式都由宿主负责，provider 只交驱动。
+
+## 要改哪些文件
+
+```text
+src/shared/manifest.ts   给 facets.lake 填 caps / map（或 maps）/ create
+src/host/lake.ts         create(port) → VenueDriver（或数组）
+src/host/bars.ts         BarSource：listInstruments / fetchBars / classifyError / limits
+tests/lake.spec.ts       用假 port 钉住限速、空页与错误分类
+```
+
+## 契约
+
+```ts
+facets: {
+  lake: {
+    caps: {
+      markets: ['stock'],
+      kinds: ['trade'],
+      weightPerMinute: 60,
+      calendars: { stock: { timezone: 'Asia/Shanghai', sessions: [...], holidays: [...] } },
+    },
+    // 热读身份：必须与 create() 里的 venue/marketType 指向同一格
+    map: { venue: 'demo', marketType: 'stock' },
+    create(port) {
+      const bars: BarSource = {
+        id: 'demo',
+        marketTypes: ['stock'],
+        kinds: ['trade'],
+        limits: { weightPerMinute: 60, cost: (request) => request.limit },
+        listInstruments: async () => [...],
+        fetchBars: async (request) => ({ records: [...], nextFrom: request.to + 1 }),
+        classifyError: (error) => ({ kind: isRateLimit(error) ? 'rate-limit' : 'transient' }),
+      };
+      return { id: 'demo', marketTypes: ['stock'], kinds: ['trade'], bars };
+    },
+  },
+}
+```
+
+约束：
+
+- `caps.markets` 必须是 manifest 已声明的市场；`kinds` 只声明驱动真能产出的数据种类。
+- 热读走 `map`（单市场）或 `maps`（多市场）。缺省表示只回填、不供热读。写读身份不一致时，湖里会出现一份没人读得回来的数据。
+- `weightPerMinute` 是硬预算；`cost()` 给每次请求估价。不要在驱动里另起并发池。
+- `emptyIsVerified` 只给稀疏市场（预测市场）。普通 K 线的空页可能是上游截断，不能写成「已核实为空」。
+- 湖目录只在 `<workspace>/.dsh/invest/lake` **已经存在**时启用；否则回落到 `$DSH_HOME/invest/lake`。provider 不创建目录、不写文件。
+
+## 失败与重试
+
+| 情况 | 返回 |
+| --- | --- |
+| 湖被另一个实例持有写锁 | `read-only`；读可以，写不行 |
+| 上游没有这个标的 | `not-covered` |
+| 限流 | `classifyError` 返回 `rate-limited`，让调度器退避 |
+| 上游临时失败 | `upstream-error`；调度器按预算重试 |
+
+不要自己重试到成功。湖的调度器已经按 `weightPerMinute` 与失败退避安排下一轮；provider 里再套一层会放大请求。
+
+## 验证
+
+```bash
+curl -s http://127.0.0.1:<port>/dsh-invest/lake/venues | jq '.drivers[] | select(.id == "demo")'
+```
+
+预期输出一个对象，`marketTypes`、`kinds` 与 `weightPerMinute` 与 manifest 一致。
+
+```bash
+curl -s http://127.0.0.1:<port>/dsh-invest/lake/markets | jq '.markets[] | select(.venue == "demo")'
+```
+
+预期 `symbols` 大于 0、`symbolsIndexed` 为 true；索引还没建时 `symbolsIndexed` 为 false 是正常的，不是失败。

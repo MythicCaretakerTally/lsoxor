@@ -1,0 +1,10 @@
+# dsh-invest-provider-alternative-me:把 Alternative.me 的加密恐慌贪婪指数注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册一个
+# dataset(`alternative-me:fear-greed`):0–100 的加密市场情绪指数日序列。
+#
+# 不需要 API Key:Alternative.me 的公开端点匿名可读。上游对匿名请求有隐性配额,
+# 本包把轮询下限声明为 1 小时(见 README 的「限流」)。
+- insert:
+    - id: dsh-invest-provider-alternative-me
+      name: dsh-invest-provider-alternative-me

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Infoway Global Markets",
+    "description": "Symbol catalogs, multi-timeframe candles and depth across US, Hong Kong, China, Japan, India, Korea, Taiwan, crypto and FX, plus paper trading in each market; requires an Infoway API key; optional.",
+    "detail": "docs/DETAIL.md"
+  }
+}

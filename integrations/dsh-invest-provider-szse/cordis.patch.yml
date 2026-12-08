@@ -1,0 +1,8 @@
+# dsh-invest-provider-szse:把深交所的 ETF 数据面注册进 dsh-invest。
+#
+# 本包只有 host 半(没有浏览器半):它只向 `ctx.invest.provideVenues` 注册一份
+# manifest(catalog / history 切面),目录与日线都经宿主的
+# `/dsh-invest/data/szse/*` 取。
+- insert:
+    - id: dsh-invest-provider-szse
+      name: dsh-invest-provider-szse

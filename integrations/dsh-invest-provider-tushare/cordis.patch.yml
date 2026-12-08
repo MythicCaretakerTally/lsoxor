@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-tushare:把 TuShare Pro 的 A 股行情与基本面注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),注册两件事:
+#  · 一份 venue manifest(`tushare`):catalog(A 股目录)与 history(日/周/月,前复权/后复权);
+#  · 七个 dataset:每日指标(估值)、财务三表、财务指标、个股资金流、龙虎榜、股东户数、分红送股。
+#
+# 需要 TuShare Token:manifest 声明 `requiresApiKey`,宿主按工作区解析交易所连接凭据并传进
+# `history.fetch` 的 `q.credentials`;catalog/dataset 的契约里没有凭据参数,它们走
+# `ctx.invest.credentials`(官方凭据域,含 `.env` 与启动环境)。缺 Token 时是一条可重试的
+# 失败说明,不是静默空白。
+- insert:
+    - id: dsh-invest-provider-tushare
+      name: dsh-invest-provider-tushare

@@ -1,0 +1,7 @@
+# 只扫产品代码：测试、e2e 夹具与构建/发布脚本里的替身会大量误报。
+# 安全面（凭据、路由、交易门）都在 packages/ 与 integrations/ 的 src/ 下。
+name: dsh-invest
+paths-ignore:
+  - e2e/**
+  - "**/tests/**"
+  - "**/scripts/**"

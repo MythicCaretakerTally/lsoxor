@@ -1,0 +1,11 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# dsh-invest-provider-cftc:把 CFTC 的持仓报告注册进核心的微内核。
+#
+# 本包只有 host 半(没有浏览器半),只向 `ctx.invest.provideDatasets` 注册一个
+# dataset(`cftc:cot`):期货持仓的周频横截面。
+#
+# 不需要 API Key:CFTC 的公开报表走 Socrata 的公开端点。可选 token 只影响限流配额,
+# 本包不接(见 README 的「限流」)。
+- insert:
+    - id: dsh-invest-provider-cftc
+      name: dsh-invest-provider-cftc

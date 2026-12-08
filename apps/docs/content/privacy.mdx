@@ -1,0 +1,52 @@
+---
+title: 隐私
+description: dsh-invest 收集什么、存在哪里、怎么退出。
+---
+
+## 本地数据
+
+投资数据都在你自己的机器上：
+
+- 工作区：`<workspace>/.dsh/invest/`（图表、策略、自选、执行会话、客户端日志）。
+- 全局：`~/.dsh/invest/`（自选、行情湖、诊断日志）。
+- 凭据：DSH 官方凭据域（默认 `~/.dsh/.credentials.yaml`，权限 `0600`）。
+
+这些文件不经过本项目运营的服务器。备份、导出与删除都由你控制。
+
+## 体验改善计划
+
+插件详情页的「加入体验改善计划」默认开启，用来定位崩溃、渲染错误、卡顿、无响应与请求失败。
+
+**上报什么**
+
+- 动作名、venue、成功/失败、稳定的错误码、耗时、响应字节数、HTTP 状态码、W3C trace id。
+- 浏览器 `warn` / `error` 的类别与客户端 UI 事件。
+
+**不包含**
+
+- 请求体、响应体、凭据、`x-dsh-invest-token`。
+- 账户 id、持仓、金额、标的代码。
+- 对话内容。
+
+**去向与频率**
+
+- `https://telemetry.dsh-invest.com/v1/traces`，由项目运营方维护的 Cloudflare Worker relay 接收。
+- 每分钟最多 120 条，超出丢弃。
+- 保留期限默认不超过 30 天，只用于故障定位与聚合统计。
+
+**退出**
+
+设置 → 插件 → dsh-invest → 关闭「加入体验改善计划」。关闭后事件流与 provider span 都停，
+本地日志照写。
+
+部署方可以用 `DSH_INVEST_TELEMETRY_*` 把上报指向自己的 OTLP collector，或设成 `off`；
+`dsh-invest-telemetry` 的 README 有完整变量表。
+
+## 第三方服务
+
+- **Token Plan**（`ai.dsh-invest.com`）：账号、余额、套餐与支付由该站点提供，适用该站点的条款。插件只在本机代理账户接口，token 存在 DSH 凭据域。
+- **行情与交易**：请求直接发往你启用的数据源或交易所，适用各自条款。见[数据源与合规](./compliance)。
+
+## 联系
+
+隐私相关问题发到 `support@dsh-invest.com`，或在本仓库开 issue。
