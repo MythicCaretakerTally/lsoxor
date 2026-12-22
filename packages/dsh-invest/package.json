@@ -176,7 +176,7 @@
     "hyparquet-writer": "0.17.0",
     "lucide": "^1.91.0",
     "lucide-react": "^1.88.0",
-    "motion": "^12.43.0",
+    "motion": "^15.0.3",
     "ws": "^8.22.0",
     "zod": "4.6.6"
   }
