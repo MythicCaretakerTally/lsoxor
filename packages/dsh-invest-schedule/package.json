@@ -88,7 +88,7 @@
   "dependencies": {
     "@deepseek-ai/dsh-storage-domain": "0.2.2-rc.3",
     "@deepseek-ai/dsh-storage": "0.2.2-rc.3",
-    "@deepseek-ai/dsh-util-time": "0.2.2-rc.3",
+    "@deepseek-ai/dsh-util-time": "0.2.2-rc.5",
     "lucide-react": "^1.88.0",
     "zod": "4.6.6"
   },
